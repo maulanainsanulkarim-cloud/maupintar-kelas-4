@@ -1,0 +1,266 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-parchment: #f4f1ea;
+    --bg-parchment-deep: #eae4d6;
+    --bg-header: #181a1f;
+    --accent-emerald: #3b8526;
+    --accent-emerald-dark: #255917;
+    --accent-gold: #ffd84d;
+    --accent-gold-dark: #c99712;
+    --dirt-brown: #79553a;
+    --dirt-dark: #4f3522;
+    --ink-primary: #1c1e24;
+    --ink-muted: #525763;
+  }
+
+  body {
+    background-color: #e4dfd3;
+    background-image:
+      linear-gradient(180deg, #78a7ff 0px, #b2d2ff 140px, #e9dfcf 320px, #e4dfd3 100%),
+      repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.02) 0px,
+        rgba(0, 0, 0, 0.02) 16px,
+        rgba(255, 255, 255, 0.03) 16px,
+        rgba(255, 255, 255, 0.03) 32px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.02) 0px,
+        rgba(0, 0, 0, 0.02) 16px,
+        rgba(255, 255, 255, 0.03) 16px,
+        rgba(255, 255, 255, 0.03) 32px
+      );
+    color: var(--ink-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+}
+
+.font-pixel {
+  font-family: 'Silkscreen', monospace;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Minecraft Grass + Dirt Pixel Terrain Border */
+.mc-grass-strip {
+  height: 14px;
+  background-color: #3b8526;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      #3b8526 0px,
+      #3b8526 12px,
+      #55ad32 12px,
+      #55ad32 20px,
+      #2f6d1d 20px,
+      #2f6d1d 32px
+    );
+  border-bottom: 5px solid #79553a;
+  box-shadow: 0 4px 0 #4f3522;
+}
+
+/* Minecraft Bedrock / Dark Stone Header */
+.mc-stone-header {
+  background-color: #22252c;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      #1b1d22 0px,
+      #1b1d22 8px,
+      #22252c 8px,
+      #22252c 16px
+    );
+  border-bottom: 4px solid #101216;
+}
+
+/* Minecraft Dirt Footer */
+.mc-dirt-footer {
+  background-color: #5c402b;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      #533925 0px,
+      #533925 16px,
+      #62452f 16px,
+      #62452f 32px,
+      #4b3320 32px,
+      #4b3320 48px
+    );
+  border-top: 6px solid #3b8526;
+  box-shadow: inset 0 4px 0 #73ad43;
+}
+
+/* Minecraft tactile pixel panel */
+.pixel-panel {
+  background-color: #ffffff;
+  border: 3px solid #2b2e36;
+  box-shadow: inset 0 2px 0 #ffffff, inset 0 -3px 0 #e6dfd1, 0 6px 0 #baa88f;
+}
+
+.pixel-panel-parchment {
+  background-color: #f7f4ec;
+  border: 3px solid #2b2e36;
+  box-shadow: inset 0 2px 0 #ffffff, inset 0 -3px 0 #dfd6c3, 0 6px 0 #baa88f;
+}
+
+.pixel-panel-wood {
+  background-color: #c49463;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      #c49463 0px,
+      #c49463 24px,
+      #b08051 24px,
+      #b08051 26px
+    );
+  border: 3px solid #5a3818;
+  box-shadow: inset 0 2px 0 #dfb282, 0 6px 0 #3a220d;
+}
+
+.pixel-panel-cobble {
+  background-color: #7d818a;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      #6b6f77 0px,
+      #6b6f77 12px,
+      #7d818a 12px,
+      #7d818a 24px
+    );
+  border: 3px solid #373a40;
+  box-shadow: inset 0 2px 0 #9ea2ac, 0 6px 0 #202226;
+}
+
+.pixel-panel-dark {
+  background-color: #181a1f;
+  border: 3px solid #353944;
+  box-shadow: 0 6px 0 #0d0e11;
+}
+
+/* Minecraft Hotbar Slot */
+.mc-hotbar-slot {
+  background-color: #8f939e;
+  border-top: 2px solid #373a40;
+  border-left: 2px solid #373a40;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+  box-shadow: inset 2px 2px 0 #595c64;
+}
+.mc-hotbar-slot.active {
+  border-color: #ffd84d;
+  box-shadow: 0 0 0 2px #ffd84d, inset 2px 2px 0 #595c64;
+}
+
+/* 3D Block Buttons */
+.btn-block-emerald {
+  background-color: #3b8526;
+  color: #ffffff;
+  border: 2px solid #1e4d12;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.35), inset 0 -3px 0 rgba(0, 0, 0, 0.25), 0 4px 0 #1e4d12;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+.btn-block-emerald:hover:not(:disabled) {
+  background-color: #489d2f;
+}
+.btn-block-emerald:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.2), 0 2px 0 #1e4d12;
+}
+.btn-block-emerald:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-block-gold {
+  background-color: #ffd84d;
+  color: #181a1f;
+  border: 2px solid #9e7408;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.75), inset 0 -3px 0 rgba(158, 116, 8, 0.3), 0 4px 0 #9e7408;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+.btn-block-gold:hover:not(:disabled) {
+  background-color: #ffe378;
+}
+.btn-block-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.5), 0 2px 0 #9e7408;
+}
+
+.btn-block-stone {
+  background-color: #e7e2d5;
+  color: #1c1e24;
+  border: 2px solid #2b2e36;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.75), inset 0 -3px 0 rgba(0, 0, 0, 0.15), 0 4px 0 #9c9482;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+.btn-block-stone:hover:not(:disabled) {
+  background-color: #ded7c5;
+}
+.btn-block-stone:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.5), 0 2px 0 #9c9482;
+}
+
+.btn-block-danger {
+  background-color: #c83232;
+  color: #ffffff;
+  border: 2px solid #751818;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.3), 0 4px 0 #751818;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-block-danger:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #751818;
+}
+
+/* Official Google Sign-in button styling */
+.gsi-material-button {
+  background-color: #ffffff;
+  border: 2px solid #2b2e36;
+  box-shadow: 0 4px 0 #c9c2b2;
+  color: #1f1f1f;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  height: 44px;
+  padding: 0 18px;
+  transition: background-color 150ms ease, transform 120ms ease;
+}
+.gsi-material-button:hover:not(:disabled) {
+  background-color: #f8f6f0;
+}
+.gsi-material-button:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #c9c2b2;
+}
+.gsi-material-button-content-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.gsi-material-button-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

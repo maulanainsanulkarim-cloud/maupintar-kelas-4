@@ -1,0 +1,114 @@
+[
+  {
+    "sessionId": "seed-mp-005",
+    "studentName": "Farah Nabila Azzahra",
+    "grade": "Kelas 4",
+    "subjectId": "pai",
+    "subjectName": "PAI & Budi Pekerti",
+    "mode": "simulasi",
+    "totalQuestions": 30,
+    "correctCount": 26,
+    "wrongCount": 4,
+    "score": 87,
+    "attemptNumber": 1,
+    "readinessStatus": "Sudah Siap Ujian Besok",
+    "violationCount": 0,
+    "violations": [],
+    "honestySummary": "Jujur (0 Pelanggaran)",
+    "durationSeconds": 1190,
+    "submittedAt": "2026-11-28T13:20:00.000Z"
+  },
+  {
+    "sessionId": "seed-mp-004",
+    "studentName": "Dimas Ardiansyah",
+    "grade": "Kelas 4",
+    "subjectId": "pkn",
+    "subjectName": "Pendidikan Pancasila",
+    "mode": "latihan",
+    "totalQuestions": 10,
+    "correctCount": 5,
+    "wrongCount": 5,
+    "score": 50,
+    "attemptNumber": 1,
+    "readinessStatus": "Harus Belajar Lagi",
+    "violationCount": 1,
+    "violations": [
+      {
+        "time": "10:05:19",
+        "type": "Percobaan Salin / Klik Kanan",
+        "detail": "Menekan tombol salin atau klik kanan"
+      }
+    ],
+    "honestySummary": "1 Pelanggaran Tercatat",
+    "durationSeconds": 530,
+    "submittedAt": "2026-11-28T10:12:00.000Z"
+  },
+  {
+    "sessionId": "seed-mp-003",
+    "studentName": "Citra Dewi Lestari",
+    "grade": "Kelas 4",
+    "subjectId": "bing",
+    "subjectName": "Bahasa Inggris",
+    "mode": "latihan",
+    "totalQuestions": 10,
+    "correctCount": 9,
+    "wrongCount": 1,
+    "score": 90,
+    "attemptNumber": 2,
+    "readinessStatus": "Sudah Siap Ujian Besok",
+    "violationCount": 0,
+    "violations": [],
+    "honestySummary": "Jujur (0 Pelanggaran)",
+    "durationSeconds": 410,
+    "submittedAt": "2026-11-28T07:45:00.000Z"
+  },
+  {
+    "sessionId": "seed-mp-002",
+    "studentName": "Bima Pratama Wijaya",
+    "grade": "Kelas 4",
+    "subjectId": "ipas",
+    "subjectName": "IPAS",
+    "mode": "simulasi",
+    "totalQuestions": 30,
+    "correctCount": 23,
+    "wrongCount": 7,
+    "score": 77,
+    "attemptNumber": 1,
+    "readinessStatus": "Nilai Cukup, Jaga Kejujuran Besok",
+    "violationCount": 2,
+    "violations": [
+      {
+        "time": "09:12:04",
+        "type": "Keluar Tab / Aplikasi",
+        "detail": "Siswa meninggalkan tab ujian"
+      },
+      {
+        "time": "09:18:31",
+        "type": "Keluar Layar Penuh / Split-Screen",
+        "detail": "Mode layar penuh ditutup sebelum selesai"
+      }
+    ],
+    "honestySummary": "2 Pelanggaran Tercatat",
+    "durationSeconds": 1680,
+    "submittedAt": "2026-11-27T09:25:00.000Z"
+  },
+  {
+    "sessionId": "seed-mp-001",
+    "studentName": "Aisyah Putri Ramadhani",
+    "grade": "Kelas 4",
+    "subjectId": "mtk",
+    "subjectName": "Matematika",
+    "mode": "simulasi",
+    "totalQuestions": 30,
+    "correctCount": 27,
+    "wrongCount": 3,
+    "score": 90,
+    "attemptNumber": 1,
+    "readinessStatus": "Sudah Siap Ujian Besok",
+    "violationCount": 0,
+    "violations": [],
+    "honestySummary": "Jujur (0 Pelanggaran)",
+    "durationSeconds": 1420,
+    "submittedAt": "2026-11-27T08:15:00.000Z"
+  }
+]
