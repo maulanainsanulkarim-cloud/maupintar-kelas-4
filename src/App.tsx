@@ -17,6 +17,11 @@ import {
   ShuffledQuestion,
   SubjectConfig,
 } from './types/exam';
+import {
+  GeneratedScoreCard,
+  generateScoreCardSync,
+  triggerBlobDownload,
+} from './utils/pngCardGenerator';
 
 const STORAGE_NAME_KEY = 'maupintar_kls4_student_name';
 const STORAGE_HISTORY_KEY = 'maupintar_kls4_exam_history';
@@ -94,6 +99,12 @@ export default function App() {
   } | null>(null);
 
   const [latestResult, setLatestResult] = useState<LocalExamRecord | null>(null);
+  const [latestCardMeta, setLatestCardMeta] = useState<{
+    sessionId: string;
+    bundle: GeneratedScoreCard | null;
+    autoDownloaded: boolean;
+    autoDownloadEnabled: boolean;
+  } | null>(null);
 
   useEffect(() => {
     try {
@@ -195,6 +206,20 @@ export default function App() {
       driveMessage: 'Mengirim hasil ke server & mengecek sinkronisasi Drive 24 jam...',
     };
 
+    // Generate & auto-download stamped MauPintar card synchronously while click gesture is still active on mobile HP
+    const syncCard = generateScoreCardSync(newRecord, 'png');
+    const syncDownloaded =
+      syncCard && syncCard.logoEmbedded
+        ? triggerBlobDownload(syncCard.blob, syncCard.filename)
+        : false;
+
+    setLatestCardMeta({
+      sessionId,
+      bundle: syncCard,
+      autoDownloaded: syncDownloaded,
+      autoDownloadEnabled: true,
+    });
+
     const updatedHistory = [newRecord, ...localHistory];
     persistHistory(updatedHistory);
     setLatestResult(newRecord);
@@ -289,8 +314,20 @@ export default function App() {
         {view === 'result' && latestResult && (
           <ExamResultView
             record={latestResult}
+            initialCard={
+              latestCardMeta?.sessionId === latestResult.sessionId ? latestCardMeta.bundle : null
+            }
+            alreadyAutoDownloaded={
+              latestCardMeta?.sessionId === latestResult.sessionId && latestCardMeta.autoDownloaded
+            }
+            autoDownloadOnMount={
+              latestCardMeta?.sessionId === latestResult.sessionId
+                ? latestCardMeta.autoDownloadEnabled
+                : false
+            }
             onFinishToHome={() => {
               setLatestResult(null);
+              setLatestCardMeta(null);
               setView('home');
             }}
           />
@@ -301,6 +338,12 @@ export default function App() {
             history={localHistory}
             onBackHome={() => setView('home')}
             onInspectRecord={(rec) => {
+              setLatestCardMeta({
+                sessionId: rec.sessionId,
+                bundle: null,
+                autoDownloaded: false,
+                autoDownloadEnabled: false,
+              });
               setLatestResult(rec);
               setView('result');
             }}

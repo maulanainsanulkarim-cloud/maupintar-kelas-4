@@ -26,6 +26,7 @@ import {
   unlockSpeechSynthesis,
 } from '../utils/soundEffects';
 import { MinecraftHearts } from './MinecraftAssets';
+import { preloadMauPintarLogo } from '../utils/pngCardGenerator';
 
 interface ExamArenaProps {
   subject: SubjectConfig;
@@ -120,8 +121,9 @@ export const ExamArena: React.FC<ExamArenaProps> = ({
     });
   }, [onFinishExam, soundEnabled, totalSeconds]);
 
-  // Enter fullscreen if requested
+  // Preload MauPintar logo & enter fullscreen if requested
   useEffect(() => {
+    void preloadMauPintarLogo();
     if (startInFullscreen && document.documentElement.requestFullscreen) {
       document.documentElement
         .requestFullscreen()

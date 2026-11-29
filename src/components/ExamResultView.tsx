@@ -5,43 +5,125 @@ import {
   Download,
   Eye,
   Home,
+  Share2,
   ShieldAlert,
+  ShieldCheck,
   X,
   XCircle,
 } from 'lucide-react';
 import { LocalExamRecord } from '../types/exam';
-import { generateScoreCardPng, triggerPngDownload } from '../utils/pngCardGenerator';
+import {
+  canShareFilesOnDevice,
+  GeneratedScoreCard,
+  generateScoreCardBundle,
+  shareScoreCardToDevice,
+  triggerBlobDownload,
+} from '../utils/pngCardGenerator';
 import { playBlockClick } from '../utils/soundEffects';
 
 interface ExamResultViewProps {
   record: LocalExamRecord;
+  initialCard?: GeneratedScoreCard | null;
+  alreadyAutoDownloaded?: boolean;
+  autoDownloadOnMount?: boolean;
   onFinishToHome: () => void;
 }
 
 export const ExamResultView: React.FC<ExamResultViewProps> = ({
   record,
+  initialCard = null,
+  alreadyAutoDownloaded = false,
+  autoDownloadOnMount = false,
   onFinishToHome,
 }) => {
-  const [pngUrl, setPngUrl] = useState<string>('');
+  const [cardBundle, setCardBundle] = useState<GeneratedScoreCard | null>(
+    initialCard && initialCard.logoEmbedded ? initialCard : null
+  );
   const [showPreviewModal, setShowPreviewModal] = useState(false);
-  const [autoDownloadDone, setAutoDownloadDone] = useState(false);
-  const autoDownloadedRef = useRef(false);
+  const [autoDownloadDone, setAutoDownloadDone] = useState(alreadyAutoDownloaded);
+  const [downloadNotice, setDownloadNotice] = useState<string | null>(null);
+  const [isExportingJpg, setIsExportingJpg] = useState(false);
+  const autoDownloadedSessionRef = useRef<string | null>(
+    alreadyAutoDownloaded ? record.sessionId : null
+  );
+  const canShareFiles = canShareFilesOnDevice();
 
   useEffect(() => {
     let active = true;
-    generateScoreCardPng(record).then((url) => {
-      if (!active || !url) return;
-      setPngUrl(url);
-      if (!autoDownloadedRef.current) {
-        autoDownloadedRef.current = true;
-        triggerPngDownload(url, record);
-        setAutoDownloadDone(true);
+
+    if (initialCard && initialCard.logoEmbedded) {
+      setCardBundle(initialCard);
+      if (
+        autoDownloadOnMount &&
+        autoDownloadedSessionRef.current !== record.sessionId
+      ) {
+        autoDownloadedSessionRef.current = record.sessionId;
+        const ok = triggerBlobDownload(initialCard.blob, initialCard.filename);
+        setAutoDownloadDone(ok);
+      }
+      return () => {
+        active = false;
+      };
+    }
+
+    generateScoreCardBundle(record, 'png').then((bundle) => {
+      if (!active || !bundle) return;
+      setCardBundle(bundle);
+      if (
+        autoDownloadOnMount &&
+        autoDownloadedSessionRef.current !== record.sessionId
+      ) {
+        autoDownloadedSessionRef.current = record.sessionId;
+        const ok = triggerBlobDownload(bundle.blob, bundle.filename);
+        setAutoDownloadDone(ok);
       }
     });
+
     return () => {
       active = false;
     };
-  }, [record]);
+    // Keyed strictly by sessionId so Drive status updates do not regenerate or re-download
+  }, [record.sessionId, initialCard, autoDownloadOnMount]);
+
+  const handleDownloadPng = () => {
+    if (!cardBundle) return;
+    playBlockClick();
+    const ok = triggerBlobDownload(cardBundle.blob, cardBundle.filename);
+    setDownloadNotice(
+      ok
+        ? `File ${cardBundle.filename} (.PNG) mulai diunduh.`
+        : 'Gagal memulai unduhan PNG. Coba tombol Simpan HP atau Pratinjau.'
+    );
+  };
+
+  const handleDownloadJpg = async () => {
+    playBlockClick();
+    setIsExportingJpg(true);
+    try {
+      const jpgBundle = await generateScoreCardBundle(record, 'jpeg');
+      if (jpgBundle) {
+        const ok = triggerBlobDownload(jpgBundle.blob, jpgBundle.filename);
+        setDownloadNotice(
+          ok
+            ? `File ${jpgBundle.filename} (.JPG) mulai diunduh.`
+            : 'Gagal memulai unduhan JPG. Coba tombol Simpan HP.'
+        );
+      }
+    } finally {
+      setIsExportingJpg(false);
+    }
+  };
+
+  const handleShareToDevice = async () => {
+    if (!cardBundle) return;
+    playBlockClick();
+    const status = await shareScoreCardToDevice(cardBundle, record);
+    if (status === 'shared') {
+      setDownloadNotice('Kartu bukti berstempel berhasil dikirim/disimpan ke HP.');
+    } else if (status === 'fallback_downloaded') {
+      setDownloadNotice(`File ${cardBundle.filename} mulai diunduh ke perangkat.`);
+    }
+  };
 
   const isReady = record.readinessStatus === 'Sudah Siap Ujian Besok';
   const isAlmost = record.readinessStatus === 'Nilai Cukup, Jaga Kejujuran Besok';
@@ -142,67 +224,112 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             </p>
           </div>
 
-          {/* PNG Auto-Download & Live Thumbnail Preview */}
-          <div className="bg-[#f9f7f2] border-2 border-[#2b2e36] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="flex items-center gap-4">
-              {pngUrl && (
+          {/* Stamped PNG/JPG Auto-Download & Live Thumbnail Preview */}
+          <div className="bg-[#f9f7f2] border-2 border-[#2b2e36] p-5 space-y-4">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div className="flex items-center gap-4">
+                {cardBundle?.dataUrl && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playBlockClick();
+                      setShowPreviewModal(true);
+                    }}
+                    className="w-16 h-20 border-2 border-[#2b2e36] bg-white overflow-hidden shrink-0 hover:opacity-90"
+                  >
+                    <img
+                      src={cardBundle.dataUrl}
+                      alt="Pratinjau kecil kartu nilai berstempel MauPintar"
+                      className="w-full h-full object-cover"
+                    />
+                  </button>
+                )}
+                <div className="space-y-1">
+                  <div className="flex flex-wrap items-center gap-2 text-sm font-extrabold text-[#181a1f]">
+                    <CloudCheck className="w-4 h-4 text-[#3b8526]" />
+                    <span>
+                      Kartu Bukti Nilai Berstempel MauPintar{' '}
+                      {autoDownloadDone
+                        ? '· Otomatis Terunduh (.PNG)'
+                        : cardBundle
+                          ? '· Siap Diunduh (.PNG / .JPG)'
+                          : '· Sedang Disiapkan'}
+                    </span>
+                  </div>
+                  {cardBundle && (
+                    <div className="inline-flex items-center gap-1.5 text-xs font-mono-num font-bold text-[#1e4d12] bg-[#eef7eb] border border-[#3b8526] px-2 py-0.5">
+                      <ShieldCheck className="w-3.5 h-3.5 text-[#3b8526]" />
+                      <span>
+                        Stempel Logo Resmi &amp; Kode Anti-Edit: {cardBundle.securityCode}
+                      </span>
+                    </div>
+                  )}
+                  <p className="text-xs text-[#525763]">
+                    {record.driveMessage ||
+                      'Hasil ujian tersimpan di cadangan perangkat dan siap dikirim ke Guru.'}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
                 <button
                   type="button"
+                  disabled={!cardBundle}
                   onClick={() => {
                     playBlockClick();
                     setShowPreviewModal(true);
                   }}
-                  className="w-16 h-20 border-2 border-[#2b2e36] bg-white overflow-hidden shrink-0 hover:opacity-90"
+                  className="btn-block-stone px-3.5 py-2.5 text-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
                 >
-                  <img
-                    src={pngUrl}
-                    alt="Pratinjau kecil kartu PNG"
-                    className="w-full h-full object-cover"
-                  />
+                  <Eye className="w-4 h-4" />
+                  <span>Pratinjau Kartu</span>
                 </button>
-              )}
-              <div className="space-y-1">
-                <div className="flex items-center gap-2 text-sm font-extrabold text-[#181a1f]">
-                  <CloudCheck className="w-4 h-4 text-[#3b8526]" />
-                  <span>
-                    Foto Bukti Nilai (.PNG){' '}
-                    {autoDownloadDone ? 'Otomatis Terunduh' : 'Sedang Disiapkan'}
-                  </span>
-                </div>
-                <p className="text-xs text-[#525763]">
-                  {record.driveMessage ||
-                    'Hasil ujian tersimpan di cadangan perangkat dan siap dikirim ke Guru.'}
-                </p>
+
+                <button
+                  type="button"
+                  disabled={!cardBundle}
+                  onClick={handleDownloadPng}
+                  className="btn-block-gold px-3.5 py-2.5 text-xs font-extrabold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
+                >
+                  <Download className="w-4 h-4" />
+                  <span>Unduh .PNG</span>
+                </button>
+
+                <button
+                  type="button"
+                  disabled={!cardBundle || isExportingJpg}
+                  onClick={handleDownloadJpg}
+                  className="btn-block-stone px-3.5 py-2.5 text-xs font-extrabold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
+                >
+                  <Download className="w-4 h-4" />
+                  <span>{isExportingJpg ? 'Menyiapkan...' : 'Unduh .JPG'}</span>
+                </button>
+
+                {canShareFiles && (
+                  <button
+                    type="button"
+                    disabled={!cardBundle}
+                    onClick={handleShareToDevice}
+                    className="btn-block-emerald px-3.5 py-2.5 text-xs font-extrabold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
+                  >
+                    <Share2 className="w-4 h-4" />
+                    <span>Simpan / Kirim HP</span>
+                  </button>
+                )}
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-              <button
-                type="button"
-                disabled={!pngUrl}
-                onClick={() => {
-                  playBlockClick();
-                  setShowPreviewModal(true);
-                }}
-                className="btn-block-stone px-4 py-2.5 text-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
-              >
-                <Eye className="w-4 h-4" />
-                <span>Pratinjau Kartu PNG</span>
-              </button>
-
-              <button
-                type="button"
-                disabled={!pngUrl}
-                onClick={() => {
-                  playBlockClick();
-                  triggerPngDownload(pngUrl, record);
-                }}
-                className="btn-block-gold px-4 py-2.5 text-xs font-extrabold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
-              >
-                <Download className="w-4 h-4" />
-                <span>Unduh Foto (.PNG)</span>
-              </button>
-            </div>
+            {downloadNotice ? (
+              <div className="text-xs font-bold text-[#1e4d12] bg-[#eef7eb] border border-[#3b8526] px-3 py-2">
+                {downloadNotice}
+              </div>
+            ) : (
+              <p className="text-[11px] text-[#525763]">
+                Tips HP/iPhone: Jika browser menahan unduhan otomatis, ketuk tombol{' '}
+                <strong>Unduh .PNG</strong> / <strong>Unduh .JPG</strong>,{' '}
+                <strong>Simpan / Kirim HP</strong>, atau buka <strong>Pratinjau Kartu</strong> lalu tekan-tahan gambar untuk menyimpan ke galeri.
+              </p>
+            )}
           </div>
 
           {/* Honesty Violation Log Details */}
@@ -318,18 +445,23 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
         </div>
       </section>
 
-      {/* PNG Preview Modal */}
-      {showPreviewModal && pngUrl && (
+      {/* Stamped Score Card Preview Modal */}
+      {showPreviewModal && cardBundle?.dataUrl && (
         <div
           className="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4 overflow-y-auto"
           role="dialog"
           aria-modal="true"
         >
           <div className="pixel-panel bg-white max-w-xl w-full p-4 space-y-4 my-auto">
-            <div className="flex items-center justify-between">
-              <h3 className="text-base font-extrabold text-[#181a1f]">
-                Pratinjau Kartu Nilai (.PNG)
-              </h3>
+            <div className="flex items-center justify-between gap-2">
+              <div>
+                <h3 className="text-base font-extrabold text-[#181a1f]">
+                  Pratinjau Kartu Nilai Berstempel Resmi
+                </h3>
+                <p className="text-[11px] font-mono-num text-[#3b8526] font-bold">
+                  Kode Keaslian: {cardBundle.securityCode} (Tekan &amp; tahan gambar di HP untuk simpan ke Galeri)
+                </p>
+              </div>
               <button
                 type="button"
                 onClick={() => setShowPreviewModal(false)}
@@ -340,12 +472,12 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             </div>
             <div className="border-2 border-[#2b2e36] bg-[#f4f1ea]">
               <img
-                src={pngUrl}
-                alt="Kartu Bukti Nilai Ujian Mau Pintar"
+                src={cardBundle.dataUrl}
+                alt="Kartu Bukti Nilai Ujian Mau Pintar Berstempel Resmi"
                 className="w-full h-auto block"
               />
             </div>
-            <div className="flex justify-end gap-2">
+            <div className="flex flex-wrap justify-end gap-2">
               <button
                 type="button"
                 onClick={() => setShowPreviewModal(false)}
@@ -355,12 +487,31 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
               </button>
               <button
                 type="button"
-                onClick={() => triggerPngDownload(pngUrl, record)}
+                onClick={handleDownloadJpg}
+                disabled={isExportingJpg}
+                className="btn-block-stone px-4 py-2 text-xs font-extrabold inline-flex items-center gap-1.5 disabled:opacity-50"
+              >
+                <Download className="w-4 h-4" />
+                <span>{isExportingJpg ? 'Menyiapkan...' : 'Unduh .JPG'}</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleDownloadPng}
                 className="btn-block-emerald px-4 py-2 text-xs font-extrabold inline-flex items-center gap-1.5"
               >
                 <Download className="w-4 h-4" />
-                <span>Unduh Foto (.PNG)</span>
+                <span>Unduh .PNG</span>
               </button>
+              {canShareFiles && (
+                <button
+                  type="button"
+                  onClick={handleShareToDevice}
+                  className="btn-block-gold px-4 py-2 text-xs font-extrabold inline-flex items-center gap-1.5"
+                >
+                  <Share2 className="w-4 h-4" />
+                  <span>Simpan / Kirim HP</span>
+                </button>
+              )}
             </div>
           </div>
         </div>

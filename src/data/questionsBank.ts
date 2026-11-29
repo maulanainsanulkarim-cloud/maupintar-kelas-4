@@ -21,7 +21,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "recheck the books inside the school bag"
       ],
       "correctIndex": 0,
-      "explanation": "\"Make the bed\" artinya merapikan tempat tidur setelah bangun tidur."
+      "explanation": "Ungkapan \"make the bed\" berarti merapikan tempat tidur (melipat selimut dan menata bantal) setelah bangun tidur. Pilihan lain berarti mandi (take a shower), sarapan (have breakfast), dan memeriksa buku di dalam tas (recheck the books)."
     },
     {
       "id": "bing-2",
@@ -34,7 +34,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "put on uniform before going to school"
       ],
       "correctIndex": 0,
-      "explanation": "\"Have dinner\" (makan malam) bukan kegiatan rutinitas pagi hari (morning routine)."
+      "explanation": "Kata \"NOT\" berarti bukan. Kegiatan \"have dinner\" (makan malam) dilakukan pada malam hari, bukan rutinitas pagi hari (morning routine). Menggosok gigi (brush the teeth), menyisir rambut (comb the hair), dan memakai seragam (put on uniform) adalah kegiatan pagi sebelum berangkat sekolah."
     },
     {
       "id": "bing-3",
@@ -47,7 +47,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "to have breakfast with his parents"
       ],
       "correctIndex": 0,
-      "explanation": "Subjek orang ketiga tunggal \"He\" menggunakan kata kerja \"has\" pada Simple Present Tense."
+      "explanation": "Dalam Simple Present Tense untuk kebiasaan sehari-hari, subjek orang ketiga tunggal (He, She, It, atau nama satu orang seperti Surya) menggunakan kata kerja \"has\", bukan \"have\". Kata \"have\" dipakai untuk subjek I, You, We, dan They."
     },
     {
       "id": "bing-4",
@@ -60,7 +60,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "getting dressed in a neat school uniform"
       ],
       "correctIndex": 0,
-      "explanation": "Memeriksa buku pelajaran di dalam tas sebelum berangkat sekolah disebut \"rechecking the books in the bag\"."
+      "explanation": "Memeriksa kembali jadwal dan kelengkapan buku di dalam tas sebelum berangkat sekolah dalam bahasa Inggris disebut \"rechecking the books in the bag\" (recheck = memeriksa kembali)."
     },
     {
       "id": "bing-5",
@@ -73,7 +73,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "a quarter to six in the morning"
       ],
       "correctIndex": 0,
-      "explanation": "Pukul 06.00 (menit :00) dibaca \"six o'clock\"."
+      "explanation": "Apabila jarum panjang menunjuk tepat ke angka 12 (menit :00), jam dibaca menggunakan kata \"o'clock\". Jadi, pukul 06.00 dibaca \"six o'clock\" (pukul enam tepat)."
     },
     {
       "id": "bing-6",
@@ -86,7 +86,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "eight o'clock sharp in the morning"
       ],
       "correctIndex": 0,
-      "explanation": "Pukul 08.30 (menit :30) dibaca \"half past eight\"."
+      "explanation": "Menit :30 (lewat 30 menit atau setengah jam) dalam bahasa Inggris menggunakan istilah \"half past\" diikuti jamnya. Jadi, pukul 08.30 dibaca \"half past eight\" (setengah sembilan dalam bahasa Indonesia, yakni pukul delapan lewat tiga puluh menit)."
     },
     {
       "id": "bing-7",
@@ -99,7 +99,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "a quarter past nine"
       ],
       "correctIndex": 0,
-      "explanation": "Pukul 08.15 (menit :15) dibaca \"a quarter past eight\"."
+      "explanation": "Kata \"quarter\" berarti seperempat jam (15 menit) dan \"past\" berarti lewat. Jadi, pukul 08.15 (jam delapan lewat lima belas menit) dibaca \"a quarter past eight\"."
     },
     {
       "id": "bing-8",
@@ -112,7 +112,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "half past eight"
       ],
       "correctIndex": 0,
-      "explanation": "Pukul 08.45 (kurang 15 menit menuju jam 9) dibaca \"a quarter to nine\"."
+      "explanation": "Untuk menit 31–59, kita menghitung sisa menit menuju jam berikutnya menggunakan kata \"to\" (kurang/menuju). Pukul 08.45 berarti kurang 15 menit (a quarter) menuju pukul 9 (nine), sehingga dibaca \"a quarter to nine\"."
     },
     {
       "id": "bing-9",
@@ -125,7 +125,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "ten to eight"
       ],
       "correctIndex": 0,
-      "explanation": "Pukul 07.10 (lewat 10 menit dari jam 7) dibaca \"ten past seven\"."
+      "explanation": "Pada aturan membaca jam bahasa Inggris (menit 01–30), sebutkan menitnya terlebih dahulu lalu kata \"past\" dan jamnya. Pukul 07.10 (jam 7 lewat 10 menit) dibaca \"ten past seven\"."
     },
     {
       "id": "bing-10",
@@ -138,12 +138,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "ten past eight"
       ],
       "correctIndex": 0,
-      "explanation": "Pukul 07.50 (kurang 10 menit menuju jam 8) dibaca \"ten to eight\"."
+      "explanation": "Menit 50 berada pada rentang 31–59, sehingga kita memakai aturan \"to\". Sisa menit menuju jam 8 adalah 60 - 50 = 10 menit (ten), dan jam berikutnya adalah 8 (eight). Jadi, pukul 07.50 dibaca \"ten to eight\"."
     },
     {
       "id": "bing-11",
       "number": 11,
-      "question": "In English time notation, \"a.m.\" (Ante Meridiem) is used from 00.00 midnight until 11.59 noon, while \"p.m.\" (Post Meridiem) is used from 12.00 noon until 23.59 night. Therefore, 12.00 p.m. is the right time for students to have ....",
+      "question": "In English time notation, \"a.m.\" (Ante Meridiem) is used from 00.00 midnight until 11.59 before noon, while \"p.m.\" (Post Meridiem) is used from 12.00 noon until 23.59 at night. Therefore, 12.00 p.m. is the right time for students to have ....",
       "options": [
         "lunch at noon after school",
         "breakfast early in the morning",
@@ -151,7 +151,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "morning shower before school"
       ],
       "correctIndex": 0,
-      "explanation": "Pukul 12.00 p.m. adalah pukul 12 siang, yaitu waktu makan siang (\"lunch\")."
+      "explanation": "Singkatan a.m. (Ante Meridiem) digunakan sejak pukul 00.00 tengah malam sampai 11.59 menjelang tengah hari, sedangkan p.m. (Post Meridiem) dimulai tepat pukul 12.00 siang hingga 23.59 malam. Karena itu, pukul 12.00 p.m. adalah pukul 12 siang, yaitu waktu makan siang (\"lunch\")."
     },
     {
       "id": "bing-12",
@@ -164,7 +164,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "snack time at midnight"
       ],
       "correctIndex": 0,
-      "explanation": "Makan bersama pada pukul 07.00 p.m. (malam) disebut \"dinner\"."
+      "explanation": "Tiga waktu makan utama dalam bahasa Inggris yaitu \"breakfast\" (sarapan pagi), \"lunch\" (makan siang), dan \"dinner\" (makan malam). Pukul 07.00 p.m. berarti pukul 7 malam, sehingga waktu makan tersebut disebut \"dinner\"."
     },
     {
       "id": "bing-13",
@@ -177,12 +177,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "porridge, cheese, and hot tea"
       ],
       "correctIndex": 0,
-      "explanation": "Menu makan siang (lunch) yang umum di Indonesia adalah nasi (rice), sup ayam (chicken soup), dan es teh (iced tea)."
+      "explanation": "Menu makan siang (lunch) yang umum di Indonesia terdiri atas makanan pokok nasi (rice), lauk berkuah seperti sup ayam (chicken soup), serta minuman es teh (iced tea). Sereal, selai, dan roti mentega umumnya dimakan saat sarapan pagi (breakfast)."
     },
     {
       "id": "bing-14",
       "number": 14,
-      "question": "Rudi likes eating sweet foods in the morning. He pours crunchy corn flakes into a bowl and adds fresh milk. Unlike fried egg, meatball, and cheese, cereal does NOT taste ....",
+      "question": "Rudi likes eating sweet foods in the morning. He pours crunchy honey cereal into a bowl and adds fresh milk. Unlike fried egg, meatball, and cheese, honey cereal does NOT taste ....",
       "options": [
         "salty like meatball and cheese",
         "sweet like cake and honey",
@@ -190,7 +190,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "tasty for morning breakfast"
       ],
       "correctIndex": 0,
-      "explanation": "Sereal (cereal) rasanya manis dan tidak asin (\"doesn't taste salty\")."
+      "explanation": "Sereal madu (honey cereal) memiliki rasa manis (sweet), sedangkan telur goreng, bakso (meatball), dan keju (cheese) memiliki rasa gurih atau asin (salty). Jadi, sereal madu tidak terasa asin (\"does NOT taste salty\")."
     },
     {
       "id": "bing-15",
@@ -203,7 +203,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "spicy like chili and sambal"
       ],
       "correctIndex": 0,
-      "explanation": "Lemon memiliki rasa sangat asam (\"sour\")."
+      "explanation": "Buah lemon, jeruk nipis (lime), dan asam jawa (tamarind) memiliki rasa alami yang sangat asam/kecut, dalam bahasa Inggris disebut \"sour\"."
     },
     {
       "id": "bing-16",
@@ -216,7 +216,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "sweet and creamy like ice cream"
       ],
       "correctIndex": 0,
-      "explanation": "Sambal cabai merah memiliki rasa pedas (\"spicy / hot\")."
+      "explanation": "Sambal yang dibuat dari cabai merah terasa pedas di lidah, dalam bahasa Inggris disebut \"spicy\" atau \"hot\". Adapun \"bitter\" artinya pahit, \"plain\" artinya tawar, dan \"sweet\" artinya manis."
     },
     {
       "id": "bing-17",
@@ -229,7 +229,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "salty like sea water"
       ],
       "correctIndex": 0,
-      "explanation": "Pare (bitter melon) dan kopi hitam tanpa gula memiliki rasa pahit (\"bitter\")."
+      "explanation": "Sayur pare (bitter melon) dan kopi hitam tanpa gula (black coffee without sugar) memiliki rasa pahit, yang dalam bahasa Inggris disebut \"bitter\"."
     },
     {
       "id": "bing-18",
@@ -242,7 +242,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "juicy and watery like watermelon"
       ],
       "correctIndex": 0,
-      "explanation": "Tekstur roti (bread) dan kue (cake) adalah empuk/mengembang (\"fluffy\")."
+      "explanation": "Tekstur roti tawar segar dan bolu (sponge cake) terasa lembut, empuk, dan mengembang saat ditekan, yang dalam bahasa Inggris disebut \"fluffy\"."
     },
     {
       "id": "bing-19",
@@ -251,11 +251,11 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
       "options": [
         "crunchy or crispy",
         "fluffy like sponge cake",
-        "creamy like yogurt soup",
+        "creamy like ice cream or yogurt",
         "juicy like fresh orange"
       ],
       "correctIndex": 0,
-      "explanation": "Ayam goreng, keripik, dan kerupuk bertekstur renyah/garing (\"crunchy / crispy\")."
+      "explanation": "Ayam goreng (fried chicken), keripik kentang (potato chips), dan kerupuk mengeluarkan bunyi garing dan renyah saat digigit. Tekstur renyah/garing ini disebut \"crunchy\" atau \"crispy\"."
     },
     {
       "id": "bing-20",
@@ -268,7 +268,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "watery and juicy"
       ],
       "correctIndex": 0,
-      "explanation": "Bakso (meatball) dan boba memiliki tekstur kenyal (\"chewy\")."
+      "explanation": "Makanan yang harus dikunyah lebih lama karena sifatnya elastis atau kenyal seperti bakso (meatball) dan boba memiliki tekstur \"chewy\"."
     },
     {
       "id": "bing-21",
@@ -281,7 +281,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "chewy and sticky"
       ],
       "correctIndex": 0,
-      "explanation": "Semangka dan jeruk segar mengandung banyak air sehingga bertekstur berair/segar (\"juicy\")."
+      "explanation": "Buah semangka (watermelon) dan jeruk segar (orange) mengandung banyak sari air sehingga menyegarkan ketika digigit. Dalam bahasa Inggris, tekstur berair ini disebut \"juicy\"."
     },
     {
       "id": "bing-22",
@@ -294,7 +294,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "board game played on a table"
       ],
       "correctIndex": 0,
-      "explanation": "Mainan yang diterbangkan di langit dan terbuat dari kertas/plastik bertali adalah layang-layang (\"kite\")."
+      "explanation": "Mainan dari kertas atau plastik warna-warni bertali panjang yang membutuhkan angin untuk terbang tinggi di langit adalah layang-layang (\"kite\"). Adapun \"marble\" berarti kelereng dan \"spinning top\" berarti gasing."
     },
     {
       "id": "bing-23",
@@ -307,12 +307,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "\"I don't know your name.\""
       ],
       "correctIndex": 0,
-      "explanation": "Respons menyetujui permintaan meminjam barang dengan sopan adalah \"Sure, here you are.\""
+      "explanation": "Ketika menyetujui permintaan meminjam barang dengan sopan, jawaban yang tepat dan santun adalah \"Sure, here you are.\" yang berarti \"Tentu saja, ini dia (silakan)\"."
     },
     {
       "id": "bing-24",
       "number": 24,
-      "question": "Read the clue about a two-dimensional geometric shape: \"This shape is completely round like a wheel or a coin. It has no point (corner) and no end.\" The shape described in the clue is a ....",
+      "question": "Read the clue about a two-dimensional geometric shape: \"This shape is completely round like a wheel or a coin. It has one curved side and no corners (vertices).\" The shape described in the clue is a ....",
       "options": [
         "circle with a curved line",
         "triangle with three sharp corners",
@@ -320,12 +320,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "rectangle with four right angles"
       ],
       "correctIndex": 0,
-      "explanation": "Bentuk lingkaran (\"circle\") tidak memiliki titik sudut maupun ujung (\"has no point and end\")."
+      "explanation": "Lingkaran (\"circle\") adalah bangun datar berbentuk bundar sempurna seperti roda atau koin yang dibentuk oleh satu garis lengkung tertutup dan tidak memiliki titik sudut (no corners/vertices)."
     },
     {
       "id": "bing-25",
       "number": 25,
-      "question": "A chessboard and a handkerchief have four straight sides of equal length and four right corners. In English, this two-dimensional shape is called a ....",
+      "question": "A chessboard and a handkerchief have four straight sides of equal length and four right angles. In English, this two-dimensional shape is called a ....",
       "options": [
         "square with four equal sides",
         "oval shaped like a chicken egg",
@@ -333,12 +333,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "star with five pointed tips"
       ],
       "correctIndex": 0,
-      "explanation": "Persegi (\"square\") memiliki empat sisi sama panjang dan empat sudut siku-siku."
+      "explanation": "Papan catur (chessboard) dan saputangan (handkerchief) memiliki empat sisi lurus yang sama panjang dan empat sudut siku-siku (four right angles), sehingga berbentuk persegi (\"square\")."
     },
     {
       "id": "bing-26",
       "number": 26,
-      "question": "Look at a classroom door, a whiteboard, and a ruler. They have four straight sides where two opposite sides are longer than the other two sides. This shape is called a ....",
+      "question": "Look at a classroom door, a whiteboard, and a ruler. They have four straight sides where two opposite sides are longer than the other two sides, and four right angles. This shape is called a ....",
       "options": [
         "rectangle with two long sides",
         "circle without any corners",
@@ -346,7 +346,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "cube with six square faces"
       ],
       "correctIndex": 0,
-      "explanation": "Persegi panjang (\"rectangle\") memiliki dua pasang sisi berhadapan sama panjang."
+      "explanation": "Pintu kelas, papan tulis, dan penggaris memiliki dua pasang sisi berhadapan yang sama panjang (sepasang sisi panjang dan sepasang sisi lebih pendek) serta empat sudut siku-siku, sehingga berbentuk persegi panjang (\"rectangle\")."
     },
     {
       "id": "bing-27",
@@ -359,20 +359,20 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "drum with a cylinder shape"
       ],
       "correctIndex": 0,
-      "explanation": "Kubus rubik (\"Rubik's cube\") berbentuk kubus (\"cube\") dengan enam sisi warna berbeda."
+      "explanation": "Mainan teka-teki 3 dimensi yang memiliki enam sisi persegi berwarna-warni disebut kubus rubik (\"Rubik's cube\") dan bangun ruangnya adalah kubus (\"cube\")."
     },
     {
       "id": "bing-28",
       "number": 28,
       "question": "Small glass balls used by children to play traditional games on the ground are called marbles, while a large round object kicked in football is a ball. Both marbles and balls have a three-dimensional shape called ....",
       "options": [
-        "sphere or round shape",
+        "sphere or ball shape",
         "cylinder or tube shape",
         "pyramid with triangular faces",
         "cone with one pointed tip"
       ],
       "correctIndex": 0,
-      "explanation": "Kelereng dan bola berbentuk bangun ruang bola (\"sphere / round\")."
+      "explanation": "Kelereng (marbles) dan bola sepak memiliki panjang, lebar, dan isi (3 dimensi), bukan bangun datar 2 dimensi. Bangun ruang berbentuk bundar sempurna seperti bola dalam bahasa Inggris disebut \"sphere\" (sedangkan \"circle\" adalah bangun datar lingkaran)."
     },
     {
       "id": "bing-29",
@@ -385,7 +385,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "triangle like a slice of pizza"
       ],
       "correctIndex": 0,
-      "explanation": "Drum mainan dan kaleng berbentuk tabung/silinder (\"cylinder\")."
+      "explanation": "Drum mainan (toy drum) dan kaleng (tin can) mempunyai dua alas datar berbentuk lingkaran di bagian atas dan bawah yang dihubungkan sisi lengkung. Bangun ruang ini disebut tabung atau silinder (\"cylinder\")."
     },
     {
       "id": "bing-30",
@@ -398,14 +398,14 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "paper kite with a long tail"
       ],
       "correctIndex": 0,
-      "explanation": "Teddy bear adalah jenis boneka berbulu lembut (\"doll / plushie\") berwarna cokelat muda."
+      "explanation": "Pada teks disebutkan \"plushie teddy bear\" (boneka beruang lembut), \"soft and fluffy\" (lembut dan empuk), serta \"light brown\" (cokelat muda). Jadi, mainan kesukaan Rina adalah boneka berbulu lembut berwarna cokelat muda (light brown doll/plushie)."
     }
   ],
   "btq": [
     {
       "id": "btq-1",
       "number": 1,
-      "question": "Dalam ilmu tajwid, hukum bacaan nun sukun (نْ) atau tanwin (ـً ـٍ ـٌ) terbagi menjadi empat macam, salah satunya adalah Izhar Halqi. Cara membaca hukum bacaan Izhar Halqi yang benar ketika membaca Al-Qur'an adalah ....",
+      "question": "Dalam ilmu tajwid, hukum bacaan nun sukun (نْ) atau tanwin (ـً ـٍ ـٌ) terbagi menjadi empat hukum utama (Izhar Halqi, Idgham, Iqlab, dan Ikhfa Haqiqi). Cara membaca hukum bacaan Izhar Halqi yang benar ketika membaca Al-Qur'an adalah ....",
       "options": [
         "dibaca jelas dan terang di tenggorokan tanpa dengung",
         "dileburkan ke huruf berikutnya disertai dengung dua harakat",
@@ -413,25 +413,25 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "disamarkan antara bunyi izhar dan idgham dengan dengung"
       ],
       "correctIndex": 0,
-      "explanation": "Izhar Halqi artinya jelas di tenggorokan; nun sukun/tanwin dibaca jelas tanpa dengung."
+      "explanation": "Secara bahasa, \"Izhar\" berarti jelas dan \"Halqi\" berarti tenggorokan. Apabila nun sukun atau tanwin bertemu salah satu dari enam huruf tenggorokan, bunyi \"n\" dibaca jelas dan tegas di tenggorokan tanpa dengung (tanpa ghunnah). Karena Idgham dibagi lagi menjadi Bighunnah dan Bilaghunnah, sebagian buku juga menyebutnya lima hukum."
     },
     {
       "id": "btq-2",
       "number": 2,
       "question": "Perhatikan lafaz potongan ayat berikut: \"عَذَابٌ أَلِيْمٌ\" ('adzaabun aliim) dan \"مِنْ خَوْفٍ\" (min khaufin). Kedua lafaz tersebut mengandung hukum bacaan Izhar Halqi karena tanwin dan nun sukun bertemu dengan huruf ....",
       "options": [
-        "huruf alif/hamzah (أ) dan huruf kha (خ)",
+        "huruf hamzah (ء / أ) dan huruf kha (خ)",
         "huruf ya (ي) dan huruf wau (و)",
         "huruf lam (ل) dan huruf ra (ر)",
         "huruf ba (ب) dan huruf mim (م)"
       ],
       "correctIndex": 0,
-      "explanation": "Huruf Izhar Halqi ada 6 (ا، هـ، ع، ح، غ، خ). Pada lafaz tersebut bertemu أ dan خ."
+      "explanation": "Enam huruf tenggorokan (Izhar Halqi) adalah Hamzah (ء / أ / إ), Ha' (هـ), 'Ain (ع), Ha' (ح), Ghain (غ), dan Kha' (خ). Pada kata \"عَذَابٌ أَلِيْمٌ\" tanwin bertemu huruf Hamzah (أ)—bukan huruf Alif mad (ا) karena huruf Alif tidak pernah berharakat—sedangkan pada \"مِنْ خَوْفٍ\" nun sukun bertemu huruf Kha (خ)."
     },
     {
       "id": "btq-3",
       "number": 3,
-      "question": "Hukum bacaan Idgham Bighunnah terjadi apabila nun sukun atau tanwin bertemu dengan salah satu dari empat huruf yang disingkat dengan \"YANMU\", yaitu ي، ن، م، و. Namun, apabila nun sukun dan huruf ي atau و berada dalam satu kata yang sama (seperti pada kata الدُّنْيَا dan بُنْيَانٌ), maka hukum bacaannya berubah menjadi ....",
+      "question": "Hukum bacaan Idgham Bighunnah terjadi apabila nun sukun atau tanwin bertemu dengan salah satu dari empat huruf yang disingkat \"YANMU\" (ي، ن، م، و) di lain kata. Namun, apabila nun sukun dan huruf ي atau و berada dalam satu kata yang sama (seperti pada kata الدُّنْيَا dan بُنْيَانٌ), hukum bacaannya berubah menjadi ....",
       "options": [
         "Izhar Wajib (Mutlaq) yang dibaca jelas tanpa dengung",
         "Idgham Bilaghunnah yang melebur tanpa dengung",
@@ -439,7 +439,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Ikhfa Haqiqi yang dibaca samar disertai dengung"
       ],
       "correctIndex": 0,
-      "explanation": "Nun sukun bertemu ي atau و dalam satu kata (الدُّنْيَا، بُنْيَانٌ، صِنْوَانٌ، قِنْوَانٌ) disebut Izhar Wajib/Mutlaq."
+      "explanation": "Apabila nun sukun bertemu huruf Ya (ي) atau Wau (و) dalam satu kata, bunyi nun tidak boleh dileburkan agar makna katanya tidak berubah. Bacaan ini disebut Izhar Wajib (Izhar Mutlaq) dan di seluruh Al-Qur'an hanya terdapat pada empat kata: الدُّنْيَا (ad-dunya), بُنْيَانٌ (bunyanun), صِنْوَانٌ (shinwanun), dan قِنْوَانٌ (qinwanun)."
     },
     {
       "id": "btq-4",
@@ -452,7 +452,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Ikhfa Haqiqi (dibaca samar disertai dengung)"
       ],
       "correctIndex": 0,
-      "explanation": "Nun sukun/tanwin bertemu huruf ل atau ر dibaca Idgham Bilaghunnah (melebur tanpa dengung)."
+      "explanation": "Idgham Bilaghunnah berarti memasukkan (meleburkan) bunyi huruf tanpa dengung. Hukum ini terjadi apabila nun sukun atau tanwin bertemu huruf Lam (ل) atau Ra (ر), sehingga nun/tanwin melebur sempurna ke huruf ل atau ر berikutnya tanpa ditahan berdengung."
     },
     {
       "id": "btq-5",
@@ -465,7 +465,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menahan bunyi nun sukun di pangkal tenggorokan bawah"
       ],
       "correctIndex": 0,
-      "explanation": "Iqlab terjadi bila nun sukun/tanwin bertemu ب, dibalik menjadi bunyi mim sukun disertai dengung."
+      "explanation": "Huruf Iqlab hanya ada satu, yaitu Ba' (ب). Apabila nun sukun atau tanwin bertemu Ba', bunyi \"n\" dibalik menjadi bunyi \"m\" (mim sukun) dengan bibir dirapatkan secara ringan disertai dengung (ghunnah) sepanjang dua harakat."
     },
     {
       "id": "btq-6",
@@ -478,7 +478,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "سَمِيْعٌ عَلِيْمٌ (samii'un 'aliim) dan مِنْ هَادٍ"
       ],
       "correctIndex": 0,
-      "explanation": "اِنْسَانٌ (نْ + س) dan مِنْ تَحْتِهَا (نْ + ت) merupakan contoh hukum bacaan Ikhfa Haqiqi."
+      "explanation": "Ikhfa Haqiqi (dibaca samar disertai dengung dua harakat) terjadi saat nun sukun/tanwin bertemu salah satu dari 15 huruf: ت، ث، ج، د، ذ، ز، س، ش، ص، ض، ط، ظ، ف، ق، ك. Contohnya adalah اِنْسَانٌ (نْ + س) dan مِنْ تَحْتِهَا (نْ + ت)."
     },
     {
       "id": "btq-7",
@@ -491,7 +491,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Izhar Halqi (dibaca jelas di tenggorokan)"
       ],
       "correctIndex": 0,
-      "explanation": "Mim sukun (مْ) bertemu huruf Ba' (ب) disebut Ikhfa Syafawi."
+      "explanation": "Apabila mim sukun (مْ) bertemu huruf Ba' (ب), hukum bacaannya adalah Ikhfa Syafawi (syafawi artinya bibir). Cara membacanya adalah menyamarkan bunyi mim di bibir sambil berdengung sepanjang dua harakat."
     },
     {
       "id": "btq-8",
@@ -504,7 +504,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Iqlab atau membalik huruf menjadi mim"
       ],
       "correctIndex": 0,
-      "explanation": "Mim sukun (مْ) bertemu huruf Mim (م) disebut Idgham Mimi atau Idgham Mutamatsilain."
+      "explanation": "Mim sukun (مْ) bertemu huruf Mim berharakat (م) adalah pertemuan dua huruf yang sama sifat dan makhrajnya, sehingga disebut Idgham Mimi atau Idgham Mutamatsilain (Mislain). Keduanya dilebur menjadi mim bertasydid dengan dengung dua harakat."
     },
     {
       "id": "btq-9",
@@ -517,7 +517,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "huruf Sin (س) dan huruf Syin (ش)"
       ],
       "correctIndex": 0,
-      "explanation": "Izhar Syafawi harus dibaca sangat jelas tanpa dengung terutama saat mim sukun bertemu و dan ف."
+      "explanation": "Izhar Syafawi harus dibaca jelas di bibir tanpa dengung. Pembaca wajib lebih waspada saat mim sukun (مْ) bertemu huruf Wau (و) dan Fa' (ف) karena ketiganya memiliki tempat keluar huruf (makhraj) yang sama di bibir sehingga rentan terbaca samar atau berdengung."
     },
     {
       "id": "btq-10",
@@ -530,7 +530,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُ (Iyyaaka na'budu wa iyyaaka nasta'iin)"
       ],
       "correctIndex": 0,
-      "explanation": "14 huruf Qamariyah terangkum dalam kalimat اَبْغِ حَجَّكَ وَخَفْ عَقِيْمَهُ."
+      "explanation": "Keempat belas huruf Alif Lam Qamariyah (ا/ء، ب، غ، ح، ج، ك، و، خ، ف، ع، ق، ي، م، هـ) dihimpun oleh para ulama tajwid dalam kalimat kunci \"اَبْغِ حَجَّكَ وَخَفْ عَقِيْمَهُ\" (Abghi hajjaka wa khaf 'aqiimah)."
     },
     {
       "id": "btq-11",
@@ -543,7 +543,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "huruf Alif berharakat kasrah dan huruf Lam dihilangkan"
       ],
       "correctIndex": 0,
-      "explanation": "Tanda Alif Lam Qamariyah adalah huruf Lam bertanda sukun (الْ) dan dibaca jelas \"Al-\"."
+      "explanation": "Pada Mushaf Standar Indonesia, ciri khas Alif Lam Qamariyah adalah adanya tanda sukun pada huruf Lam (الْ) dan tidak ada tasydid pada huruf sesudahnya, sehingga bunyi \"Al-\" dibaca jelas seperti melihat bulan dan bintang berdampingan."
     },
     {
       "id": "btq-12",
@@ -556,7 +556,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Idgham Bilaghunnah tanpa dengung"
       ],
       "correctIndex": 0,
-      "explanation": "الْحَمْدُ، الْقَمَرُ، الْبَيْتُ، الْعَالَمِيْنَ semuanya ber-Alif Lam Qamariyah."
+      "explanation": "Pada lafaz الْحَمْدُ، الْقَمَرُ، الْبَيْتُ، dan الْعَالَمِيْنَ, huruf Lam bertanda sukun (الْ) dan bertemu huruf Qamariyah (ح، ق، ب، ع), sehingga keempatnya dibaca jelas sebagai Alif Lam Qamariyah (Izhar Qamariyah)."
     },
     {
       "id": "btq-13",
@@ -569,7 +569,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "الْيَوْمِ (al-yaumi) dan الْهُدَى (al-hudaa)"
       ],
       "correctIndex": 0,
-      "explanation": "الشَّمْسُ dan النَّاسُ menggunakan Alif Lam Syamsiyah karena huruf depannya bertasydid dan Lam lebur."
+      "explanation": "Pada kata الشَّمْسُ (asy-syamsu) dan النَّاسُ (an-naas), huruf Lam tidak diberi tanda sukun dan huruf sesudahnya (ش dan ن) bertanda tasydid. Bunyi \"Al\" melebur langsung ke huruf berikutnya sehingga termasuk Alif Lam Syamsiyah."
     },
     {
       "id": "btq-14",
@@ -582,7 +582,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "ع، غ، ف، ق، ك، م، و، هـ"
       ],
       "correctIndex": 0,
-      "explanation": "Kelompok ت، ث، د، ذ، ر، ز، س، ش seluruhnya termasuk 14 huruf Syamsiyah."
+      "explanation": "Empat belas huruf Syamsiyah adalah ت، ث، د، ذ، ر، ز، س، ش، ص، ض، ط، ظ، ل، ن. Dengan demikian, kelompok ت، ث، د، ذ، ر، ز، س، ش seluruhnya adalah huruf Syamsiyah, sedangkan kelompok lain berisi huruf-huruf Qamariyah."
     },
     {
       "id": "btq-15",
@@ -595,7 +595,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Hamzah setelah sukun, Lam setelah tasydid, Mim setelah tanwin"
       ],
       "correctIndex": 0,
-      "explanation": "Tiga huruf mad adalah Alif setelah fathah, Wau sukun setelah dhammah, dan Ya sukun setelah kasrah."
+      "explanation": "Tiga huruf Mad beserta pasangan harakat sebelumnya yang tepat adalah: (1) Alif sukun didahului fathah (ـَا), (2) Wau sukun didahului dhammah (ـُوْ), dan (3) Ya sukun didahului kasrah (ـِيْ)."
     },
     {
       "id": "btq-16",
@@ -608,7 +608,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "setengah alif atau satu harakat cepat"
       ],
       "correctIndex": 0,
-      "explanation": "Mad Thabi'i (Mad Asli) panjang bacaannya 1 alif atau 2 harakat."
+      "explanation": "Mad Thabi'i (Mad Asli) adalah hukum bacaan panjang dasar dengan ukuran panjang tepat 1 alif atau 2 harakat (dua ketukan teratur), contohnya قَالَ، يَقُوْلُ، dan قِيْلَ."
     },
     {
       "id": "btq-17",
@@ -621,12 +621,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Mad Thabi'i asli dengan panjang dua harakat saja"
       ],
       "correctIndex": 0,
-      "explanation": "Mad Thabi'i bertemu Hamzah dalam satu kata (جَاءَ، السَّمَاءُ، سِيْئَتْ) disebut Mad Wajib Muttasil (4–5 harakat)."
+      "explanation": "Apabila huruf Mad bertemu dengan huruf Hamzah (ء) dalam satu kata yang sama (\"muttasil\" artinya bersambung), hukum bacaannya disebut Mad Wajib Muttasil dan wajib dipanjangkan 4 sampai 5 harakat (2 sampai 2,5 alif)."
     },
     {
       "id": "btq-18",
       "number": 18,
-      "question": "Pada Surah Al-Kafirun ayat pertama terdapat bacaan \"قُلْ يَا أَيُّهَا الْكَافِرُوْنَ\" (Qul yaa ayyuhal-kaafiruun). Pada kata \"يَا أَيُّهَا\" terjadi pertemuan antara Mad Thabi'i pada kata pertama dengan huruf Hamzah pada kata kedua (terpisah di lain kata), sehingga hukum bacaannya adalah ....",
+      "question": "Pada Surah Al-Kafirun ayat pertama terdapat bacaan \"قُلْ يَا أَيُّهَا الْكَافِرُوْنَ\" (Qul yaa ayyuhal-kaafiruun). Pada bacaan \"يَا أَيُّهَا\" terjadi pertemuan antara Mad Thabi'i pada kata seruan \"يَا\" dengan huruf Hamzah pada kata \"أَيُّهَا\" (berbeda kata secara tata bahasa), sehingga hukum bacaannya adalah ....",
       "options": [
         "Mad Jaiz Munfasil (mad bertemu hamzah di lain kata)",
         "Mad Wajib Muttasil (mad bertemu hamzah dalam satu kata)",
@@ -634,7 +634,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Mad Thabi'i (mad asli tanpa bertemu huruf hamzah)"
       ],
       "correctIndex": 0,
-      "explanation": "Mad Thabi'i bertemu Hamzah di lain kata (يَا أَيُّهَا) disebut Mad Jaiz Munfasil."
+      "explanation": "Meskipun dalam tulisan mushaf sering tampak bersambung (يَٰٓأَيُّهَا), secara tata bahasa Arab kata \"يَا\" (wahai) dan \"أَيُّهَا\" adalah dua kata terpisah (disebut munfasil hukmi). Karena Mad Thabi'i bertemu Hamzah di kata berikutnya, hukumnya adalah Mad Jaiz Munfasil (dibaca 4–5 harakat pada riwayat Hafs yang umum di Indonesia, atau 2–5 harakat)."
     },
     {
       "id": "btq-19",
@@ -647,12 +647,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Mad Jaiz Munfasil dibaca dua harakat"
       ],
       "correctIndex": 0,
-      "explanation": "Mad Thabi'i bertemu huruf bertasydid dalam satu kata (الضَّالِّيْنَ، الْحَاقَّةُ) disebut Mad Lazim Mutsaqqal Kilmi (6 harakat)."
+      "explanation": "\"Mutsaqqal\" berarti diberatkan karena bertasydid, dan \"Kilmi\" berarti terjadi dalam satu kata. Apabila Mad Thabi'i bertemu huruf bertasydid dalam satu kata (seperti الضَّالِّيْنَ dan الْحَاقَّةُ), hukumnya adalah Mad Lazim Mutsaqqal Kilmi dengan panjang tepat 6 harakat (3 alif)."
     },
     {
       "id": "btq-20",
       "number": 20,
-      "question": "Hukum bacaan Mad Lazim Mukhaffaf Kilmi terjadi apabila Mad Thabi'i bertemu dengan huruf yang bertanda sukun asli dalam satu kata dan wajib dibaca panjang enam harakat. Di dalam seluruh mushaf Al-Qur'an, hukum bacaan ini hanya terdapat pada satu kata saja (dalam Surah Yunus ayat 51 dan 91), yaitu pada lafaz ....",
+      "question": "Hukum bacaan Mad Lazim Mukhaffaf Kilmi terjadi apabila Mad bertemu dengan huruf yang bertanda sukun asli (tanpa tasydid) dalam satu kata dan wajib dibaca panjang enam harakat. Di dalam seluruh mushaf Al-Qur'an, hukum bacaan ini hanya terdapat pada satu kata saja (dalam Surah Yunus ayat 51 dan 91), yaitu pada lafaz ....",
       "options": [
         "آلْآنَ (aal-aana) yang artinya sekarang",
         "الضَّالِّيْنَ (adh-dhaalliin) yang artinya orang sesat",
@@ -660,46 +660,46 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "قُلْ هُوَ اللّٰهُ (qul huwalloohu) yang artinya katakanlah"
       ],
       "correctIndex": 0,
-      "explanation": "Mad Lazim Mukhaffaf Kilmi hanya ada satu kata di Al-Qur'an yaitu آلْآنَ (aal-aana)."
+      "explanation": "\"Mukhaffaf\" berarti diringankan (bertemu sukun asli tanpa tasydid). Di seluruh Al-Qur'an, contoh Mad Lazim Mukhaffaf Kilmi hanya ada pada kata \"آلْآنَ\" (QS. Yunus ayat 51 dan 91) dan wajib dibaca panjang 6 harakat."
     },
     {
       "id": "btq-21",
       "number": 21,
       "question": "Dalam hukum bacaan Lam Jalalah (lafaz الله), apabila lafaz Allah didahului oleh huruf yang berharakat fathah (ـَ) atau dhammah (ـُ), maka bunyi huruf Lam harus dibaca tebal dengan mengangkat pangkal lidah. Hukum bacaan tebal tersebut dinamakan ....",
       "options": [
-        "Tafkhim (dibaca tebal seperti bunyi Allooh)",
-        "Tarqiq (dibaca tipis seperti bunyi Allaah)",
+        "Tafkhim (dibaca tebal dengan mengangkat pangkal lidah)",
+        "Tarqiq (dibaca tipis dengan lidah mendatar)",
         "Idgham (dileburkan ke huruf berikutnya)",
         "Ikhfa (disamarkan dengan dengung dua harakat)"
       ],
       "correctIndex": 0,
-      "explanation": "Lam Jalalah didahului fathah atau dhammah dibaca tebal yang disebut Tafkhim."
+      "explanation": "Apabila huruf sebelum lafaz Allah (Lam Jalalah) berharakat fathah (ـَ) atau dhammah (ـُ), huruf Lam dibaca tebal (Tafkhim) dengan cara mengangkat pangkal lidah sehingga suaranya mantap dan penuh (seperti pada شَهِدَ اللّٰهُ dan نَصْرُ اللّٰهِ)."
     },
     {
       "id": "btq-22",
       "number": 22,
       "question": "Perhatikan bacaan basmalah berikut: \"بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ\" (Bismillaahir-rahmaanir-rahiim). Pada lafaz Jalalah \"بِسْمِ اللّٰهِ\", huruf sebelum lafaz Allah yaitu huruf Mim berharakat kasrah (مِ), sehingga cara membaca Lam Jalalah pada lafaz tersebut adalah ....",
       "options": [
-        "Tarqiq (dibaca tipis seperti bunyi Bismillaahi)",
-        "Tafkhim (dibaca tebal seperti bunyi Bismilloohi)",
+        "Tarqiq (dibaca tipis dan ringan dengan lidah mendatar)",
+        "Tafkhim (dibaca tebal dengan pangkal lidah terangkat)",
         "Iqlab (dibalik menjadi bunyi mim sukun)",
         "Qalqalah (dipantulkan dengan suara kuat)"
       ],
       "correctIndex": 0,
-      "explanation": "Pada بِسْمِ اللّٰهِ, lafaz Allah didahului harakat kasrah sehingga dibaca tipis (Tarqiq)."
+      "explanation": "Apabila lafaz Allah didahului huruf berharakat kasrah (ـِ), seperti huruf Mim kasrah pada \"بِسْمِ اللّٰهِ\" atau \"لِلّٰهِ\", maka Lam Jalalah wajib dibaca tipis (Tarqiq) dengan posisi lidah mendatar sehingga terdengar ringan."
     },
     {
       "id": "btq-23",
       "number": 23,
       "question": "Di antara potongan ayat Al-Qur'an di bawah ini, lafaz yang mengandung hukum bacaan Lam Jalalah Tafkhim (dibaca tebal) karena didahului huruf berharakat dhammah adalah ....",
       "options": [
-        "نَصْرُ اللّٰهِ (nashrulloohi) dan رَسُوْلُ اللّٰهِ (rasuululloohi)",
+        "نَصْرُ اللّٰهِ (nashrullaahi) dan رَسُوْلُ اللّٰهِ (rasuulullaahi)",
         "لِلّٰهِ رَبِّ الْعٰلَمِيْنَ (lillaahi rabbil-'aalamiin)",
         "فِيْ دِيْنِ اللّٰهِ (fii diinillaahi afwaajaa)",
         "بِسْمِ اللّٰهِ مَجْرٖىهَا (bismillaahi majreehaa)"
       ],
       "correctIndex": 0,
-      "explanation": "نَصْرُ اللّٰهِ dan رَسُوْلُ اللّٰهِ didahului harakat dhammah sehingga Lam Jalalah dibaca Tafkhim (tebal)."
+      "explanation": "Pada \"نَصْرُ اللّٰهِ\" (huruf ر berharakat dhammah) dan \"رَسُوْلُ اللّٰهِ\" (huruf ل berharakat dhammah), huruf sebelum lafaz Allah berharakat dhammah sehingga Lam Jalalah dibaca Tafkhim (tebal). Adapun لِلّٰهِ، فِيْ دِيْنِ اللّٰهِ، dan بِسْمِ اللّٰهِ semuanya didahului kasrah (Tarqiq)."
     },
     {
       "id": "btq-24",
@@ -712,7 +712,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "sukun karena waqaf setelah ya sukun"
       ],
       "correctIndex": 0,
-      "explanation": "Huruf Ra berharakat fathah (رَ) atau dhammah (رُ) wajib dibaca Tafkhim (tebal)."
+      "explanation": "Huruf Ra yang berharakat hidup fathah (رَ), fathatain (رًا), dhammah (رُ), atau dhammatain (رٌ) selalu dibaca Tafkhim (tebal). Sebaliknya, jika berharakat kasrah (رِ/رٍ) wajib dibaca Tarqiq (tipis)."
     },
     {
       "id": "btq-25",
@@ -725,7 +725,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Ra Idgham (dileburkan ke huruf berikutnya)"
       ],
       "correctIndex": 0,
-      "explanation": "Ra sukun didahului fathah (يَرْحَمُ) atau dhammah (قُرْآنٌ) dibaca Tafkhim (tebal)."
+      "explanation": "Huruf Ra sukun asli (رْ) yang huruf sebelumnya berharakat fathah (seperti يَرْحَمُ) atau berharakat dhammah (seperti قُرْآنٌ) dibaca Tafkhim (tebal)."
     },
     {
       "id": "btq-26",
@@ -738,7 +738,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Ra Ghunnah (dibaca berdengung dua harakat)"
       ],
       "correctIndex": 0,
-      "explanation": "Huruf Ra berharakat kasrah (رِزْقًا) atau kasratain (كَرِيْمٍ) dibaca Tarqiq (tipis)."
+      "explanation": "Huruf Ra yang berharakat kasrah (seperti رِزْقًا) maupun kasratain (seperti كَرِيْمٍ) selalu dibaca tipis (Ra Tarqiq). Adapun kata طَيْرًا berharakat fathatain sehingga dibaca tebal."
     },
     {
       "id": "btq-27",
@@ -751,7 +751,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Iqlab (dibaca menjadi huruf mim sukun)"
       ],
       "correctIndex": 0,
-      "explanation": "Ra sukun didahului kasrah asli dan bukan bertemu huruf isti'la (فِرْعَوْنَ) dibaca Tarqiq (tipis)."
+      "explanation": "Apabila huruf Ra sukun (رْ) didahului oleh huruf berharakat kasrah asli dalam satu kata dan huruf sesudahnya bukan huruf isti'la (seperti huruf 'Ain pada فِرْعَوْنَ), maka huruf Ra wajib dibaca tipis (Tarqiq)."
     },
     {
       "id": "btq-28",
@@ -764,7 +764,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Ra Bighunnah (dibaca berdengung panjang)"
       ],
       "correctIndex": 0,
-      "explanation": "Ra disukunkan karena waqaf dan sebelumnya Ya sukun (خَبِيْرٌ، قَدِيْرٌ) dibaca Tarqiq (tipis)."
+      "explanation": "Huruf Ra yang mati karena berhenti (waqaf) dan tepat sebelumnya didahului huruf Ya sukun (يْ), seperti pada خَبِيْرٌ dan قَدِيْرٌ, wajib dibaca tipis (Ra Tarqiq)."
     },
     {
       "id": "btq-29",
@@ -777,7 +777,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Ra Syamsiyah (dileburkan ke huruf berikutnya)"
       ],
       "correctIndex": 0,
-      "explanation": "Pada وَالْعَصْرِ saat waqaf, Ra sukun didahului huruf mati dan sebelumnya fathah sehingga dibaca Tafkhim (tebal)."
+      "explanation": "Saat berhenti (waqaf) pada kata \"وَالْعَصْرِ\", huruf Ra menjadi mati dan sebelumnya juga huruf mati (صْ), sehingga penentuannya melihat harakat huruf sebelum صْ yaitu 'Ain yang berharakat fathah (عَ). Karena itu saat waqaf dibaca tebal (Ra Tafkhim), sedangkan jika dibaca sambung (washal) menjadi \"wal-'ashri\" (kasrah) dibaca tipis."
     },
     {
       "id": "btq-30",
@@ -790,7 +790,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "harus dibaca memantul seperti huruf qalqalah"
       ],
       "correctIndex": 0,
-      "explanation": "Jawazul Wajhain pada kata فِرْقٍ artinya boleh dibaca tebal (tafkhim) maupun tipis (tarqiq)."
+      "explanation": "Pada kata \"فِرْقٍ\", huruf Ra sukun didahului kasrah asli (فِ) lalu bertemu huruf isti'la Qaf yang berharakat kasrah (قِ). Karena Qaf berharakat kasrah saat dibaca sambung (washal), sifat tebalnya melemah sehingga hukumnya disebut Jawazul Wajhain (boleh dibaca tebal/tafkhim ataupun tipis/tarqiq)."
     }
   ],
   "ipas": [
@@ -805,7 +805,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "energi gerak berubah menjadi energi bunyi"
       ],
       "correctIndex": 0,
-      "explanation": "Mikser dan blender mengubah energi listrik menjadi energi gerak."
+      "explanation": "Mikser dan blender membutuhkan aliran energi listrik untuk memutar motor penggerak pisau atau pengocoknya, sehingga terjadi perubahan energi listrik menjadi energi gerak (kinetik). Sebagian kecil energi juga menghasilkan bunyi dan panas, namun fungsi utamanya adalah energi gerak."
     },
     {
       "id": "ipas-2",
@@ -818,7 +818,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "energi cahaya menjadi energi panas"
       ],
       "correctIndex": 0,
-      "explanation": "Setrika listrik dan penanak nasi (rice cooker) mengubah energi listrik menjadi energi panas."
+      "explanation": "Setrika listrik dan penanak nasi (rice cooker) memiliki elemen pemanas yang dialiri arus listrik. Kedua alat tersebut mengubah energi listrik menjadi energi panas (kalor) untuk melicinkan pakaian serta mematangkan beras menjadi nasi."
     },
     {
       "id": "ipas-3",
@@ -831,7 +831,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "energi cahaya menjadi energi kimia dan gerak"
       ],
       "correctIndex": 0,
-      "explanation": "Lilin dan kompor gas membakar bahan bakar (energi kimia) menjadi energi panas dan cahaya."
+      "explanation": "Lilin (terbuat dari parafin) dan bahan bakar gas elpiji di dalam kompor menyimpan energi kimia. Saat dinyalakan melalui pembakaran, energi kimia tersebut berubah menjadi energi panas dan energi cahaya."
     },
     {
       "id": "ipas-4",
@@ -844,7 +844,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "energi panas menjadi energi listrik lalu bunyi"
       ],
       "correctIndex": 0,
-      "explanation": "Dinamo sepeda mengubah energi gerak roda menjadi energi listrik untuk menyalakan lampu (cahaya)."
+      "explanation": "Saat sepeda dikayuh, putaran roda menggerakkan bagian dinamo (energi gerak). Di dalam dinamo terjadi induksi elektromagnetik yang menghasilkan arus listrik (energi listrik) untuk menyalakan lampu depan sepeda (energi cahaya)."
     },
     {
       "id": "ipas-5",
@@ -857,7 +857,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "energi gerak menjadi energi kimia"
       ],
       "correctIndex": 0,
-      "explanation": "Kertas spiral berputar di atas lilin membuktikan energi panas dapat berubah menjadi energi gerak."
+      "explanation": "Api lilin memanaskan udara tepat di atasnya sehingga udara memuai, menjadi lebih ringan, lalu mengalir naik (aliran konveksi udara). Aliran udara hangat yang naik mendorong kertas spiral sehingga berputar. Peristiwa ini membuktikan perubahan energi panas menjadi energi gerak."
     },
     {
       "id": "ipas-6",
@@ -870,7 +870,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bagian kelopak bunga yang berwarna-warni"
       ],
       "correctIndex": 0,
-      "explanation": "Fotosintesis terjadi di bagian daun yang mengandung klorofil (zat hijau daun)."
+      "explanation": "Fotosintesis terutama berlangsung pada bagian daun tumbuhan hijau karena di dalam daun terdapat banyak klorofil (zat hijau daun) sebagai penangkap energi cahaya matahari serta stomata (mulut daun) sebagai tempat keluar masuknya gas."
     },
     {
       "id": "ipas-7",
@@ -883,7 +883,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "gula pasir, gas nitrogen, cahaya lampu, dan bunga"
       ],
       "correctIndex": 0,
-      "explanation": "Empat syarat utama fotosintesis: air, karbon dioksida, cahaya matahari, dan klorofil."
+      "explanation": "Empat kebutuhan utama fotosintesis sesuai buku IPAS Kelas IV adalah: (1) air yang diserap akar dan diangkut ke daun, (2) gas karbon dioksida (CO2) yang masuk melalui stomata daun, (3) cahaya matahari sebagai sumber energi, dan (4) klorofil (zat hijau daun) yang menangkap cahaya."
     },
     {
       "id": "ipas-8",
@@ -896,7 +896,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menyuburkan tanah pertanian di sawah"
       ],
       "correctIndex": 0,
-      "explanation": "Gas oksigen (O2) hasil fotosintesis dibutuhkan manusia dan hewan untuk bernapas."
+      "explanation": "Hasil fotosintesis tumbuhan berupa karbohidrat/glukosa (sebagai makanan dan cadangan energi tumbuhan) dan gas oksigen (O2). Gas oksigen dilepaskan melalui stomata ke udara bebas dan sangat dibutuhkan manusia serta hewan untuk bernapas."
     },
     {
       "id": "ipas-9",
@@ -909,7 +909,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "pengrajin memahat balok kayu menjadi patung burung"
       ],
       "correctIndex": 0,
-      "explanation": "Memukul bola yang datang ke arah kita mengubah arah gerak bola tersebut."
+      "explanation": "Ketika pemain kasti memukul bola yang datang ke arahnya, bola yang semula melaju ke arah pemukul berbalik memantul ke arah lain, membuktikan gaya dapat mengubah arah gerak benda. Menangkap bola = menghentikan benda bergerak; mendorong meja = benda diam jadi bergerak; memahat kayu = mengubah bentuk benda."
     },
     {
       "id": "ipas-10",
@@ -922,7 +922,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "mengubah benda diam menjadi bergerak"
       ],
       "correctIndex": 0,
-      "explanation": "Menekan dan meremas plastisin membuktikan gaya dapat mengubah bentuk benda."
+      "explanation": "Menekan, meremas, atau membentuk adonan plastisin dan tanah liat membuktikan pengaruh gaya yang dapat mengubah bentuk suatu benda."
     },
     {
       "id": "ipas-11",
@@ -935,7 +935,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "gaya listrik statis pada penggaris plastik"
       ],
       "correctIndex": 0,
-      "explanation": "Busur panah dan ketapel memanfaatkan sifat kelenturan benda sehingga menggunakan gaya pegas."
+      "explanation": "Gaya pegas adalah gaya yang timbul akibat sifat elastis atau lentur suatu benda (seperti per, karet ketapel, tali busur panah, dan trampolin) yang kembali ke bentuk semula setelah ditarik atau ditekan."
     },
     {
       "id": "ipas-12",
@@ -948,7 +948,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "gaya pegas dahan pohon"
       ],
       "correctIndex": 0,
-      "explanation": "Buah jatuh ke bawah karena tarikan gaya gravitasi Bumi."
+      "explanation": "Semua benda bermassa di sekitar Bumi ditarik menuju pusat Bumi oleh gaya gravitasi Bumi, sehingga buah yang matang di pohon akan selalu jatuh ke arah tanah (bawah)."
     },
     {
       "id": "ipas-13",
@@ -961,7 +961,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "memutar melingkar mengikuti bentuk roda"
       ],
       "correctIndex": 0,
-      "explanation": "Arah gaya gesek selalu berlawanan dengan arah gerak benda."
+      "explanation": "Gaya gesek bekerja melawan atau menghambat laju benda pada bidang sentuh dua permukaan, sehingga arah gaya gesek selalu berlawanan arah dengan arah gerak benda."
     },
     {
       "id": "ipas-14",
@@ -974,7 +974,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menghaluskan permukaan lantai keramik dengan lilin"
       ],
       "correctIndex": 0,
-      "explanation": "Alur kembangan ban dan pul sepatu bola memperbesar gaya gesek agar tidak terpeleset."
+      "explanation": "Alur kembangan pada ban kendaraan dan pul tajam pada sepatu bola dibuat kasar/bertekstur untuk memperbesar gaya gesek dengan jalan atau rumput agar tidak tergelincir. Sebaliknya, oli, roda, dan permukaan licin berfungsi memperkecil gaya gesek."
     },
     {
       "id": "ipas-15",
@@ -987,7 +987,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menghilangkan gaya magnet pada logam besi lemari"
       ],
       "correctIndex": 0,
-      "explanation": "Memasang roda dan memberi oli bertujuan memperkecil gaya gesek agar benda mudah digerakkan."
+      "explanation": "Memasang roda di bawah benda berat mengubah gesekan geser menjadi gesekan gelinding yang jauh lebih kecil, sedangkan oli melicinkan permukaan logam. Keduanya bertujuan memperkecil gaya gesek agar lemari mudah didorong dan engsel pintu tidak macet."
     },
     {
       "id": "ipas-16",
@@ -1000,7 +1000,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "salah satu magnet kehilangan sifat kemagnetannya"
       ],
       "correctIndex": 0,
-      "explanation": "Kutub magnet yang senama (U-U atau S-S) jika didekatkan akan saling tolak-menolak."
+      "explanation": "Sesuai sifat dasar kutub magnet: apabila dua kutub yang senama/sejenis didekatkan (Utara dengan Utara atau Selatan dengan Selatan), keduanya akan saling tolak-menolak. Sebaliknya, kutub yang tidak senama (Utara dengan Selatan) akan saling tarik-menarik."
     },
     {
       "id": "ipas-17",
@@ -1013,7 +1013,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "batu kerikil, sendok plastik, dan kain katun"
       ],
       "correctIndex": 0,
-      "explanation": "Paku besi, jarum jahit, dan penjepit kertas baja semuanya terbuat dari logam magnetis."
+      "explanation": "Paku besi, jarum jahit, dan penjepit kertas baja terbuat dari bahan feromagnetik (besi dan baja) yang ditarik kuat oleh magnet. Perlu diingat: tidak semua logam dapat ditarik magnet; aluminium, tembaga, emas, dan perak seperti halnya kayu, karet, plastik, serta kaca tidak ditarik magnet."
     },
     {
       "id": "ipas-18",
@@ -1026,7 +1026,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "peta jalur transportasi dan pariwisata daerah"
       ],
       "correctIndex": 0,
-      "explanation": "Peta topografi dan peta korografi termasuk peta umum, bukan peta khusus (tematik)."
+      "explanation": "Peta umum menggambarkan kenampakan permukaan bumi secara menyeluruh (baik kenampakan alam maupun buatan), contohnya peta topografi, peta korografi, dan peta dunia/atlas. Adapun peta curah hujan, kepadatan penduduk, dan pariwisata adalah peta khusus (tematik) yang hanya memuat satu tema tertentu."
     },
     {
       "id": "ipas-19",
@@ -1039,7 +1039,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "simbol titik pada legenda peta"
       ],
       "correctIndex": 0,
-      "explanation": "Skala 1 : 2.000.000 ditulis dengan perbandingan angka sehingga disebut skala angka/numerik."
+      "explanation": "Skala peta yang ditulis dalam bentuk perbandingan bilangan seperti 1 : 2.000.000 (artinya 1 cm pada peta mewakili 2.000.000 cm atau 20 km jarak sebenarnya) disebut skala angka atau skala numerik."
     },
     {
       "id": "ipas-20",
@@ -1052,7 +1052,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "garis astronomis yang menunjukkan letak lintang"
       ],
       "correctIndex": 0,
-      "explanation": "Kotak keterangan arti simbol-simbol pada peta disebut legenda."
+      "explanation": "Legenda adalah kolom keterangan pada peta yang menjelaskan makna setiap simbol, warna, titik, atau garis yang digunakan pada peta agar pembaca mudah memahaminya."
     },
     {
       "id": "ipas-21",
@@ -1065,7 +1065,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "lembah curam di antara dua tebing batu"
       ],
       "correctIndex": 0,
-      "explanation": "Wilayah datar ketinggian 0–200 mdpl yang cocok untuk pertanian, perumahan, perkantoran, dan industri adalah dataran rendah."
+      "explanation": "Dataran rendah adalah wilayah daratan luas yang relatif datar dengan ketinggian 0 sampai 200 meter di atas permukaan laut (mdpl). Karena topografinya landai dan akses transportasi mudah, wilayah dataran rendah seperti Sidoarjo dan Surabaya berkembang pesat untuk permukiman, pertanian, perdagangan, dan industri."
     },
     {
       "id": "ipas-22",
@@ -1078,7 +1078,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "tanjung yang menjorok jauh ke lautan"
       ],
       "correctIndex": 0,
-      "explanation": "Cekungan luas di daratan yang terisi air dan dikelilingi daratan disebut danau."
+      "explanation": "Danau adalah cekungan luas di daratan yang terisi air dan dikelilingi daratan. Adapun selat adalah laut sempit di antara dua pulau, teluk adalah bagian laut yang menjorok ke daratan, dan tanjung adalah daratan yang menjorok ke laut."
     },
     {
       "id": "ipas-23",
@@ -1091,7 +1091,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "suhu udara pada ruangan tertutup"
       ],
       "correctIndex": 0,
-      "explanation": "Rata-rata keadaan cuaca di wilayah luas dalam jangka waktu puluhan tahun disebut iklim."
+      "explanation": "Perbedaan utama cuaca dan iklim terletak pada luas wilayah dan rentang waktunya: cuaca terjadi pada wilayah sempit dalam waktu singkat (jam atau hari) dan cepat berubah, sedangkan iklim adalah rata-rata kondisi cuaca pada wilayah sangat luas dalam jangka waktu panjang (puluhan tahun)."
     },
     {
       "id": "ipas-24",
@@ -1104,7 +1104,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "musim salju dan musim badai es"
       ],
       "correctIndex": 0,
-      "explanation": "Wilayah beriklim tropis seperti Indonesia memiliki dua musim, yaitu musim hujan dan musim kemarau."
+      "explanation": "Karena terletak di sekitar garis khatulistiwa (0° lintang), Indonesia menerima penyinaran matahari hampir merata sepanjang tahun dan beriklim tropis, sehingga hanya memiliki dua musim utama yaitu musim hujan dan musim kemarau."
     },
     {
       "id": "ipas-25",
@@ -1117,12 +1117,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "musim dingin, musim es abadi, musim salju, dan musim badai"
       ],
       "correctIndex": 0,
-      "explanation": "Wilayah beriklim subtropis dan sedang memiliki empat musim: semi, panas, gugur, dan dingin."
+      "explanation": "Wilayah yang terletak di belahan bumi beriklim subtropis dan sedang (seperti Jepang, Korea Selatan, dan Inggris) mengalami empat musim bergantian dalam setahun: musim semi (spring), musim panas (summer), musim gugur (autumn), dan musim dingin (winter)."
     },
     {
       "id": "ipas-26",
       "number": 26,
-      "question": "Efek rumah kaca adalah proses terperangkapnya panas matahari di atmosfer Bumi oleh lapisan gas-gas rumah kaca. Gas emisi karbon utama yang paling banyak dihasilkan dari pembakaran bahan bakar fosil kendaraan bermotor dan pabrik industri sehingga memicu pemanasan global adalah ....",
+      "question": "Efek rumah kaca alami membantu menjaga Bumi tetap hangat, tetapi peningkatan gas emisi karbon secara berlebihan di atmosfer membuat terlalu banyak panas matahari terperangkap dan memicu pemanasan global. Gas emisi karbon utama yang paling banyak dihasilkan dari pembakaran bahan bakar fosil kendaraan bermotor dan pabrik industri adalah ....",
       "options": [
         "gas karbon dioksida (CO2) di atmosfer",
         "gas oksigen (O2) hasil fotosintesis daun",
@@ -1130,7 +1130,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "uap air bersih dari embun pagi hari"
       ],
       "correctIndex": 0,
-      "explanation": "Gas emisi karbon utama penyebab efek rumah kaca dan pemanasan global adalah karbon dioksida (CO2)."
+      "explanation": "Sebenarnya efek rumah kaca alami menjaga suhu Bumi agar tidak membeku dan tetap layak dihuni. Namun, pembakaran bahan bakar fosil (bensin, solar, batu bara) dari kendaraan dan pabrik melepaskan gas karbon dioksida (CO2) secara berlebihan, sehingga meningkatkan efek rumah kaca dan memicu pemanasan global (Global Warming)."
     },
     {
       "id": "ipas-27",
@@ -1143,7 +1143,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bertambah luasnya daratan pulau-pulau kecil di laut"
       ],
       "correctIndex": 0,
-      "explanation": "Pemanasan global menyebabkan es di kutub mencair sehingga permukaan air laut naik."
+      "explanation": "Kenaikan suhu rata-rata Bumi akibat pemanasan global menyebabkan lapisan es di Kutub Utara dan Kutub Selatan mencair. Akibatnya, volume air laut bertambah dan permukaan air laut naik sehingga mengancam kawasan pesisir serta pulau-pulau kecil."
     },
     {
       "id": "ipas-28",
@@ -1156,7 +1156,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "pelestarian hutan lindung dan cagar alam"
       ],
       "correctIndex": 0,
-      "explanation": "Penebangan dan pembakaran hutan (deforestasi) mengurangi tumbuhan penyerap karbon dioksida."
+      "explanation": "Tumbuhan dan pepohonan di hutan menyerap gas karbon dioksida (CO2) untuk berfotosintesis. Penebangan dan pembakaran hutan secara liar (deforestasi) tidak hanya melepaskan asap karbon dalam jumlah besar, tetapi juga menghilangkan penyerap alami CO2 di Bumi."
     },
     {
       "id": "ipas-29",
@@ -1169,7 +1169,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menggunakan kendaraan bermotor untuk jarak yang sangat dekat"
       ],
       "correctIndex": 0,
-      "explanation": "Menghemat listrik, bersepeda, dan menanam pohon dapat mengurangi emisi karbon sehari-hari."
+      "explanation": "Anak kelas 4 SD dapat ikut mengurangi emisi karbon dengan tindakan nyata: mematikan lampu/alat listrik bila tidak digunakan, berjalan kaki atau bersepeda untuk jarak dekat, menanam pohon, serta tidak membakar sampah plastik sembarangan."
     },
     {
       "id": "ipas-30",
@@ -1182,22 +1182,22 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "energi gerak angin menjadi energi panas matahari"
       ],
       "correctIndex": 0,
-      "explanation": "Panel surya mengubah energi cahaya matahari langsung menjadi energi listrik ramah lingkungan."
+      "explanation": "Panel surya (solar cell) memanfaatkan energi terbarukan dari cahaya matahari yang melimpah dan mengubahnya langsung menjadi energi listrik tanpa menghasilkan asap atau gas karbon dioksida."
     }
   ],
   "mtk": [
     {
       "id": "mtk-1",
       "number": 1,
-      "question": "Dalam pelajaran Matematika kelas empat, bilangan cacah merupakan himpunan bilangan bulat yang dimulai dari angka nol dan terus bertambah satu (0, 1, 2, 3, ..., 10.000). Di bawah ini yang BUKAN termasuk anggota bilangan cacah adalah ....",
+      "question": "Dalam pelajaran Matematika kelas empat, bilangan cacah merupakan himpunan bilangan bulat tidak negatif yang dimulai dari angka nol dan terus bertambah satu tanpa batas (0, 1, 2, 3, ...), yang pada bab awal dipelajari sampai 10.000. Di bawah ini yang BUKAN termasuk anggota bilangan cacah adalah ....",
       "options": [
         "bilangan negatif lima (-5) dan pecahan 1/2",
         "bilangan nol (0) yang berada paling awal",
         "bilangan seribu dua ratus lima puluh (1.250)",
-        "bilangan sepuluh ribu (10.000) yang paling besar"
+        "bilangan sepuluh ribu (10.000)"
       ],
       "correctIndex": 0,
-      "explanation": "Bilangan cacah dimulai dari 0, 1, 2, 3, ... sehingga bilangan negatif (-5) dan pecahan (1/2) bukan bilangan cacah."
+      "explanation": "Bilangan cacah adalah himpunan bilangan bulat yang dimulai dari 0 dan terus bertambah satu tanpa batas akhir (0, 1, 2, 3, ..., 10.000, dan seterusnya—10.000 hanyalah batas materi bab awal kelas 4). Karena tidak boleh bernilai negatif dan bukan pecahan, maka -5 dan 1/2 BUKAN bilangan cacah."
     },
     {
       "id": "mtk-2",
@@ -1210,7 +1210,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "delapan puluh enam ribu tujuh puluh sembilan"
       ],
       "correctIndex": 0,
-      "explanation": "Lambang bilangan 8.679 dibaca delapan ribu enam ratus tujuh puluh sembilan."
+      "explanation": "Pada bilangan 8.679: angka 8 di nilai ribuan (delapan ribu), angka 6 di nilai ratusan (enam ratus), angka 7 di nilai puluhan (tujuh puluh), dan angka 9 di nilai satuan (sembilan). Jadi, 8.679 dibaca \"delapan ribu enam ratus tujuh puluh sembilan\"."
     },
     {
       "id": "mtk-3",
@@ -1223,7 +1223,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "718 dengan tiga digit angka tanpa nilai ribuan"
       ],
       "correctIndex": 0,
-      "explanation": "Tujuh ribu delapan belas ditulis 7.018 (ratusan kosong diisi angka 0)."
+      "explanation": "Bilangan \"tujuh ribu delapan belas\" terdiri atas 7 ribuan (7.000), 0 ratusan (tidak ada nilai ratusan sehingga wajib ditulis angka 0), dan 18 (1 puluhan + 8 satuan). Jika digabung menjadi 7.018."
     },
     {
       "id": "mtk-4",
@@ -1236,7 +1236,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menempati tempat puluhan dan bernilai 70"
       ],
       "correctIndex": 0,
-      "explanation": "Pada 9.747, angka 7 pertama menempati nilai tempat ratusan yang bernilai 700."
+      "explanation": "Pada bilangan 9.747: 9 menempati ribuan (9.000), angka 7 pertama menempati ratusan (bernilai 700), 4 menempati puluhan (40), dan angka 7 kedua menempati satuan (bernilai 7)."
     },
     {
       "id": "mtk-5",
@@ -1249,7 +1249,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "5 + 9 + 5 + 2"
       ],
       "correctIndex": 0,
-      "explanation": "Dekomposisi 5.952 = 5.000 + 900 + 50 + 2."
+      "explanation": "Dekomposisi adalah menguraikan bilangan menjadi jumlah nilai angka tiap tempatnya: 5 ribuan (5.000) + 9 ratusan (900) + 5 puluhan (50) + 2 satuan (2) = 5.000 + 900 + 50 + 2."
     },
     {
       "id": "mtk-6",
@@ -1262,7 +1262,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "9.774"
       ],
       "correctIndex": 0,
-      "explanation": "Komposisi 9 ribuan + 7 ratusan + 4 puluhan + 7 satuan = 9.747."
+      "explanation": "Komposisi (penyusunan kembali) bilangan dari 9 ribuan (9.000) + 7 ratusan (700) + 4 puluhan (40) + 7 satuan (7) menghasilkan lambang bilangan 9.747."
     },
     {
       "id": "mtk-7",
@@ -1275,7 +1275,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "6.458 > 6.485 (lebih dari)"
       ],
       "correctIndex": 0,
-      "explanation": "Ribuan (6=6) dan ratusan (4=4) sama, pada puluhan 8 > 5 sehingga 6.485 > 6.458."
+      "explanation": "Bandingkan dari nilai tempat paling kiri: ribuan sama (6 = 6), ratusan sama (4 = 4), lalu pada nilai tempat puluhan 8 lebih besar dari 5 (8 > 5). Jadi, 6.485 > 6.458 (6.485 lebih dari 6.458)."
     },
     {
       "id": "mtk-8",
@@ -1288,7 +1288,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "4.302, 4.320, 4.230, 4.203"
       ],
       "correctIndex": 0,
-      "explanation": "Urutan bilangan dari terbesar ke terkecil: 4.320, 4.302, 4.230, 4.203."
+      "explanation": "Keempat bilangan memiliki ribuan yang sama (4). Bandingkan ratusannya: 3 ratusan (4.320 dan 4.302) lebih besar daripada 2 ratusan (4.230 dan 4.203). Pada kelompok 4.3xx, 2 puluhan > 0 puluhan (4.320 > 4.302). Pada kelompok 4.2xx, 3 puluhan > 0 puluhan (4.230 > 4.203). Jadi urutannya: 4.320, 4.302, 4.230, 4.203."
     },
     {
       "id": "mtk-9",
@@ -1301,7 +1301,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "753 buah buku bacaan"
       ],
       "correctIndex": 0,
-      "explanation": "485 + 368 = 853 buah buku."
+      "explanation": "Dengan penjumlahan bersusun: satuan 5 + 8 = 13 (tulis 3, simpan 1 puluhan); puluhan 1 + 8 + 6 = 15 (tulis 5, simpan 1 ratusan); ratusan 1 + 4 + 3 = 8. Jadi, 485 + 368 = 853 buah buku."
     },
     {
       "id": "mtk-10",
@@ -1314,7 +1314,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "544 buah jeruk segar"
       ],
       "correctIndex": 0,
-      "explanation": "Sisa jeruk = 924 - 468 = 456 buah jeruk."
+      "explanation": "Dengan pengurangan bersusun meminjam: 14 - 8 = 6 (satuan); sisa 1 puluhan meminjam 1 ratusan menjadi 11 - 6 = 5 (puluhan); sisa 8 ratusan dikurangi 4 ratusan = 4. Jadi, 924 - 468 = 456 buah jeruk."
     },
     {
       "id": "mtk-11",
@@ -1327,7 +1327,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "94 butir kelereng"
       ],
       "correctIndex": 0,
-      "explanation": "Jumlah kelereng = 14 x 6 = 84 butir."
+      "explanation": "Jumlah kelereng = 14 kantong × 6 butir = (10 × 6) + (4 × 6) = 60 + 24 = 84 butir kelereng."
     },
     {
       "id": "mtk-12",
@@ -1340,7 +1340,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "16 pohon apel"
       ],
       "correctIndex": 0,
-      "explanation": "Banyak pohon apel = 72 : 6 = 12 pohon."
+      "explanation": "Banyak pohon apel = jumlah seluruh apel ÷ apel tiap pohon = 72 ÷ 6 = 12 pohon apel (dapat dicek balik: 12 × 6 = 72)."
     },
     {
       "id": "mtk-13",
@@ -1353,7 +1353,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "6, 14, 21, 28, 35"
       ],
       "correctIndex": 0,
-      "explanation": "Kelipatan 6 kurang dari 35 = {6, 12, 18, 24, 30}."
+      "explanation": "Kelipatan 6 diperoleh dari: 6×1 = 6, 6×2 = 12, 6×3 = 18, 6×4 = 24, 6×5 = 30, dan 6×6 = 36 (sudah melebihi 35). Jadi kelipatan 6 yang kurang dari 35 adalah 6, 12, 18, 24, dan 30."
     },
     {
       "id": "mtk-14",
@@ -1366,7 +1366,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "1, 3, 5, 6, 10, dan 12"
       ],
       "correctIndex": 0,
-      "explanation": "Faktor 12 dari perkalian 1x12, 2x6, 3x4 = {1, 2, 3, 4, 6, 12}."
+      "explanation": "Carilah semua pasangan perkalian bilangan asli yang menghasilkan 12: 1 × 12 = 12, 2 × 6 = 12, dan 3 × 4 = 12. Jadi faktor dari 12 secara lengkap adalah 1, 2, 3, 4, 6, dan 12."
     },
     {
       "id": "mtk-15",
@@ -1379,7 +1379,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "1/4 bagian dari seluruh kue bolu"
       ],
       "correctIndex": 0,
-      "explanation": "1 potong dari 8 potongan sama besar dinyatakan sebagai pecahan 1/8."
+      "explanation": "Ayah memakan 1 bagian (pembilang = 1) dari keseluruhan 8 potongan yang sama besar (penyebut = 8), sehingga dinyatakan sebagai pecahan 1/8 bagian. Adapun 2/8 adalah bagian yang dimakan kakak."
     },
     {
       "id": "mtk-16",
@@ -1392,7 +1392,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "1/8, 1/10, 1/2, 1/4"
       ],
       "correctIndex": 0,
-      "explanation": "Untuk pembilang 1, penyebut makin besar nilainya makin kecil: 1/10, 1/8, 1/4, 1/2."
+      "explanation": "Pada pecahan berpembilang 1 (misalnya 1 roti dibagi sama rata), semakin besar penyebutnya berarti roti dibagi semakin banyak orang, sehingga tiap potong semakin kecil nilainya. Jadi urutan dari paling kecil ke paling besar adalah 1/10, 1/8, 1/4, 1/2."
     },
     {
       "id": "mtk-17",
@@ -1405,7 +1405,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         ">= (18/42 lebih dari sama dengan 1/2)"
       ],
       "correctIndex": 0,
-      "explanation": "18/42 disederhanakan (:6) menjadi 3/7. Perkalian silang 3x2 (6) < 1x7 (7), maka 18/42 < 1/2."
+      "explanation": "Sederhanakan 18/42 dengan membagi pembilang dan penyebutnya dengan 6: (18÷6)/(42÷6) = 3/7. Bandingkan 3/7 dengan 1/2 menggunakan perkalian silang: 3 × 2 = 6 dan 1 × 7 = 7. Karena 6 < 7, maka 18/42 < 1/2 (18/42 kurang dari 1/2)."
     },
     {
       "id": "mtk-18",
@@ -1418,7 +1418,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "6/8 yang memiliki pembilang enam"
       ],
       "correctIndex": 0,
-      "explanation": "2/4 = (2x2)/(4x2) = 4/8."
+      "explanation": "Untuk mencari pecahan senilai, pembilang dan penyebut harus dikalikan dengan bilangan bukan nol yang sama: (2 × 2) / (4 × 2) = 4/8. Keduanya sama-sama bernilai setengah (1/2)."
     },
     {
       "id": "mtk-19",
@@ -1431,7 +1431,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "2/7 meter pita"
       ],
       "correctIndex": 0,
-      "explanation": "12/28 dibagi FPB-nya (4) menjadi (12:4)/(28:4) = 3/7."
+      "explanation": "Faktor Persekutuan Terbesar (FPB) dari 12 dan 28 adalah 4. Bagi pembilang dan penyebut dengan 4: (12 ÷ 4) / (28 ÷ 4) = 3/7 meter pita. Karena 3 dan 7 tidak dapat dibagi lagi selain 1, 3/7 sudah paling sederhana."
     },
     {
       "id": "mtk-20",
@@ -1444,7 +1444,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "3,10"
       ],
       "correctIndex": 0,
-      "explanation": "Pecahan 3/10 memiliki 1 angka di belakang koma yaitu 0,3."
+      "explanation": "Pecahan berpenyebut 10 (persepuluhan) selalu memiliki 1 angka di belakang tanda koma. Jadi, 3/10 = 0,3 (sedangkan 0,03 adalah 3/100)."
     },
     {
       "id": "mtk-21",
@@ -1457,7 +1457,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "angka 3 puluhan dan angka 5 satuan"
       ],
       "correctIndex": 0,
-      "explanation": "Pada 0,35: angka 3 menempati persepuluhan (0,3) dan angka 5 menempati perseratusan (0,05)."
+      "explanation": "Pada bilangan desimal 0,35: angka 0 di depan koma menempati satuan, angka pertama di belakang koma (3) menempati nilai tempat persepuluhan (0,3), dan angka kedua di belakang koma (5) menempati nilai tempat perseratusan (0,05)."
     },
     {
       "id": "mtk-22",
@@ -1470,7 +1470,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "0,01 dan 1%"
       ],
       "correctIndex": 0,
-      "explanation": "1/25 = (1x4)/(25x4) = 4/100 = 0,04 = 4%."
+      "explanation": "Ubah penyebut 25 menjadi 100 dengan mengalikan pembilang dan penyebut dengan 4: 1/25 = (1×4)/(25×4) = 4/100. Bentuk desimal perseratusan adalah dua angka di belakang koma = 0,04, dan bentuk persennya adalah 4%."
     },
     {
       "id": "mtk-23",
@@ -1483,7 +1483,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "35,0"
       ],
       "correctIndex": 0,
-      "explanation": "35% = 35/100 = 0,35."
+      "explanation": "Persen artinya perseratus (per 100), sehingga 35% = 35/100. Bilangan perseratusan memiliki dua angka di belakang tanda koma, yaitu 0,35."
     },
     {
       "id": "mtk-24",
@@ -1496,7 +1496,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "24 buah kancing baju"
       ],
       "correctIndex": 0,
-      "explanation": "Pola bertambah 3: U1=3, U2=6, U3=9, U4=12, U5=15, U6=18 kancing."
+      "explanation": "Selisih tiap susunan adalah bertambah 3 (+3): ke-1 = 3, ke-2 = 6, ke-3 = 9, ke-4 = 12, ke-5 = 12 + 3 = 15, dan susunan ke-6 = 15 + 3 = 18 buah kancing baju."
     },
     {
       "id": "mtk-25",
@@ -1509,7 +1509,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "42 dan 48 (aturan ditambah 6)"
       ],
       "correctIndex": 0,
-      "explanation": "Pola bertambah 4 (+4): setelah 36 adalah 40 dan 44."
+      "explanation": "Cek selisih antarbilangan: 28 - 24 = 4, 32 - 28 = 4, 36 - 32 = 4. Jadi aturannya ditambah 4 (+4): 36 + 4 = 40, kemudian 40 + 4 = 44."
     },
     {
       "id": "mtk-26",
@@ -1522,7 +1522,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "15"
       ],
       "correctIndex": 0,
-      "explanation": "Barisan ganjil (+2): 1, 3, 5, 7, 9, 11, 13, 15, 17, 19 (suku ke-10 = 19)."
+      "explanation": "Pola bilangan ganjil selalu bertambah 2 (+2): suku ke-1 = 1, ke-2 = 3, ke-3 = 5, ke-4 = 7, ke-5 = 9, ke-6 = 11, ke-7 = 13, ke-8 = 15, ke-9 = 17, dan suku ke-10 = 19 (atau dengan cara cepat: 2 × 10 - 1 = 19)."
     },
     {
       "id": "mtk-27",
@@ -1535,7 +1535,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "81 buah kursi penonton"
       ],
       "correctIndex": 0,
-      "explanation": "Baris kursi (+5): U1=8, U2=13, U3=18, U4=23, U5=28, U6=33, U7=38, U8=43. Jumlah U6 + U8 = 33 + 43 = 76."
+      "explanation": "Selisih antarsuku adalah +5 (13 - 8 = 5). Lanjutkan barisannya: baris ke-5 = 28, baris ke-6 = 33, baris ke-7 = 38, baris ke-8 = 43. Jumlah kursi baris ke-6 dan ke-8 adalah 33 + 43 = 76 kursi."
     },
     {
       "id": "mtk-28",
@@ -1548,7 +1548,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "36 buah tomat segar"
       ],
       "correctIndex": 0,
-      "explanation": "Panen tomat (-9): H1=73, H2=64, H3=55, H4=46, H5=37, H6=28 buah."
+      "explanation": "Pola panen tomat mengecil dengan aturan dikurangi 9 (-9) setiap hari (73 - 64 = 9). Lanjutkan pengurangannya: hari ke-4 = 46, hari ke-5 = 46 - 9 = 37, hari ke-6 = 37 - 9 = 28 buah tomat."
     },
     {
       "id": "mtk-29",
@@ -1561,7 +1561,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "64 (aturan dikurangi 7)"
       ],
       "correctIndex": 0,
-      "explanation": "Pola mengecil dikurangi 8 (-8): 71 - 8 = 63."
+      "explanation": "Hitung selisih penurunan tiap suku: 95 - 87 = 8, 87 - 79 = 8, 79 - 71 = 8. Jadi aturannya selalu dikurangi 8 (-8), sehingga bilangan berikutnya adalah 71 - 8 = 63."
     },
     {
       "id": "mtk-30",
@@ -1574,7 +1574,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "70 kartu poin tersisa"
       ],
       "correctIndex": 0,
-      "explanation": "Sisa kartu: P1=85, P2=70, P3=55, P4=40 kartu poin."
+      "explanation": "Dari mula-mula 100 kartu berkurang 15 tiap putaran: setelah putaran ke-1 = 100 - 15 = 85; ke-2 = 85 - 15 = 70; ke-3 = 70 - 15 = 55; dan setelah putaran ke-4 = 55 - 15 = 40 kartu tersisa."
     }
   ],
   "pai": [
@@ -1589,7 +1589,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bintang-bintang yang bersinar di malam hari"
       ],
       "correctIndex": 0,
-      "explanation": "Al-Hujurat artinya kamar-kamar, surah ke-49 dalam Al-Qur'an, dan tergolong surah Madaniyah."
+      "explanation": "Berdasarkan Buku Siswa PAI dan Budi Pekerti Kelas IV Kemendikbud, Al-Hujurat adalah surah ke-49 dalam Al-Qur'an yang terdiri atas 18 ayat, tergolong surah Madaniyah, dan secara bahasa berarti \"kamar-kamar\"."
     },
     {
       "id": "pai-2",
@@ -1598,11 +1598,11 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
       "options": [
         "لِتَعَارَفُوْا (lita'aarafuu) artinya agar kamu saling mengenal",
         "اَتْقٰىكُمْ (atqaakum) artinya orang yang paling bertakwa",
-        "خَبِيْرٌ (khabiir) artinya Allah Maha Teliti lagi Mengetahui",
+        "خَبِيْرٌ (khabiir) artinya Allah Mahateliti lagi Maha Mengetahui",
         "وَاُنْثٰى (wa untsaa) artinya dan dari seorang perempuan"
       ],
       "correctIndex": 0,
-      "explanation": "Lanjutan ayat tersebut adalah لِتَعَارَفُوْا (lita'aarafuu) yang artinya agar kamu saling mengenal."
+      "explanation": "Lanjutan potongan QS. Al-Hujurat ayat 13 tersebut adalah \"لِتَعَارَفُوْا\" (lita'aarafuu) yang artinya \"agar kamu saling mengenal\". Ayat ini mengajarkan bahwa keragaman suku dan bangsa diciptakan Allah agar manusia saling mengenal dan menghargai."
     },
     {
       "id": "pai-3",
@@ -1615,7 +1615,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "asal suku bangsa dan warna kulitnya"
       ],
       "correctIndex": 0,
-      "explanation": "Inna akramakum 'indallaahi atqaakum menegaskan bahwa manusia paling mulia di sisi Allah adalah yang paling bertakwa."
+      "explanation": "Penggalan QS. Al-Hujurat ayat 13 \"Inna akramakum 'indallaahi atqaakum\" berarti \"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa\". Jadi, kemuliaan diukur dari ketakwaan, bukan harta, jabatan, maupun suku bangsa."
     },
     {
       "id": "pai-4",
@@ -1628,7 +1628,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Ikhfa Haqiqi dan Mad Thabi'i asli"
       ],
       "correctIndex": 0,
-      "explanation": "Tanwin bertemu Wau (شُعُوْبًا وَّ) = Idgham Bighunnah; Mad bertemu Hamzah 1 kata (قَبَاۤىِٕلَ) = Mad Wajib Muttasil."
+      "explanation": "Pada lafaz \"شُعُوْبًا وَّ\", tanwin fathatain bertemu huruf Wau (و) sehingga dibaca lebur dan mendengung (Idgham Bighunnah). Pada lafaz \"قَبَاۤىِٕلَ\", huruf mad bertemu hamzah dalam satu kata sehingga wajib dibaca panjang 4–5 harakat (Mad Wajib Muttasil)."
     },
     {
       "id": "pai-5",
@@ -1641,12 +1641,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "orang kaya berhak merendahkan orang miskin di sekitarnya"
       ],
       "correctIndex": 0,
-      "explanation": "Hadis tersebut menegaskan bahwa semua manusia memiliki kesamaan derajat, yang membedakan hanya ketakwaannya."
+      "explanation": "Hadis Rasulullah saw. saat haji wada' (HR. Ahmad) menegaskan prinsip kesetaraan derajat manusia. Tidak ada bangsa atau warna kulit yang lebih unggul daripada yang lain di hadapan Allah Swt., kecuali karena ketakwaannya."
     },
     {
       "id": "pai-6",
       "number": 6,
-      "question": "Allah Swt. memiliki 99 nama yang baik dan indah yang disebut Asmaulhusna. Salah satu Asmaulhusna adalah Al-Malik yang artinya Allah Maha Raja atau Maha Merajai seluruh alam semesta. Sikap terpuji siswa kelas empat yang meneladani Asmaulhusna Al-Malik dalam kehidupan sehari-hari adalah ....",
+      "question": "Allah Swt. memiliki 99 nama yang baik dan indah yang disebut Asmaulhusna. Salah satu Asmaulhusna adalah Al-Malik yang artinya Allah Maharaja atau Maha Merajai seluruh alam semesta. Sikap terpuji siswa kelas empat yang meneladani Asmaulhusna Al-Malik dalam kehidupan sehari-hari adalah ....",
       "options": [
         "mampu menahan diri dari amarah dan tidak bersikap sombong",
         "mengerjakan seluruh tugas piket kelas seorang diri tanpa bantuan",
@@ -1654,12 +1654,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "mematuhi peraturan lalu lintas saat menyeberang jalan raya"
       ],
       "correctIndex": 0,
-      "explanation": "Al-Malik (Maha Raja) diteladani dengan sikap mampu menahan diri dari amarah dan tidak sombong."
+      "explanation": "Al-Malik berarti Allah Maharaja yang menguasai dan mengatur seluruh alam semesta. Dalam Buku PAI Kelas IV, sifat Al-Malik diteladani dengan sikap mampu menguasai atau menahan diri dari amarah, tidak serakah, dan tidak bersikap sombong."
     },
     {
       "id": "pai-7",
       "number": 7,
-      "question": "Asmaulhusna Al-'Aziz memiliki arti bahwa Allah Swt. Maha Mulia lagi Maha Perkasa yang tidak terkalahkan oleh siapa pun. Salah satu contoh akhlak mulia untuk meneladani Asmaulhusna Al-'Aziz di rumah dan di sekolah adalah bersikap mandiri, yaitu ....",
+      "question": "Asmaulhusna Al-'Aziz memiliki arti bahwa Allah Swt. Mahamulia lagi Mahaperkasa yang tidak terkalahkan oleh siapa pun. Salah satu contoh akhlak mulia untuk meneladani Asmaulhusna Al-'Aziz di rumah dan di sekolah adalah bersikap mandiri, yaitu ....",
       "options": [
         "merapikan tempat tidur dan menyiapkan buku sekolah sendiri",
         "menyuruh kakak mengerjakan seluruh pekerjaan rumah sekolah",
@@ -1667,25 +1667,25 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menangis keras ketika keinginan tidak segera dituruti ibu"
       ],
       "correctIndex": 0,
-      "explanation": "Al-'Aziz (Maha Mulia/Perkasa) diteladani dengan sikap mandiri mengerjakan keperluan sendiri."
+      "explanation": "Al-'Aziz berarti Allah Mahamulia dan Mahaperkasa. Siswa meneladani Al-'Aziz dengan melatih kemandirian dan ketangguhan diri, seperti merapikan tempat tidur, menyiapkan perlengkapan sekolah, dan mengerjakan tugas secara bertanggung jawab."
     },
     {
       "id": "pai-8",
       "number": 8,
       "question": "Sebelum melaksanakan salat berjamaah di musala sekolah, Ahmad selalu berwudu dengan tertib serta memastikan baju seragam dan tempat salatnya bersih dari najis maupun kotoran. Perilaku Ahmad yang mencintai kebersihan lahir dan batin tersebut meneladani Asmaulhusna ....",
       "options": [
-        "Al-Quddus yang artinya Allah Maha Suci",
+        "Al-Quddus yang artinya Allah Mahasuci",
         "Al-Malik yang artinya Allah Maha Merajai",
         "Al-Mu'min yang artinya Allah Maha Pemberi Keamanan",
-        "Al-'Aziz yang artinya Allah Maha Perkasa"
+        "Al-'Aziz yang artinya Allah Mahaperkasa"
       ],
       "correctIndex": 0,
-      "explanation": "Al-Quddus (Maha Suci) diteladani dengan mencintai kebersihan dan selalu menjaga wudu."
+      "explanation": "Al-Quddus berarti Allah Mahasuci dari segala kekurangan dan aib. Sikap mencintai kebersihan badan, pakaian, tempat ibadah, serta menjaga kesucian hati dan wudu merupakan wujud meneladani Al-Quddus."
     },
     {
       "id": "pai-9",
       "number": 9,
-      "question": "Asmaulhusna As-Salam berarti Allah Swt. Maha Sejahtera dan Maha Pemberi Keselamatan kepada seluruh makhluk-Nya. Seorang pelajar muslim yang meneladani Asmaulhusna As-Salam akan selalu berusaha menjaga lisannya dengan cara ....",
+      "question": "Asmaulhusna As-Salam berarti Allah Swt. Mahasejahtera dan Maha Pemberi Keselamatan kepada seluruh makhluk-Nya. Seorang pelajar muslim yang meneladani Asmaulhusna As-Salam akan selalu berusaha menjaga lisannya dengan cara ....",
       "options": [
         "bertutur kata sopan, jujur, dan tidak mengejek teman",
         "berbicara keras dan membentak adik di depan tamu",
@@ -1693,7 +1693,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "mengucapkan kata-kata kasar ketika kalah bermain bola"
       ],
       "correctIndex": 0,
-      "explanation": "As-Salam (Maha Sejahtera) diteladani dengan menjaga lisan agar berkata sopan dan tidak menyakiti teman."
+      "explanation": "As-Salam artinya Allah Mahasejahtera dan Maha Pemberi Keselamatan. Kita meneladaninya dengan menyebarkan kedamaian, menjaga lisan dari kata-kata kasar atau ejekan, serta bersikap santun kepada sesama."
     },
     {
       "id": "pai-10",
@@ -1706,7 +1706,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "membuat kegaduhan ketika guru sedang menjelaskan pelajaran"
       ],
       "correctIndex": 0,
-      "explanation": "Al-Mu'min (Maha Pemberi Keamanan) diteladani dengan hidup tertib dan mematuhi aturan sekolah."
+      "explanation": "Al-Mu'min berarti Allah Maha Pemberi Keamanan dan ketenteraman. Meneladani Al-Mu'min diwujudkan dengan menciptakan rasa aman bagi orang lain melalui hidup tertib, datang tepat waktu, dan menaati tata tertib sekolah."
     },
     {
       "id": "pai-11",
@@ -1719,7 +1719,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "kekuatan fisik tubuh saat berolahraga di lapangan"
       ],
       "correctIndex": 0,
-      "explanation": "Khuluqun secara bahasa berarti budi pekerti, perangai, tingkah laku, atau tabiat."
+      "explanation": "Dalam ajaran Islam, kata \"akhlak\" merupakan bentuk jamak dari kata bahasa Arab \"khuluqun\" yang berarti budi pekerti, perangai, tingkah laku, atau tabiat manusia."
     },
     {
       "id": "pai-12",
@@ -1732,7 +1732,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menuntut dibelikan mainan mahal meskipun orang tua belum punya uang"
       ],
       "correctIndex": 0,
-      "explanation": "Birrul Walidain adalah berbakti kepada kedua orang tua dengan bertutur lembut, membantu, dan mendoakan mereka."
+      "explanation": "Birrul Walidain artinya berbakti kepada kedua orang tua. Wujudnya antara lain berbicara santun dan lemah lembut (tidak berkata \"ah\" sesuai QS. Al-Isra ayat 23), membantu pekerjaan rumah, patuh pada nasihat baik, dan senantiasa mendoakan mereka."
     },
     {
       "id": "pai-13",
@@ -1745,7 +1745,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menjadi anak yang pemalas dan bergantung pada orang lain"
       ],
       "correctIndex": 0,
-      "explanation": "Rida Allah terletak pada rida orang tua sehingga berbakti kepada orang tua memudahkan jalan menuju surga."
+      "explanation": "Sesuai hadis riwayat Tirmidzi, keridaan Allah bergantung pada keridaan orang tua. Oleh karena itu, berbakti kepada ayah dan ibu mendatangkan keberkahan hidup, rida Allah Swt., serta memudahkan jalan menuju surga."
     },
     {
       "id": "pai-14",
@@ -1758,7 +1758,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bersikap acuh tak acuh saat anggota keluarga sedang sakit"
       ],
       "correctIndex": 0,
-      "explanation": "Adab terhadap keluarga adalah menghormati yang lebih tua dan menyayangi yang lebih muda."
+      "explanation": "Islam mengajarkan adab berkeluarga yang harmonis, yaitu menghormati anggota keluarga yang lebih tua (kakek, nenek, orang tua, kakak) dan menyayangi yang lebih muda (adik), sesuai sabda Nabi agar selalu menghormati yang tua dan menyayangi yang muda."
     },
     {
       "id": "pai-15",
@@ -1771,46 +1771,46 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "larangan menuntut ilmu pengetahuan di sekolah formal"
       ],
       "correctIndex": 0,
-      "explanation": "Balig secara istilah menandai mulai berlakunya kewajiban menjalankan hukum syariat Islam (mukallaf)."
+      "explanation": "Secara bahasa, balig berarti sampai atau cukup umur. Secara istilah ilmu fikih, balig adalah tahap kedewasaan yang menandai seorang muslim telah menjadi mukallaf, yaitu wajib memikul tanggung jawab penuh menjalankan syariat Islam seperti salat fardu, puasa Ramadan, dan menutup aurat."
     },
     {
       "id": "pai-16",
       "number": 16,
-      "question": "Menurut ilmu fikih Islam, terdapat tiga tanda utama yang menunjukkan bahwa seorang anak telah memasuki usia balig. Tanda balig secara fikih yang hanya dialami oleh anak laki-laki yang telah berusia minimal sembilan tahun adalah ....",
+      "question": "Menurut ilmu fikih dalam Buku PAI Kelas IV, seorang anak yang telah berusia minimal sembilan tahun qamariah (Hijriah) dinyatakan memasuki usia balig apabila mengalami tanda fikih tertentu. Tanda balig berupa keluarnya cairan mani saat tidur—yang umumnya dialami anak laki-laki namun juga dapat dialami anak perempuan—disebut ....",
       "options": [
-        "mengalami mimpi basah (ihtilam) saat tidur",
-        "mengalami haid (menstruasi) setiap bulan",
-        "suara berubah menjadi lebih lembut dan nyaring",
-        "pinggul dan dada mulai tumbuh melebar"
+        "mimpi basah (ihtilam) saat tertidur",
+        "haid (menstruasi) yang terjadi setiap bulan",
+        "tumbuhnya jakun pada bagian leher depan",
+        "melebarnya pinggul secara bertahap"
       ],
       "correctIndex": 0,
-      "explanation": "Tanda balig secara fikih khusus laki-laki minimal usia 9 tahun adalah mimpi basah (ihtilam)."
+      "explanation": "Menurut ilmu fikih (Buku Siswa PAI Kelas IV Kemendikbud), mimpi basah (ihtilam) adalah keluarnya cairan mani saat tidur pada anak minimal berusia 9 tahun qamariah. Tanda ini umumnya terjadi pada anak laki-laki, namun juga dapat dialami anak perempuan, dan menandai kewajiban mandi wajib serta masuknya usia balig."
     },
     {
       "id": "pai-17",
       "number": 17,
-      "question": "Sedangkan tanda usia balig menurut ilmu fikih yang khusus dialami oleh anak perempuan yang telah berusia minimal sembilan tahun adalah keluarnya darah kotor dari rahim secara berkala yang disebut ....",
+      "question": "Sedangkan tanda usia balig menurut ilmu fikih yang khusus dialami oleh anak perempuan yang telah berusia minimal sembilan tahun qamariah adalah keluarnya darah dari rahim secara berkala dalam keadaan sehat yang disebut ....",
       "options": [
-        "haid atau menstruasi pada perempuan",
-        "mimpi basah atau ihtilam pada laki-laki",
+        "haid atau menstruasi khusus perempuan",
+        "mimpi basah atau ihtilam saat tidur",
         "mimisan akibat udara terlalu panas",
         "luka gores pada bagian telapak tangan"
       ],
       "correctIndex": 0,
-      "explanation": "Tanda balig secara fikih khusus perempuan minimal usia 9 tahun adalah haid (menstruasi)."
+      "explanation": "Haid (menstruasi) adalah keluarnya darah kotor secara berkala dari rahim perempuan sehat yang telah berusia minimal 9 tahun qamariah. Berbeda dari mimpi basah, tanda balig berupa haid hanya dialami oleh perempuan."
     },
     {
       "id": "pai-18",
       "number": 18,
       "question": "Apabila seorang anak laki-laki maupun anak perempuan belum mengalami mimpi basah ataupun haid hingga menginjak usia remaja, maka menurut ilmu fikih ia tetap dinyatakan telah balig apabila usianya telah genap mencapai ....",
       "options": [
-        "lima belas tahun menurut kalender hijriah (qamariah)",
-        "sepuluh tahun menurut kalender masehi (syamsiah)",
-        "dua belas tahun menurut kalender masehi (syamsiah)",
-        "dua puluh tahun menurut kalender hijriah (qamariah)"
+        "lima belas tahun menurut kalender Hijriah (qamariah)",
+        "sepuluh tahun menurut kalender Masehi (syamsiah)",
+        "dua belas tahun menurut kalender Masehi (syamsiah)",
+        "dua puluh tahun menurut kalender Hijriah (qamariah)"
       ],
       "correctIndex": 0,
-      "explanation": "Jika belum mimpi basah atau haid, batas usia balig menurut fikih adalah genap 15 tahun hijriah."
+      "explanation": "Dalam kitab fikih yang diajarkan di kelas IV, apabila seorang anak belum mengalami mimpi basah atau haid, ia otomatis dinyatakan telah balig saat usianya genap mencapai 15 tahun menurut perhitungan kalender Hijriah (qamariah)."
     },
     {
       "id": "pai-19",
@@ -1823,25 +1823,25 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "tinggi badan berhenti tumbuh dan gigi tanggal seluruhnya"
       ],
       "correctIndex": 0,
-      "explanation": "Perubahan fisik laki-laki pada masa pubertas antara lain tumbuh jakun, suara memberat, dan dada membidang."
+      "explanation": "Menurut ilmu biologi, masa pubertas anak laki-laki ditandai perubahan fisik akibat perkembangan hormon, antara lain tumbuhnya jakun di leher, suara menjadi lebih berat dan besar, bahu serta dada membidang, dan tumbuhnya rambut di bagian tubuh tertentu."
     },
     {
       "id": "pai-20",
       "number": 20,
-      "question": "Seorang anak yang baru mengalami mimpi basah atau seorang perempuan yang telah selesai dari masa haidnya berada dalam keadaan hadas besar. Cara bersuci yang wajib dilakukan agar kembali suci dan sah melaksanakan salat adalah ....",
+      "question": "Seorang anak yang baru mengalami mimpi basah atau seorang perempuan yang telah selesai dari masa haidnya berada dalam keadaan hadas besar (terlarang salat dan menyentuh mushaf Al-Qur'an). Cara bersuci yang wajib dilakukan agar kembali suci dan sah beribadah adalah ....",
       "options": [
         "melaksanakan mandi wajib (mandi junub) dengan niat",
         "cukup mencuci kedua tangan dan wajah saja",
         "cukup mengusap kepala dengan air sedikit",
-        "langsung berwudu tanpa membersihkan seluruh badan"
+        "langsung berwudu tanpa membasuh seluruh badan"
       ],
       "correctIndex": 0,
-      "explanation": "Hadas besar akibat mimpi basah atau selesai haid wajib disucikan dengan mandi wajib (junub)."
+      "explanation": "Orang yang berhadas besar (setelah mimpi basah atau selesai haid) tidak cukup hanya berwudu, melainkan wajib melakukan mandi wajib (mandi junub) dengan berniat bersuci dan meratakan air suci ke seluruh tubuh sebelum melaksanakan salat, tawaf, atau menyentuh Al-Qur'an."
     },
     {
       "id": "pai-21",
       "number": 21,
-      "question": "Setelah memasuki usia balig (mukallaf), setiap muslim wajib menutup auratnya dengan pakaian yang sopan dan sesuai syariat. Batasan aurat bagi seorang perempuan muslimah yang telah balig adalah ....",
+      "question": "Setelah memasuki usia balig (mukallaf), setiap muslim wajib menutup auratnya dengan pakaian yang sopan dan sesuai syariat. Batasan aurat bagi seorang perempuan muslimah yang telah balig di hadapan orang yang bukan mahram adalah ....",
       "options": [
         "seluruh tubuh kecuali bagian wajah dan kedua telapak tangan",
         "bagian tubuh antara pusar sampai dengan kedua lutut saja",
@@ -1849,7 +1849,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "seluruh tubuh termasuk wajah dan telapak tangan wajib tertutup"
       ],
       "correctIndex": 0,
-      "explanation": "Aurat perempuan yang sudah balig adalah seluruh tubuh kecuali wajah dan kedua telapak tangan."
+      "explanation": "Menurut mayoritas ulama fikih yang diajarkan di PAI Kelas IV, batas aurat perempuan balig adalah seluruh tubuh kecuali wajah dan kedua telapak tangan, sedangkan batas aurat laki-laki adalah antara pusar sampai lutut."
     },
     {
       "id": "pai-22",
@@ -1862,7 +1862,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Syam di wilayah utara Arab"
       ],
       "correctIndex": 0,
-      "explanation": "Nabi Muhammad saw. hijrah dari Kota Makkah menuju Kota Yatsrib yang kemudian berganti nama menjadi Madinah."
+      "explanation": "Pada tahun 622 Masehi, Nabi Muhammad saw. dan kaum muslimin berhijrah dari Kota Makkah menuju Kota Yatsrib, yang kemudian berubah nama menjadi Madinah Al-Munawwarah (kota yang bercahaya)."
     },
     {
       "id": "pai-23",
@@ -1875,7 +1875,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Perang Badar kubra di lembah Badar"
       ],
       "correctIndex": 0,
-      "explanation": "Janji setia penduduk Yatsrib untuk membela Nabi dikenal sebagai peristiwa Baiat 'Aqabah I dan II."
+      "explanation": "Selain tekanan kaum kafir Quraisy di Makkah dan perintah Allah Swt., hijrah ke Madinah didorong oleh Baiat 'Aqabah I dan II, yaitu sumpah setia penduduk Yatsrib (suku Aus dan Khazraj) untuk beriman dan melindungi Nabi Muhammad saw."
     },
     {
       "id": "pai-24",
@@ -1888,7 +1888,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Bilal bin Rabah r.a."
       ],
       "correctIndex": 0,
-      "explanation": "Sahabat yang menggantikan posisi Nabi di tempat tidur pada malam hijrah adalah Ali bin Abi Thalib r.a."
+      "explanation": "Ali bin Abi Thalib r.a. adalah pemuda pemberani yang rela tidur di tempat tidur Rasulullah saw. berselimut kain hijau beliau agar pengepung Quraisy mengira Nabi masih berada di rumah, sekaligus bertugas mengembalikan barang titipan warga Makkah."
     },
     {
       "id": "pai-25",
@@ -1901,25 +1901,25 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Khalid bin Walid r.a."
       ],
       "correctIndex": 0,
-      "explanation": "Sahabat setia yang menemani Nabi Muhammad saw. berhijrah dari Makkah ke Madinah adalah Abu Bakar as-Siddiq r.a."
+      "explanation": "Sahabat setia yang mendampingi Nabi Muhammad saw. selama perjalanan hijrah dari Makkah hingga tiba di Madinah adalah Abu Bakar as-Siddiq r.a. yang juga menyediakan dua ekor unta tunggangan."
     },
     {
       "id": "pai-26",
       "number": 26,
       "question": "Untuk menghindari kejaran pasukan pemburu kafir Quraisy yang menawarkan hadiah seratus ekor unta, Nabi Muhammad saw. dan Abu Bakar as-Siddiq bersembunyi selama tiga hari tiga malam di dalam sebuah gua di sebelah selatan Kota Makkah yang bernama ....",
       "options": [
-        "Gua Tsur yang dilindungi sarang laba-laba dan merpati",
+        "Gua Tsur di selatan Kota Makkah",
         "Gua Hira tempat turunnya wahyu pertama Surah Al-'Alaq",
         "Jabal Rahmah tempat bertemunya Nabi Adam dan Hawa",
         "Bukit Uhud tempat terjadinya pertempuran kaum muslimin"
       ],
       "correctIndex": 0,
-      "explanation": "Nabi Muhammad saw. dan Abu Bakar bersembunyi selama 3 hari 3 malam di Gua Tsur."
+      "explanation": "Nabi Muhammad saw. dan Abu Bakar r.a. memilih jalur selatan dan bersembunyi selama 3 hari 3 malam di Gua Tsur untuk mengecoh pasukan pengejar Quraisy. Dengan pertolongan Allah Swt., pintu gua tertutup sarang laba-laba dan sarang burung merpati sehingga pengejar menyangka tidak ada orang di dalamnya."
     },
     {
       "id": "pai-27",
       "number": 27,
-      "question": "Selama Nabi Muhammad saw. dan Abu Bakar bersembunyi di Gua Tsur, putra-putri Abu Bakar turut membantu dengan penuh keberanian. Putri Abu Bakar yang bertugas mengantarkan bekal makanan setiap malam ke Gua Tsur adalah ....",
+      "question": "Selama Nabi Muhammad saw. dan Abu Bakar bersembunyi di Gua Tsur, putra-putri serta pembantu Abu Bakar turut membantu dengan penuh keberanian (seperti Abdullah pencari berita dan Amir bin Fuhairah penghapus jejak). Putri Abu Bakar yang mendapat gelar Dzatin Nithaqain karena bertugas mengantarkan bekal makanan setiap malam ke Gua Tsur adalah ....",
       "options": [
         "Asma' binti Abu Bakar r.a.",
         "Aisyah binti Abu Bakar r.a.",
@@ -1927,12 +1927,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Khadijah binti Khuwailid r.a."
       ],
       "correctIndex": 0,
-      "explanation": "Putri Abu Bakar yang mengantarkan makanan ke Gua Tsur adalah Asma' binti Abu Bakar r.a."
+      "explanation": "Asma' binti Abu Bakar r.a. mengantarkan bekal makanan dan minuman ke Gua Tsur dengan mengikatkannya memakai ikat pinggangnya yang dibelah dua sehingga ia dijuluki Dzatin Nithaqain (pemilik dua ikat pinggang). Ia dibantu adiknya Abdullah bin Abu Bakar (pembawa berita dari Makkah) dan Amir bin Fuhairah (penggembala kambing penghapus jejak)."
     },
     {
       "id": "pai-28",
       "number": 28,
-      "question": "Sebelum memasuki pusat Kota Madinah, Nabi Muhammad saw. singgah terlebih dahulu di sebuah desa bernama Quba selama beberapa hari dan mendirikan masjid pertama dalam sejarah Islam yang diberi nama ....",
+      "question": "Sebelum memasuki pusat Kota Madinah, Nabi Muhammad saw. singgah terlebih dahulu di sebuah desa bernama Quba pada bulan Rabiulawal tahun 1 Hijriah dan mendirikan masjid pertama dalam sejarah Islam yang diberi nama ....",
       "options": [
         "Masjid Quba",
         "Masjidil Haram",
@@ -1940,7 +1940,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Masjid Istiqlal"
       ],
       "correctIndex": 0,
-      "explanation": "Masjid pertama yang dibangun Nabi Muhammad saw. saat singgah di Quba adalah Masjid Quba."
+      "explanation": "Saat singgah di Desa Quba sebelum memasuki pusat Kota Madinah, Nabi Muhammad saw. mendirikan Masjid Quba sebagai masjid pertama yang dibangun dalam sejarah umat Islam (barulah setelah tiba di Madinah beliau membangun Masjid Nabawi)."
     },
     {
       "id": "pai-29",
@@ -1953,7 +1953,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "kaum Bani Israil (keturunan Nabi Ya'qub)"
       ],
       "correctIndex": 0,
-      "explanation": "Penduduk asli Madinah yang menyambut dan menolong kaum Muhajirin disebut kaum Ansar."
+      "explanation": "Penduduk asli Kota Madinah yang menyambut, menolong, serta berbagi tempat tinggal dan harta dengan kaum muslimin dari Makkah disebut kaum Ansar (para penolong), sedangkan kaum muslimin yang berhijrah dari Makkah disebut kaum Muhajirin."
     },
     {
       "id": "pai-30",
@@ -1966,7 +1966,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menyelesaikan masalah dengan cara membalas kejahatan orang lain"
       ],
       "correctIndex": 0,
-      "explanation": "Hijrah mengajarkan perencanaan matang, keberanian berkorban, persaudaraan, dan tawakal kepada Allah Swt."
+      "explanation": "Kisah hijrah Nabi Muhammad saw. mengajarkan bahwa keberhasilan diraih melalui perencanaan yang matang, kekompakan kerja sama, keberanian berkorban di jalan kebenaran, serta tawakal berserah diri kepada Allah Swt."
     }
   ],
   "pjok": [
@@ -1981,7 +1981,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "kedua lutut ditekuk rapat tanpa melangkahkan kaki"
       ],
       "correctIndex": 0,
-      "explanation": "Perbedaan berjalan dan berlari adalah saat berlari terdapat momen kedua kaki melayang dari tanah."
+      "explanation": "Pada gerakan berjalan, selalu ada minimal satu telapak kaki yang menyentuh tanah. Sebaliknya, pada gerakan berlari terdapat momen kedua kaki melayang bersamaan di udara (tidak menyentuh tanah)."
     },
     {
       "id": "pjok-2",
@@ -1994,7 +1994,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menjatuhkan badan ke samping matras dengan kedua mata tertutup"
       ],
       "correctIndex": 0,
-      "explanation": "Pendaratan lompat kangkang yang benar adalah kedua lutut mengeper (ditekuk) dan badan condong ke depan."
+      "explanation": "Pendaratan lompat yang aman dilakukan dengan mengeper (menekuk kedua lutut secara lentur) dan mencondongkan badan sedikit ke depan untuk meredam benturan serta menjaga keseimbangan agar sendi lutut dan pergelangan kaki tidak cedera."
     },
     {
       "id": "pjok-3",
@@ -2007,7 +2007,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "melempar dan menangkap bola kasti menggunakan satu tangan"
       ],
       "correctIndex": 0,
-      "explanation": "Dalam permainan bentengan, pemain harus berlari cepat dan mengubah arah secara lincah untuk menghindar."
+      "explanation": "Permainan bentengan menuntut kelincahan (agility) dan kecepatan gerak lokomotor, yaitu kemampuan berlari cepat serta segera mengubah arah gerak (berkelok) untuk menyentuh benteng atau menghindar dari kejaran lawan."
     },
     {
       "id": "pjok-4",
@@ -2020,7 +2020,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "gerak keseimbangan dinamis di atas balok titian"
       ],
       "correctIndex": 0,
-      "explanation": "Menekuk, membungkuk, dan meliuk di tempat tanpa berpindah posisi adalah gerak nonlokomotor."
+      "explanation": "Gerak dasar nonlokomotor adalah gerakan tubuh yang dilakukan di tempat tanpa berpindah posisi, seperti menekuk, memutar sendi, membungkuk, mengayun lengan di tempat, dan meliukkan badan."
     },
     {
       "id": "pjok-5",
@@ -2033,7 +2033,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "melatih daya tahan jantung saat berenang gaya bebas"
       ],
       "correctIndex": 0,
-      "explanation": "Meliukkan badan ke kanan dan kiri bermanfaat meregangkan otot pinggang dan melatih kelenturan."
+      "explanation": "Meliukkan tubuh ke kanan dan ke kiri merupakan gerak nonlokomotor peregangan yang bermanfaat untuk meregangkan otot pinggang dan punggung serta melatih kelenturan (fleksibilitas) tubuh sebelum berolahraga."
     },
     {
       "id": "pjok-6",
@@ -2046,7 +2046,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menjatuhkan pemain lawan yang berusaha mendekati area gawang"
       ],
       "correctIndex": 0,
-      "explanation": "Tujuan mengontrol bola adalah menjaga agar bola tetap dalam penguasaan dan tidak mudah direbut lawan."
+      "explanation": "Mengontrol atau menghentikan bola (menggunakan kaki, paha, dada, atau tangan pada bola tangan) bertujuan meredam laju bola agar tetap berada dalam penguasaan pemain sehingga siap dioper atau ditembakkan dan tidak mudah direbut lawan."
     },
     {
       "id": "pjok-7",
@@ -2059,7 +2059,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bertujuan melatih kelenturan otot punggung di atas matras"
       ],
       "correctIndex": 0,
-      "explanation": "Melempar, menendang, memukul, dan menggiring bola melibatkan penguasaan objek sehingga disebut gerak manipulatif."
+      "explanation": "Gerak dasar manipulatif adalah keterampilan gerak yang melibatkan penggunaan atau pengendalian suatu benda/objek (seperti bola atau pemukul), contohnya melempar, menangkap, menendang, memukul, dan menggiring bola."
     },
     {
       "id": "pjok-8",
@@ -2072,7 +2072,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "melatih kekuatan mengangkat beban berat di dasar kolam"
       ],
       "correctIndex": 0,
-      "explanation": "Pengenalan air bertujuan beradaptasi dengan suhu dan tekanan air agar tidak takut atau panik."
+      "explanation": "Aktivitas pengenalan air di kolam dangkal bertujuan agar tubuh beradaptasi dengan suhu dingin, daya apung, dan tekanan air sehingga pemula merasa nyaman, tenang, serta terhindar dari rasa takut atau panik."
     },
     {
       "id": "pjok-9",
@@ -2085,7 +2085,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "posisi badan miring ke samping dengan satu tangan memegang dinding"
       ],
       "correctIndex": 0,
-      "explanation": "Posisi meluncur yang benar adalah badan lurus sejajar permukaan air (streamline) dan kedua lengan lurus ke depan."
+      "explanation": "Saat meluncur, tubuh harus membentuk posisi streamline, yaitu badan lurus sejajar permukaan air, kedua lengan lurus rapat ke depan dengan kepala menunduk di antara kedua lengan, serta kedua kaki lurus rapat agar hambatan air berkurang dan kaki tidak tenggelam."
     },
     {
       "id": "pjok-10",
@@ -2098,7 +2098,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "permainan lapangan (striking/fielding games)"
       ],
       "correctIndex": 0,
-      "explanation": "Permainan beregu yang menyerang area lawan untuk mencetak gol/poin ke gawang atau ring disebut permainan invasi."
+      "explanation": "Berdasarkan pendekatan Teaching Games for Understanding (TGfU) di Buku PJOK Kurikulum Merdeka, permainan beregu yang menyerang area pertahanan lawan untuk mencetak gol atau poin ke gawang/ring disebut permainan invasi (invasion games)."
     },
     {
       "id": "pjok-11",
@@ -2111,7 +2111,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "panahan, boling, golf, dan lempar gelang"
       ],
       "correctIndex": 0,
-      "explanation": "Sepak bola, futsal, bola basket, dan bola tangan adalah contoh permainan invasi."
+      "explanation": "Sepak bola, futsal, bola basket, dan bola tangan seluruhnya merupakan permainan invasi karena pemain memasuki wilayah lawan untuk mencetak angka. Voli dan bulu tangkis termasuk permainan net; kasti dan rounders termasuk permainan lapangan; sedangkan panahan dan boling termasuk permainan target."
     },
     {
       "id": "pjok-12",
@@ -2124,7 +2124,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "pada rugby dimainkan satu lawan satu tanpa anggota regu sama sekali"
       ],
       "correctIndex": 0,
-      "explanation": "Pada rugby dilarang melempar bola ke depan, sedangkan American football boleh melempar bola ke depan."
+      "explanation": "Dalam permainan rugby, bola hanya boleh dioper/dilempar ke samping atau ke belakang (dilarang forward pass/melempar ke depan) serta tidak menggunakan helm keras. Sebaliknya, pada American football pemain diperbolehkan melempar bola ke depan dan wajib memakai helm serta bantalan pelindung tubuh."
     },
     {
       "id": "pjok-13",
@@ -2137,7 +2137,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menggelindingkan bola berat untuk merobohkan sepuluh pin"
       ],
       "correctIndex": 0,
-      "explanation": "Gerakan utama bola voli adalah memukul bola (servis, passing, smash) melewati net."
+      "explanation": "Dalam permainan net seperti bola voli, kedua tim dibatasi oleh jaring di tengah lapangan. Gerakan utama untuk memainkan bola melewati net tanpa menyentuh atau menjatuhkannya di daerah sendiri adalah memukul bola melalui teknik servis, passing (bawah/atas), dan smash."
     },
     {
       "id": "pjok-14",
@@ -2150,7 +2150,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "panahan, lempar kaleng, biliar, dan golf"
       ],
       "correctIndex": 0,
-      "explanation": "Bulu tangkis, tenis lapangan, tenis meja, dan sepak takraw adalah permainan net."
+      "explanation": "Bulu tangkis, tenis lapangan, tenis meja, dan sepak takraw seluruhnya menggunakan jaring pembatas (net) di tengah arena sehingga diklasifikasikan sebagai permainan net."
     },
     {
       "id": "pjok-15",
@@ -2163,7 +2163,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "permainan kooperatif (cooperative games)"
       ],
       "correctIndex": 0,
-      "explanation": "Kasti, rounders, dan softball adalah permainan lapangan (striking/fielding games)."
+      "explanation": "Permainan kasti, rounders, softball, dan baseball disebut permainan lapangan (striking and fielding games) karena satu regu memukul bola lalu berlari melewati pos/base (striking), sementara regu lainnya berjaga menangkap dan mematikan pelari (fielding)."
     },
     {
       "id": "pjok-16",
@@ -2176,7 +2176,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "senam irama (rhythmic gymnastics)"
       ],
       "correctIndex": 0,
-      "explanation": "Boling, panahan, lempar gelang, dan lempar kaleng menuntut akurasi sasaran sehingga disebut permainan target."
+      "explanation": "Permainan target (target games) berfokus pada ketepatan dan konsentrasi tinggi untuk melempar, menembakkan, atau menggelindingkan objek tepat mengenai sasaran (target) seperti pin boling, papan panahan, kaleng, atau lubang golf."
     },
     {
       "id": "pjok-17",
@@ -2189,7 +2189,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "pertandingan bela diri perorangan"
       ],
       "correctIndex": 0,
-      "explanation": "Permainan kelompok tanpa skor menang-kalah yang mengutamakan kerja sama disebut permainan kooperatif."
+      "explanation": "Permainan kooperatif (cooperative games) dirancang untuk melatih kerja sama, komunikasi, empati, dan kekompakan kelompok guna menyelesaikan tantangan bersama tanpa persaingan skor menang-kalah."
     },
     {
       "id": "pjok-18",
@@ -2202,7 +2202,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "marah kepada wasit ketika tim sendiri melakukan pelanggaran"
       ],
       "correctIndex": 0,
-      "explanation": "Fair play adalah sikap sportif mematuhi aturan, jujur, menghargai lawan, dan tidak curang."
+      "explanation": "Fair play (sportivitas) adalah sikap terpuji dalam olahraga berupa kejujuran, ketaatan pada aturan permainan, menghormati keputusan wasit, menghargai lawan, tidak sombong saat menang, dan berjiwa besar saat kalah."
     },
     {
       "id": "pjok-19",
@@ -2215,7 +2215,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bunyi peluit panjang berhenti diam"
       ],
       "correctIndex": 0,
-      "explanation": "Langkah biasa (looppas) dalam senam irama menggunakan irama birama 3/4 atau 4/4."
+      "explanation": "Dalam aktivitas gerak berirama (senam irama), langkah biasa (looppas) dan variasi langkah kaki umumnya diiringi musik atau hitungan berketukan teratur dengan birama 3/4 (tiga ketukan) atau 4/4 (empat ketukan)."
     },
     {
       "id": "pjok-20",
@@ -2228,7 +2228,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "langkah kruispas (langkah silang)"
       ],
       "correctIndex": 0,
-      "explanation": "Langkah biasa dalam senam irama disebut langkah looppas."
+      "explanation": "Istilah dasar langkah senam irama yang wajib dipahami: looppas = langkah biasa, bijtrekpas = langkah rapat, balanspas = langkah keseimbangan, dan kruispas = langkah silang."
     },
     {
       "id": "pjok-21",
@@ -2241,12 +2241,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "langkah bijtrekpas"
       ],
       "correctIndex": 0,
-      "explanation": "Langkah silang dalam senam irama disebut langkah kruispas."
+      "explanation": "Langkah silang dalam aktivitas senam berirama disebut kruispas, yaitu melangkah sambil menyilangkan kaki kanan di depan kaki kiri (atau sebaliknya) secara bergantian mengikuti irama hitungan."
     },
     {
       "id": "pjok-22",
       "number": 22,
-      "question": "Pada pembelajaran senam lantai di atas matras, siswa berlatih melakukan gerakan tidur telentang kemudian mengangkat kedua kaki lurus rapat ke atas dengan bertumpu pada punggung bagian atas dan kedua tangan menopang pinggang. Gerakan senam lantai yang menyerupai bentuk lilin tersebut bertujuan utama untuk melatih ....",
+      "question": "Pada pembelajaran senam lantai di atas matras, siswa berlatih melakukan gerakan tidur telentang kemudian mengangkat kedua kaki lurus rapat ke atas dengan bertumpu pada bahu dan punggung bagian atas (tengkuk) sambil kedua tangan menopang pinggang. Gerakan sikap lilin tersebut bertujuan utama untuk melatih ....",
       "options": [
         "keseimbangan tubuh dan kekuatan otot perut",
         "kecepatan berlari jarak jauh mengelilingi stadion",
@@ -2254,7 +2254,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "kekuatan otot leher saat menyundul bola tinggi"
       ],
       "correctIndex": 0,
-      "explanation": "Sikap lilin melatih keseimbangan tubuh dan kekuatan otot perut."
+      "explanation": "Sikap lilin dalam senam lantai melatih keseimbangan tubuh dan kekuatan otot perut serta pinggang. Agar aman dan tidak mencederai tulang leher, tumpuan berat badan berada pada bahu dan punggung bagian atas, bukan menekan kepala atau leher."
     },
     {
       "id": "pjok-23",
@@ -2267,20 +2267,20 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "sikap kayang melengkung membusur"
       ],
       "correctIndex": 0,
-      "explanation": "Berdiri bertumpu pada kedua telapak tangan dengan kaki lurus ke atas disebut handstand."
+      "explanation": "Handstand adalah gerakan senam lantai berdiri terbalik bertumpu pada kedua telapak tangan dengan lengan lurus dan kedua kaki rapat lurus ke atas. Gerakan ini melatih kekuatan otot lengan, bahu, serta keseimbangan."
     },
     {
       "id": "pjok-24",
       "number": 24,
-      "question": "Pencak silat merupakan seni bela diri tradisional asli warisan budaya bangsa Indonesia yang telah diakui dunia oleh UNESCO. Di dalam istilah \"pencak silat\", kata \"pencak\" mengandung arti ....",
+      "question": "Pencak silat merupakan seni bela diri tradisional asli warisan budaya bangsa Indonesia yang telah diakui dunia oleh UNESCO. Di dalam istilah gabungan \"pencak silat\", makna kata \"pencak\" lebih merujuk pada ....",
       "options": [
-        "gerakan dasar bela diri yang teratur dan terikat peraturan",
+        "gerakan dasar bela diri yang teratur, berseni, dan terikat peraturan",
         "tarian hiburan bebas tanpa aturan gerakan sama sekali",
         "pertandingan adu kekuatan fisik untuk menyakiti lawan",
         "olahraga permainan menggunakan bola dan pemukul kayu"
       ],
       "correctIndex": 0,
-      "explanation": "Kata \"pencak\" berarti gerakan dasar bela diri yang teratur dan terikat peraturan."
+      "explanation": "Dalam pengertian pencak silat, kata \"pencak\" berarti gerakan dasar bela diri yang teratur, indah/berseni, dan terikat pada peraturan; sedangkan \"silat\" berarti kemahiran bela diri yang sesungguhnya untuk mempertahankan diri."
     },
     {
       "id": "pjok-25",
@@ -2293,7 +2293,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "sikap lilin mengangkat dua kaki"
       ],
       "correctIndex": 0,
-      "explanation": "Posisi menapakkan kaki dengan kuat untuk memperkukuh tumpuan tubuh disebut sikap kuda-kuda."
+      "explanation": "Sikap kuda-kuda (seperti kuda-kuda depan, tengah, belakang, dan samping) adalah posisi dasar menapakkan kaki secara kuat untuk memperkukuh keseimbangan dan tumpuan tubuh saat menyerang maupun menangkis."
     },
     {
       "id": "pjok-26",
@@ -2306,7 +2306,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "pola langkah zig-zag gergaji"
       ],
       "correctIndex": 0,
-      "explanation": "Melangkah membentuk empat titik seperti kotak disebut pola langkah segi empat."
+      "explanation": "Pola langkah segi empat dilakukan dengan memindahkan injakan kaki membentuk empat sudut segi empat (kotak) agar pesilat mudah bergeser mencari posisi bertahan atau menyerang yang menguntungkan."
     },
     {
       "id": "pjok-27",
@@ -2319,7 +2319,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "pola langkah segi empat"
       ],
       "correctIndex": 0,
-      "explanation": "Melangkah berkelok-kelok membentuk huruf S disebut pola langkah huruf S."
+      "explanation": "Pola langkah huruf S dilakukan dengan melangkahkan kaki secara berkelok menyerupai huruf S untuk mengecoh arah pandang lawan dan membuka ruang serangan atau pertahanan."
     },
     {
       "id": "pjok-28",
@@ -2332,7 +2332,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "teknik melompat melewati rintangan peti"
       ],
       "correctIndex": 0,
-      "explanation": "Pembelaan dengan kontak langsung menahan/membelokkan serangan lawan disebut tangkisan."
+      "explanation": "Teknik tangkisan adalah upaya pembelaan diri dalam pencak silat yang dilakukan dengan mengadakan kontak langsung menggunakan lengan (tangkisan dalam, luar, atas, bawah) atau kaki untuk menahan serta mengalihkan arah serangan lawan."
     },
     {
       "id": "pjok-29",
@@ -2345,7 +2345,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "teknik kuda-kuda tengah diam"
       ],
       "correctIndex": 0,
-      "explanation": "Menghindari serangan lawan tanpa menyentuh tubuh lawan disebut elakan atau hindaran."
+      "explanation": "Berbeda dengan tangkisan, elakan dan hindaran merupakan pembelaan diri tanpa menyentuh tubuh lawan (tanpa kontak fisik): elakan memindahkan bagian tubuh atas/bawah dengan kaki tetap di tempat, sedangkan hindaran memindahkan kaki keluar dari lintasan serangan."
     },
     {
       "id": "pjok-30",
@@ -2358,7 +2358,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "keinginan untuk menyakiti dan menindas teman yang lebih lemah"
       ],
       "correctIndex": 0,
-      "explanation": "Pencak silat membentuk karakter disiplin, berani, mampu mengendalikan diri, dan mencintai budaya bangsa."
+      "explanation": "Pencak silat bukan diajarkan untuk berkelahi atau menyakiti orang lain, melainkan untuk menjaga kebugaran, pembelaan diri saat darurat, serta menanamkan nilai kedisiplinan, keberanian, pengendalian diri, dan kecintaan pada warisan budaya bangsa Indonesia."
     }
   ],
   "pkn": [
@@ -2373,7 +2373,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "suku Asmat yang tinggal di Provinsi Papua"
       ],
       "correctIndex": 0,
-      "explanation": "Suku Jawa merupakan suku bangsa dengan populasi terbesar (±40,2%) di Indonesia."
+      "explanation": "Menurut data kependudukan nasional dalam materi Pendidikan Pancasila Kelas IV, suku Jawa merupakan suku bangsa dengan jumlah populasi terbesar di Indonesia (sekitar 40,2% penduduk), terutama mendiami Jawa Tengah, Daerah Istimewa Yogyakarta, dan Jawa Timur."
     },
     {
       "id": "pkn-2",
@@ -2386,7 +2386,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "suku Mandailing dari Tapanuli Selatan"
       ],
       "correctIndex": 0,
-      "explanation": "Suku Gayo berasal dari Provinsi Aceh, sedangkan Batak, Nias, dan Mandailing berasal dari Sumatra Utara."
+      "explanation": "Suku Gayo berasal dari dataran tinggi Gayo di Provinsi Aceh, bukan dari Provinsi Sumatra Utara. Sementara itu, suku Batak Toba, Nias, dan Mandailing merupakan suku bangsa asli dari Provinsi Sumatra Utara."
     },
     {
       "id": "pkn-3",
@@ -2399,7 +2399,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "suku Toraja"
       ],
       "correctIndex": 0,
-      "explanation": "Suku Peranakan merupakan suku bangsa campuran antara keturunan Tionghoa dan Melayu."
+      "explanation": "Suku Peranakan adalah kelompok masyarakat campuran antara keturunan Tionghoa dan penduduk asli Melayu Nusantara. Adapun suku Tengger dan Osing berada di Jawa Timur, sedangkan suku Toraja mendiami Sulawesi Selatan."
     },
     {
       "id": "pkn-4",
@@ -2412,7 +2412,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Papua Pegunungan (Lembah Baliem)"
       ],
       "correctIndex": 0,
-      "explanation": "Rumah adat Joglo berasal dari Jawa Tengah dan Jawa Timur."
+      "explanation": "Rumah adat Joglo merupakan rumah tradisional masyarakat Jawa di Jawa Tengah, DI Yogyakarta, dan Jawa Timur yang ciri khasnya memiliki atap limasan menjulang di tengah serta ditopang empat tiang utama bernama soko guru."
     },
     {
       "id": "pkn-5",
@@ -2425,7 +2425,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "dipukul permukaannya menggunakan pemukul kayu"
       ],
       "correctIndex": 0,
-      "explanation": "Angklung dari Jawa Barat terbuat dari bambu dan dimainkan dengan cara digoyang-goyangkan."
+      "explanation": "Angklung berasal dari Provinsi Jawa Barat (masyarakat Sunda), terbuat dari ruas-ruas bambu, dan menghasilkan nada indah dengan cara digoyang-goyangkan sehingga tabung bambunya beradu."
     },
     {
       "id": "pkn-6",
@@ -2438,7 +2438,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "setiap daerah berhak memisahkan diri dari negara Indonesia"
       ],
       "correctIndex": 0,
-      "explanation": "Bhinneka Tunggal Ika bermakna berbeda-beda tetapi tetap satu jua dalam persatuan bangsa."
+      "explanation": "Semboyan \"Bhinneka Tunggal Ika\" berasal dari bahasa Jawa Kuno dalam Kitab Sutasoma karya Mpu Tantular yang berarti \"Berbeda-beda tetapi tetap satu jua\"—mengajarkan persatuan bangsa Indonesia di atas keberagaman suku, agama, bahasa, dan budaya."
     },
     {
       "id": "pkn-7",
@@ -2451,7 +2451,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "memaksanya agar segera melupakan budaya asli daerahnya"
       ],
       "correctIndex": 0,
-      "explanation": "Sikap menghargai keberagaman adalah menyambut teman baru dengan ramah dan berteman tanpa membeda-bedakan."
+      "explanation": "Menghargai keberagaman identitas diwujudkan dengan menyambut teman baru secara ramah, tidak mengejek logat bahasanya, serta mau berteman dan bekerja sama tanpa membeda-bedakan asal daerah."
     },
     {
       "id": "pkn-8",
@@ -2464,7 +2464,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Kepala Desa berstatus pegawai negeri, sedangkan Lurah dipilih warga"
       ],
       "correctIndex": 0,
-      "explanation": "Desa dipimpin Kepala Desa (dipilih langsung oleh rakyat), sedangkan Kelurahan dipimpin Lurah (berstatus ASN)."
+      "explanation": "Sesuai aturan pemerintahan daerah dalam Buku Pendidikan Pancasila Kelas IV, desa dipimpin oleh Kepala Desa (Kades) yang dipilih langsung oleh warga melalui Pilkades, sedangkan kelurahan dipimpin oleh Lurah yang berstatus Aparatur Sipil Negara (ASN/PNS)."
     },
     {
       "id": "pkn-9",
@@ -2477,7 +2477,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "seluruh warga kelurahan melalui pemilihan langsung"
       ],
       "correctIndex": 0,
-      "explanation": "Lurah diangkat oleh Bupati atau Wali Kota atas usul Camat dari kalangan PNS/ASN."
+      "explanation": "Berbeda dengan Kepala Desa yang dipilih langsung oleh masyarakat, seorang Lurah berstatus Pegawai Negeri Sipil (ASN) yang diangkat oleh Bupati (di kabupaten) atau Wali Kota (di kota) atas usul Camat."
     },
     {
       "id": "pkn-10",
@@ -2490,7 +2490,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Ketua Rukun Tetangga (RT)"
       ],
       "correctIndex": 0,
-      "explanation": "Unsur staf pelayanan tata usaha dan administrasi desa dipimpin oleh Sekretaris Desa (Sekdes)."
+      "explanation": "Dalam perangkat desa, Sekretaris Desa (Sekdes) memimpin sekretariat desa sebagai unsur staf yang mengurus ketatausahaan, surat-menyurat warga, pengarsipan, serta penyusunan rencana anggaran dan keuangan desa."
     },
     {
       "id": "pkn-11",
@@ -2503,7 +2503,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Palang Merah Indonesia (PMI)"
       ],
       "correctIndex": 0,
-      "explanation": "Lembaga perwujudan demokrasi di tingkat desa adalah Badan Permusyawaratan Desa (BPD)."
+      "explanation": "Badan Permusyawaratan Desa (BPD) merupakan lembaga perwakilan masyarakat desa yang berfungsi menyalurkan aspirasi warga, membahas dan menyepakati Rancangan Peraturan Desa bersama Kepala Desa, serta mengawasi kinerja Kepala Desa."
     },
     {
       "id": "pkn-12",
@@ -2516,7 +2516,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "Kepala Dinas Pendidikan Kabupaten"
       ],
       "correctIndex": 0,
-      "explanation": "Unsur pelaksana kewilayahan di tingkat dusun adalah Kepala Dusun (Kadus)."
+      "explanation": "Kepala Dusun (Kadus) atau Kepala Lingkungan merupakan unsur pelaksana kewilayahan yang membantu Kepala Desa membina ketertiban, pelayanan, dan pembangunan warga di wilayah dusun tertentu."
     },
     {
       "id": "pkn-13",
@@ -2529,7 +2529,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "mengutamakan kepentingan keluarga sendiri di atas kepentingan umum"
       ],
       "correctIndex": 0,
-      "explanation": "Pemimpin yang baik selalu mengutamakan musyawarah serta bersikap adil tanpa membeda-bedakan warga."
+      "explanation": "Pemimpin yang baik mengamalkan sila keempat dan kelima Pancasila, yaitu mengutamakan musyawarah mufakat untuk mendengar suara seluruh warga serta bersikap adil tanpa membeda-bedakan status sosial atau golongan."
     },
     {
       "id": "pkn-14",
@@ -2542,12 +2542,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "kenampakan alam mudah rusak, kenampakan buatan abadi selamanya"
       ],
       "correctIndex": 0,
-      "explanation": "Kenampakan alam terbentuk alami oleh Tuhan, sedangkan kenampakan buatan dibuat oleh manusia."
+      "explanation": "Kenampakan alam terbentuk secara alami sebagai ciptaan Tuhan Yang Maha Esa (seperti gunung, sungai, danau, dan pantai), sedangkan kenampakan buatan sengaja dibangun oleh manusia untuk memenuhi kebutuhan hidup (seperti waduk, jalan tol, jembatan, dan pelabuhan)."
     },
     {
       "id": "pkn-15",
       "number": 15,
-      "question": "Di wilayah Kabupaten Sidoarjo terdapat aliran Sungai Brantas dan kawasan pesisir pantai di bagian timur, serta terdapat jalan tol, jembatan layang, taman kota, dan gedung sekolah. Kelompok kenampakan di bawah ini yang seluruhnya termasuk KENAMPAKAN BUATAN manusia adalah ....",
+      "question": "Di wilayah Kabupaten Sidoarjo terdapat aliran Kali Porong dan Kali Surabaya (cabang Sungai Brantas) serta kawasan pesisir pantai di bagian timur, selain itu juga terdapat jalan tol, jembatan layang, taman kota, dan gedung sekolah. Kelompok kenampakan di bawah ini yang seluruhnya termasuk KENAMPAKAN BUATAN manusia adalah ....",
       "options": [
         "waduk/bendungan, jembatan, jalan raya, dan pelabuhan",
         "gunung berapi, sungai alami, danau, dan selat laut",
@@ -2555,7 +2555,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "pegunungan tinggi, rawa alami, tanjung, dan samudra"
       ],
       "correctIndex": 0,
-      "explanation": "Waduk/bendungan, jembatan, jalan raya, dan pelabuhan seluruhnya adalah kenampakan buatan manusia."
+      "explanation": "Waduk/bendungan, jembatan, jalan raya, dan pelabuhan seluruhnya dibangun oleh manusia sehingga merupakan kenampakan buatan. Sebaliknya, gunung, sungai alami, pantai, bukit, rawa, selat, dan teluk merupakan kenampakan alam."
     },
     {
       "id": "pkn-16",
@@ -2568,7 +2568,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "rambu-rambu larangan parkir dan batas kecepatan di jalan raya"
       ],
       "correctIndex": 0,
-      "explanation": "Mengetuk pintu dan mengucap salam saat bertamu adalah aturan tidak tertulis (adat/kebiasaan)."
+      "explanation": "Aturan tidak tertulis tumbuh dari kebiasaan dan tata krama masyarakat yang disepakati secara turun-temurun, seperti mengetuk pintu dan mengucap salam saat bertamu. UUD 1945, tata tertib sekolah tertulis, dan rambu lalu lintas merupakan aturan tertulis."
     },
     {
       "id": "pkn-17",
@@ -2581,7 +2581,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "norma kesusilaan"
       ],
       "correctIndex": 0,
-      "explanation": "Norma agama bersumber dari wahyu Tuhan Yang Maha Esa (kitab suci) dengan sanksi dosa."
+      "explanation": "Norma agama adalah aturan hidup yang bersumber dari firman atau wahyu Tuhan Yang Maha Esa dalam kitab suci. Pelanggarannya mendapatkan sanksi berupa dosa dan balasan dari Tuhan di akhirat."
     },
     {
       "id": "pkn-18",
@@ -2594,7 +2594,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "norma agama"
       ],
       "correctIndex": 0,
-      "explanation": "Norma kesusilaan bersumber dari hati nurani manusia dengan sanksi rasa menyesal dan malu."
+      "explanation": "Norma kesusilaan bersumber dari hati nurani manusia yang membedakan perbuatan baik dan buruk. Jika dilanggar (misalnya berbohong atau menyontek), sanksinya timbul dari dalam diri sendiri berupa rasa malu, gelisah, dan penyesalan."
     },
     {
       "id": "pkn-19",
@@ -2607,7 +2607,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "tata tertib upacara bendera setiap hari Senin di sekolah"
       ],
       "correctIndex": 0,
-      "explanation": "Mengetuk pintu dan mengucap salam saat bertamu mencerminkan kepatuhan terhadap norma kesopanan."
+      "explanation": "Norma kesopanan bersumber dari pergaulan dan tata krama masyarakat setempat. Mengetuk pintu serta mengucap salam saat bertamu merupakan wujud kesopanan yang menghargai tuan rumah."
     },
     {
       "id": "pkn-20",
@@ -2620,7 +2620,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "dikeluarkan dari keanggotaan warga negara Indonesia"
       ],
       "correctIndex": 0,
-      "explanation": "Pelanggar norma kesopanan dikenai sanksi sosial berupa teguran, celaan, atau dikucilkan masyarakat."
+      "explanation": "Pelanggaran terhadap norma kesopanan tidak dikenai hukuman penjara atau tilang, melainkan menerima sanksi sosial dari lingkungan masyarakat berupa teguran, cemoohan/celaan, atau dijauhi dari pergaulan."
     },
     {
       "id": "pkn-21",
@@ -2633,7 +2633,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "aturan tidak tertulis dalam lingkungan keluarga"
       ],
       "correctIndex": 0,
-      "explanation": "Aturan lalu lintas dan kewajiban memakai helm termasuk norma hukum yang bersifat tegas dan memaksa."
+      "explanation": "Norma hukum bersumber dari peraturan perundang-undangan yang dibuat oleh lembaga negara berwenang. Sifatnya tegas, tertulis, mengikat seluruh warga, dan sanksinya nyata berupa tilang, denda, atau kurungan penjara."
     },
     {
       "id": "pkn-22",
@@ -2646,7 +2646,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "paksaan dari siswa yang paling besar badannya di dalam kelas"
       ],
       "correctIndex": 0,
-      "explanation": "Kesepakatan aturan kelas dibuat melalui musyawarah bersama antara guru dan seluruh siswa."
+      "explanation": "Dalam Pendidikan Pancasila Kurikulum Merdeka, penyusunan kesepakatan atau aturan kelas dilakukan melalui musyawarah bersama agar semua siswa merasa memiliki dan menaatinya dengan penuh tanggung jawab."
     },
     {
       "id": "pkn-23",
@@ -2659,20 +2659,20 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "hadiah uang yang diberikan guru setelah memenangkan perlombaan"
       ],
       "correctIndex": 0,
-      "explanation": "Kewajiban adalah segala sesuatu yang harus dilaksanakan dengan penuh tanggung jawab."
+      "explanation": "Kewajiban adalah segala sesuatu yang wajib atau harus dikerjakan oleh seseorang dengan penuh tanggung jawab sesuai aturan yang berlaku agar ketertiban dan keadilan terjaga."
     },
     {
       "id": "pkn-24",
       "number": 24,
-      "question": "Sedangkan pengertian dari \"hak\" adalah segala sesuatu yang mutlak layak diterima atau dimiliki oleh seseorang setelah ia melaksanakan kewajibannya. Hubungan yang paling tepat antara pelaksanaan hak dan kewajiban dalam kehidupan sehari-hari adalah ....",
+      "question": "Sedangkan \"hak\" adalah segala sesuatu yang semestinya dan layak diterima atau dimiliki oleh seseorang sebagai anugerah sejak lahir maupun dalam hidup bermasyarakat. Agar kehidupan di sekolah dan masyarakat berjalan adil serta harmonis, cara terbaik menjalankan hak dan kewajiban adalah ....",
       "options": [
-        "mendahulukan pelaksanaan kewajiban barulah menuntut hak",
-        "menuntut semua hak terlebih dahulu lalu melupakan kewajiban",
-        "melaksanakan kewajiban saja tanpa pernah menerima hak apa pun",
+        "mendahulukan pelaksanaan kewajiban secara seimbang sebelum menuntut hak",
+        "menuntut semua hak terlebih dahulu lalu mengabaikan kewajiban",
+        "melaksanakan kewajiban saja tanpa boleh memiliki hak asasi apa pun",
         "menghindari kewajiban berat dan hanya mengambil hak yang mudah"
       ],
       "correctIndex": 0,
-      "explanation": "Kewajiban harus didahulukan pelaksanaannya sebelum menuntut hak."
+      "explanation": "Hak adalah sesuatu yang layak diterima dan dimiliki seseorang (sebagian hak dasar seperti hak hidup dan kasih sayang melekat sejak lahir). Meski demikian, dalam kehidupan sehari-hari kita harus melaksanakan kewajiban terlebih dahulu secara seimbang sebelum menuntut hak agar tercipta keadilan bersama."
     },
     {
       "id": "pkn-25",
@@ -2685,7 +2685,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "belajar dengan rajin mengerjakan tugas pekerjaan rumah"
       ],
       "correctIndex": 0,
-      "explanation": "Mendapatkan kasih sayang, makanan bergizi, dan pendidikan merupakan hak anak di rumah."
+      "explanation": "Mendapatkan kasih sayang orang tua, makanan bergizi, tempat tinggal aman, serta pendidikan merupakan hak anak di rumah. Membantu orang tua, menghormati orang tua, dan belajar rajin adalah kewajiban anak."
     },
     {
       "id": "pkn-26",
@@ -2698,7 +2698,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "memperoleh perlindungan keamanan dan suasana belajar yang nyaman"
       ],
       "correctIndex": 0,
-      "explanation": "Memakai seragam sesuai jadwal, piket kelas, dan menghormati guru merupakan kewajiban murid."
+      "explanation": "Memakai seragam sesuai aturan, melaksanakan piket kebersihan kelas, serta menghormati guru merupakan tugas yang harus dilakukan murid sehingga termasuk kewajiban. Pilihan lainnya merupakan hak murid di sekolah."
     },
     {
       "id": "pkn-27",
@@ -2711,7 +2711,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "mendapat tambahan uang jajan gratis dari petugas kebersihan"
       ],
       "correctIndex": 0,
-      "explanation": "Melaksanakan piket kelas memberikan hak berupa ruang kelas yang bersih, sehat, dan nyaman untuk belajar."
+      "explanation": "Ketika siswa menunaikan kewajiban menjaga kebersihan melalui piket kelas, seluruh warga kelas langsung memperoleh hak berupa lingkungan kelas yang bersih, sehat, rapi, dan nyaman untuk belajar."
     },
     {
       "id": "pkn-28",
@@ -2724,7 +2724,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "udara di sekitar kampung terasa semakin sejuk dan menyegarkan"
       ],
       "correctIndex": 0,
-      "explanation": "Mengabaikan kewajiban menjaga kebersihan selokan menyebabkan selokan tersumbat dan memicu banjir."
+      "explanation": "Jika warga mengabaikan kewajiban menjaga kebersihan selokan atau membuang sampah sembarangan, saluran air akan tersumbat sehingga menimbulkan genangan, bau tak sedap, sarang penyakit, dan banjir yang merampas hak warga atas lingkungan sehat."
     },
     {
       "id": "pkn-29",
@@ -2737,7 +2737,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "berteriak-teriak keras di dalam ruang baca perpustakaan daerah"
       ],
       "correctIndex": 0,
-      "explanation": "Kewajiban pengunjung taman kota adalah membuang sampah pada tempatnya dan tidak merusak tanaman."
+      "explanation": "Di tempat umum seperti taman kota, setiap pengunjung berkewajiban membuang sampah pada tempatnya dan menjaga keutuhan tanaman serta fasilitas umum agar hak seluruh pengunjung untuk menikmati taman tetap terpelihara."
     },
     {
       "id": "pkn-30",
@@ -2750,7 +2750,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menimbulkan persaingan tidak sehat antaranggota masyarakat"
       ],
       "correctIndex": 0,
-      "explanation": "Mematuhi aturan melatih sikap disiplin, tanggung jawab, serta menciptakan kerukunan dan ketertiban."
+      "explanation": "Kepatuhan pada aturan dan norma melatih karakter disiplin, jujur, dan bertanggung jawab, sekaligus menjaga ketertiban, keamanan, dan kerukunan hidup bersama di rumah, sekolah, dan masyarakat."
     }
   ],
   "seni": [
@@ -2765,7 +2765,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "patung tiga dimensi yang terbuat dari bahan tanah liat"
       ],
       "correctIndex": 0,
-      "explanation": "Sketsa (dari bahasa Yunani \"schedios\") adalah gambar rancangan awal (draf) sebelum membuat karya jadi."
+      "explanation": "Dalam Buku Seni Rupa Kelas IV Kemendikbud, kata \"sketsa\" berasal dari bahasa Yunani \"schedios\" yang berarti gambaran kasar sementara. Sketsa berfungsi sebagai draf atau rancangan awal untuk menata bentuk dan komposisi sebelum membuat karya jadi."
     },
     {
       "id": "seni-2",
@@ -2778,7 +2778,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "papan tripleks, cat akrilik pekat, dan pisau pemotong"
       ],
       "correctIndex": 0,
-      "explanation": "Alat dan bahan ideal menggambar sketsa awal adalah kertas gambar, pensil hitam (2B/HB), dan penghapus."
+      "explanation": "Saat membuat sketsa awal, perupa membutuhkan kertas gambar, pensil hitam (seperti HB atau 2B yang goresannya tipis dan mudah dikoreksi), serta karet penghapus agar kesalahan garis mudah diperbaiki sebelum tahap pewarnaan."
     },
     {
       "id": "seni-3",
@@ -2791,7 +2791,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "memajang karya di kelas -> menghapus sketsa -> menyiapkan pensil"
       ],
       "correctIndex": 0,
-      "explanation": "Alur peta konsep sketsa awal: Persiapan Alat & Bahan -> Brainstorming Ide -> Sketsa Awal."
+      "explanation": "Urutan kerja sistematis dalam menggambar sketsa awal adalah: (1) menyiapkan alat dan bahan, (2) menggali gagasan/ide (brainstorming), lalu (3) menuangkan ide tersebut menjadi goresan sketsa awal."
     },
     {
       "id": "seni-4",
@@ -2804,7 +2804,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "membuat beberapa coretan alternatif rancangan di kertas"
       ],
       "correctIndex": 0,
-      "explanation": "Dalam menggali ide berkarya dilarang meniru atau menjiplak persis karya orang lain."
+      "explanation": "Pada tahap menggali ide, siswa didorong mengamati alam dan budaya sebagai inspirasi kreatif, tetapi dilarang meniru atau menjiplak persis karya orang lain (plagiat) karena setiap karya seni harus melatih orisinalitas dan kreativitas pribadi."
     },
     {
       "id": "seni-5",
@@ -2817,7 +2817,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "sketsa pakaian tidur berbahan kaus tipis"
       ],
       "correctIndex": 0,
-      "explanation": "Sketsa pakaian formal dirancang rapi dengan potongan tegas, desain minimalis, dan warna netral untuk acara resmi."
+      "explanation": "Sketsa pakaian formal dirancang khusus untuk acara resmi (seperti seragam sekolah, upacara, dan acara kenegaraan) dengan ciri potongan rapi dan tegas, detail sederhana/minimalis, serta pilihan warna netral."
     },
     {
       "id": "seni-6",
@@ -2830,7 +2830,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "sketsa seragam kerja petugas pemadam kebakaran"
       ],
       "correctIndex": 0,
-      "explanation": "Sketsa pakaian kasual bersifat santai, nyaman dipakai, dan fleksibel untuk kegiatan sehari-hari."
+      "explanation": "Pakaian kasual adalah busana santai untuk aktivitas harian, bermain, atau berekreasi yang mengutamakan kenyamanan, kebebasan bergerak, dan gaya yang fleksibel."
     },
     {
       "id": "seni-7",
@@ -2843,7 +2843,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "sketsa pakaian kerja kantoran berwarna netral"
       ],
       "correctIndex": 0,
-      "explanation": "Sketsa cosplay adalah rancangan kostum karakter yang terinspirasi hewan, tumbuhan, atau tokoh cerita."
+      "explanation": "Dalam modul Seni Rupa Kelas IV, sketsa cosplay (costume play) merupakan rancangan busana unik yang meniru karakter tertentu, seperti bentuk hewan (sayap kupu-kupu), tumbuhan (kelopak bunga), maupun tokoh cerita untuk keperluan karnaval atau pertunjukan."
     },
     {
       "id": "seni-8",
@@ -2856,12 +2856,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "kaca bening, keramik keras, marmer, dan batok kelapa"
       ],
       "correctIndex": 0,
-      "explanation": "Tanah liat, plastisin, sabun batangan, dan getah nyatu merupakan contoh bahan lunak yang mudah dibentuk."
+      "explanation": "Bahan lunak bersifat empuk dan lentur sehingga mudah dibentuk langsung menggunakan jari tangan atau alat butsir, contohnya tanah liat, plastisin, sabun batangan, bubur kertas, dan getah nyatu."
     },
     {
       "id": "seni-9",
       "number": 9,
-      "question": "Sebaliknya, apabila seorang pengrajin ingin membuat karya seni rupa yang kokoh, padat, kaku, dan tahan lama menggunakan bahan kayu, batu, logam, maupun kardus tebal, maka bahan-bahan tersebut tergolong sebagai ....",
+      "question": "Sebaliknya, apabila seorang pengrajin membuat karya seni rupa yang kokoh, padat, atau kaku menggunakan bahan keras alam (seperti kayu, batu, dan logam) maupun bahan keras/kaku buatan (seperti kardus tebal dan papan tripleks), maka bahan-bahan tersebut tergolong sebagai ....",
       "options": [
         "bahan keras yang memerlukan alat potong atau pahat khusus",
         "bahan lunak yang dapat diremas langsung dengan jari tangan",
@@ -2869,7 +2869,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bahan pewarna kering yang digoreskan di atas kertas gambar"
       ],
       "correctIndex": 0,
-      "explanation": "Kayu, batu, logam, dan kardus tebal termasuk bahan keras yang kokoh dan butuh alat potong khusus."
+      "explanation": "Bahan keras/kaku mencakup bahan keras alam (kayu, batu, bambu, logam) dan bahan keras buatan/olahan (kardus tebal, tripleks, plastik keras). Karena tidak bisa dibentuk hanya dengan pijatan jari, bahan ini membutuhkan alat khusus seperti pisau cutter, gergaji, atau pahat."
     },
     {
       "id": "seni-10",
@@ -2882,7 +2882,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "pewarna basah berbentuk batang kayu grafit berwarna"
       ],
       "correctIndex": 0,
-      "explanation": "Pewarna kering langsung digoreskan tanpa membutuhkan air atau minyak sebagai pelarut."
+      "explanation": "Pewarna kering (seperti pensil warna, krayon, pastel, dan spidol) dapat langsung digoreskan ke bidang gambar tanpa perlu diencerkan pelarut air atau minyak, sedangkan pewarna basah membutuhkan cairan pelarut dan kuas."
     },
     {
       "id": "seni-11",
@@ -2895,7 +2895,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "alat pembentuk dan penghalus kerajinan tanah liat"
       ],
       "correctIndex": 0,
-      "explanation": "Cat air, cat akrilik, cat minyak, dan cat poster seluruhnya termasuk pewarna basah."
+      "explanation": "Cat air, cat akrilik, cat poster (berpelarut air), dan cat minyak (berpelarut minyak/terpentin) seluruhnya berbentuk pasta atau cairan sehingga tergolong pewarna basah yang diaplikasikan menggunakan kuas dan palet."
     },
     {
       "id": "seni-12",
@@ -2908,7 +2908,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "palet untuk mencampur berbagai warna cat air"
       ],
       "correctIndex": 0,
-      "explanation": "Butsir adalah alat berujung pipih/kawat untuk mengurangi, menambal, dan menghaluskan bahan lunak (tanah liat)."
+      "explanation": "Butsir adalah alat berujung pipih, lancip, atau kawat melengkung yang dipakai perajin patung dan gerabah untuk memotong, mengurangi, menambal, serta menghaluskan permukaan bahan lunak seperti tanah liat dan plastisin."
     },
     {
       "id": "seni-13",
@@ -2921,7 +2921,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "butsir kayu berujung bulat untuk tanah liat"
       ],
       "correctIndex": 0,
-      "explanation": "Pisau cutter (dengan penggaris besi) digunakan untuk memotong bahan keras/tebal seperti kardus dan karton tebal."
+      "explanation": "Bahan tebal dan kaku seperti kardus bekas atau karton tebal sulit dipotong rapi hanya dengan gunting biasa, sehingga lebih tepat dipotong menggunakan pisau cutter yang diarahkan penggaris besi di atas alas potong secara hati-hati."
     },
     {
       "id": "seni-14",
@@ -2934,7 +2934,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bertekstur lilin tebal dan dapat dikerik dengan teknik kerik"
       ],
       "correctIndex": 0,
-      "explanation": "Pensil warna menghasilkan goresan halus/tipis dan garis arsirannya masih terlihat jelas."
+      "explanation": "Pensil warna termasuk pewarna kering dengan karakter goresan yang halus dan tipis, mudah diatur ketebalannya untuk arsiran maupun gradasi lembut, dan bekas garis arsirannya masih tampak pada kertas."
     },
     {
       "id": "seni-15",
@@ -2947,7 +2947,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "spidol permanen berwarna hitam pekat"
       ],
       "correctIndex": 0,
-      "explanation": "Cat air berbahan dasar air dengan sifat transparan (tembus pandang) dan warna lembut."
+      "explanation": "Cat air (watercolor) menggunakan pelarut air bersih dan memiliki sifat khas transparan (tembus pandang), sehingga lapisan cat di bawahnya atau warna putih kertas masih dapat terlihat dan menghasilkan sapuan lembut."
     },
     {
       "id": "seni-16",
@@ -2960,7 +2960,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "arang gambar hitam untuk sketsa kasar"
       ],
       "correctIndex": 0,
-      "explanation": "Cat akrilik cepat kering, warna pekat cerah (opaque), menutup rata tanpa garis arsiran, dan bisa blok/gradasi."
+      "explanation": "Cat akrilik berbahan dasar polimer yang larut air saat basah, cepat mengering, dan menghasilkan warna pekat menutup (opaque) sehingga mampu menutup warna di bawahnya secara rata untuk teknik blok maupun gradasi."
     },
     {
       "id": "seni-17",
@@ -2973,7 +2973,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "teknik anyaman bambu dua arah silang"
       ],
       "correctIndex": 0,
-      "explanation": "Perpaduan krayon dan cat air (teknik resist/tolak air) termasuk media campuran (mixed media)."
+      "explanation": "Menggabungkan krayon lilin dengan cat air dikenal sebagai media campuran (mixed media) dengan teknik resist (tolak air), karena sifat lilin pada krayon menolak cairan cat air sehingga goresan krayon tetap terlihat menonjol."
     },
     {
       "id": "seni-18",
@@ -2986,12 +2986,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "unsur volume ruang tiga dimensi"
       ],
       "correctIndex": 0,
-      "explanation": "Garis adalah unsur dasar untuk menggambarkan bentuk, kontur, dan tekstur (terdiri dari garis nyata & garis semu)."
+      "explanation": "Garis merupakan unsur rupa dasar hasil goresan titik-titik yang memanjang untuk membentuk kontur atau batas luar benda. Garis dapat berupa garis nyata (goresan langsung) maupun garis semu (batas pertemuan dua warna atau bidang berbeda)."
     },
     {
       "id": "seni-19",
       "number": 19,
-      "question": "Pertemuan minimal tiga buah garis yang ujung-ujungnya saling terhubung sehingga membentuk suatu area datar tertutup (seperti segitiga, persegi, maupun lingkaran) dalam unsur seni rupa dinamakan ....",
+      "question": "Unsur seni rupa yang merupakan area datar dua dimensi tertutup—terbentuk dari pertemuan beberapa garis lurus (seperti segitiga dan persegi) maupun satu garis lengkung tertutup (seperti lingkaran dan oval)—dinamakan ....",
       "options": [
         "bidang dua dimensi datar",
         "bangun ruang tiga dimensi",
@@ -2999,7 +2999,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "warna tersier campuran cat"
       ],
       "correctIndex": 0,
-      "explanation": "Bidang terbentuk dari pertemuan minimal 3 garis yang menutup membentuk area datar 2D."
+      "explanation": "Bidang adalah area datar dua dimensi yang tertutup oleh garis batas luarnya. Bidang segi banyak (poligon) seperti segitiga dan persegi dibentuk oleh pertemuan minimal 3 garis lurus yang menutup, sedangkan bidang lingkaran dibentuk oleh satu garis lengkung tertutup."
     },
     {
       "id": "seni-20",
@@ -3012,7 +3012,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "warna abu-abu netral keputihan"
       ],
       "correctIndex": 0,
-      "explanation": "Pencampuran warna primer kuning dan biru menghasilkan warna sekunder hijau."
+      "explanation": "Tiga warna primer (pokok) dalam seni rupa adalah merah, kuning, dan biru. Pencampuran dua warna primer menghasilkan warna sekunder: kuning + biru = hijau, merah + kuning = jingga (oranye), dan merah + biru = ungu."
     },
     {
       "id": "seni-21",
@@ -3025,7 +3025,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "keseimbangan simetris antara sisi kiri dan sisi kanan"
       ],
       "correctIndex": 0,
-      "explanation": "Tekstur semu tampak kasar di mata pada gambar, tetapi terasa rata/halus saat diraba."
+      "explanation": "Tekstur dibedakan menjadi tekstur nyata dan tekstur semu. Tekstur semu adalah kesan permukaan yang secara visual tampak kasar atau berlubang (misalnya lukisan kulit kayu atau batu), padahal jika diraba dengan jari permukaannya tetap rata dan halus."
     },
     {
       "id": "seni-22",
@@ -3038,7 +3038,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "keseimbangan bebas tanpa memperhatikan tata letak"
       ],
       "correctIndex": 0,
-      "explanation": "Keseimbangan simetris memiliki susunan unsur kiri dan kanan yang sama persis."
+      "explanation": "Keseimbangan simetris terjadi ketika penataan unsur rupa pada sisi kiri dan kanan (atau atas dan bawah) terhadap sumbu tengah memiliki bentuk, ukuran, serta jarak yang sama persis layaknya pantulan cermin."
     },
     {
       "id": "seni-23",
@@ -3051,7 +3051,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "bagian taman bunga, kolam renang, dan jalan raya beraspal"
       ],
       "correctIndex": 0,
-      "explanation": "Bagian umum gambar rumah adat meliputi atap khas daerah, dinding rumah, dan lantai/tiang penyangga."
+      "explanation": "Struktur utama gambar rumah adat Nusantara panggung tersusun secara berurutan dari atas ke bawah, yaitu atap khas daerah (seperti gonjong atau joglo), bagian badan/dinding beserta pintu dan jendela, lalu lantai serta tiang penyangga rumah."
     },
     {
       "id": "seni-24",
@@ -3064,7 +3064,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "menempati ruang terbuka seperti patung pahlawan di alun-alun"
       ],
       "correctIndex": 0,
-      "explanation": "Karya seni rupa 2 dimensi hanya memiliki ukuran panjang dan lebar serta hanya dilihat dari satu arah (depan)."
+      "explanation": "Karya seni rupa dua dimensi (2D) dibuat di atas bidang datar sehingga hanya memiliki ukuran panjang dan lebar (tidak bervolume ruang) dan umumnya hanya dapat dinikmati dari satu arah pandang depan."
     },
     {
       "id": "seni-25",
@@ -3077,7 +3077,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "seni musik gamelan daerah"
       ],
       "correctIndex": 0,
-      "explanation": "Lukisan, kaligrafi, poster, dan batik seluruhnya merupakan karya seni rupa dua dimensi (2D)."
+      "explanation": "Lukisan, kaligrafi, poster, dan batik seluruhnya berbentuk datar dengan ukuran panjang dan lebar tanpa volume ruang sehingga termasuk karya seni rupa dua dimensi (2D)."
     },
     {
       "id": "seni-26",
@@ -3090,7 +3090,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "ilustrasi cerita bergambar anak"
       ],
       "correctIndex": 0,
-      "explanation": "Diorama adalah karya 3 dimensi berupa miniatur pemandangan atau peristiwa dalam kotak."
+      "explanation": "Diorama adalah karya seni rupa tiga dimensi berbentuk miniatur adegan pemandangan alam atau peristiwa tertentu yang ditata memiliki panjang, lebar, dan tinggi di dalam kotak atau bingkai."
     },
     {
       "id": "seni-27",
@@ -3103,7 +3103,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "seni lukis cat minyak"
       ],
       "correctIndex": 0,
-      "explanation": "Seni instalasi adalah karya 3 dimensi berupa rakitan benda/material yang menyatu dengan suatu ruang."
+      "explanation": "Seni instalasi adalah karya seni rupa tiga dimensi yang merangkai, menggabungkan, atau menata beragam benda dan material hingga menyatu dengan ruang pamer dan dapat dinikmati dari berbagai arah."
     },
     {
       "id": "seni-28",
@@ -3116,12 +3116,12 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "membuat ruang kelas menjadi kotor dan penuh limbah berbahaya"
       ],
       "correctIndex": 0,
-      "explanation": "Pemanfaatan limbah ramah lingkungan mengurangi sampah dan melatih kreativitas daur ulang."
+      "explanation": "Memanfaatkan barang bekas (daur ulang/recycle) membantu mengurangi volume sampah dan pencemaran lingkungan, menghemat biaya bahan, serta mengasah kreativitas siswa menciptakan karya berguna."
     },
     {
       "id": "seni-29",
       "number": 29,
-      "question": "Setelah selesai melukis menggunakan pewarna basah seperti cat air dan cat akrilik di ruang kelas, prosedur perawatan alat yang wajib dilakukan oleh siswa agar kuas lukis tetap awet dan tidak mengeras adalah ....",
+      "question": "Setelah selesai melukis menggunakan pewarna basah berbahan dasar air seperti cat air dan cat akrilik di ruang kelas, prosedur perawatan alat yang wajib dilakukan oleh siswa agar kuas lukis tetap awet dan tidak mengeras adalah ....",
       "options": [
         "segera mencuci bersih bulu kuas dan palet dengan air lalu dikeringkan",
         "membiarkan kuas terendam cat mengering hingga bulunya kaku",
@@ -3129,7 +3129,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "mengelap kuas yang penuh cat pada baju seragam sekolah teman"
       ],
       "correctIndex": 0,
-      "explanation": "Kuas dan palet yang dipakai pewarna basah harus segera dicuci bersih dengan air lalu dikeringkan agar tidak rusak."
+      "explanation": "Kuas cat air dan cat akrilik (berbahan dasar air) harus segera dicuci bersih dengan air mengalir lalu dikeringkan sebelum cat mengeras—terutama cat akrilik yang sangat cepat kering. Adapun kuas cat minyak dibersihkan dengan pelarut khusus seperti terpentin atau thinner."
     },
     {
       "id": "seni-30",
@@ -3142,7 +3142,7 @@ export const QUESTIONS_BANK: Record<string, RawQuestion[]> = {
         "memotong kardus langsung di atas permukaan meja kayu tanpa alas potong"
       ],
       "correctIndex": 0,
-      "explanation": "Menggunakan alat tajam (cutter/gunting) dengan hati-hati dan menyimpannya kembali menjaga keselamatan kerja."
+      "explanation": "Keselamatan kerja dan tanggung jawab kebersihan saat membuat prakarya dilakukan dengan memakai gunting atau cutter secara berhati-hati menggunakan alas potong (dengan pendampingan guru/orang tua untuk cutter), menutup mata pisau, dan merapikan kembali tempat kerja."
     }
   ]
 };
