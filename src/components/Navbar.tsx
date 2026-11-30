@@ -1,15 +1,23 @@
 import React from 'react';
-import { BookOpen, History, Home, ShieldCheck } from 'lucide-react';
+import { BookOpen, History, Home, Printer, ShieldCheck } from 'lucide-react';
 
 export type AppView = 'home' | 'study' | 'exam' | 'result' | 'history' | 'teacher';
 
 interface NavbarProps {
   currentView: AppView;
   onNavigate: (view: AppView) => void;
+  onPrintAllMaterials: () => void;
+  isPrintingAll?: boolean;
   examActive: boolean;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate, examActive }) => {
+export const Navbar: React.FC<NavbarProps> = ({
+  currentView,
+  onNavigate,
+  onPrintAllMaterials,
+  isPrintingAll = false,
+  examActive,
+}) => {
   return (
     <header className="sticky top-0 z-40 bg-[#181a1f] text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-8">
@@ -66,6 +74,15 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate, examAct
           </button>
           <button
             type="button"
+            disabled={examActive || isPrintingAll}
+            onClick={onPrintAllMaterials}
+            className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 py-1 transition-colors border-b-2 border-transparent text-slate-300 hover:text-[#ffd84d] hover:border-[#ffd84d] disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            <Printer className="w-4 h-4" />
+            <span>{isPrintingAll ? 'Menyiapkan PDF...' : 'Print Out Materi'}</span>
+          </button>
+          <button
+            type="button"
             disabled={examActive}
             onClick={() => onNavigate('history')}
             className={`inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 py-1 transition-colors border-b-2 ${
@@ -112,10 +129,18 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate, examAct
           </button>
           <button
             type="button"
+            disabled={isPrintingAll}
+            onClick={onPrintAllMaterials}
+            className="py-1 px-2 whitespace-nowrap text-[#80ff5c] disabled:opacity-40"
+          >
+            {isPrintingAll ? 'Cetak...' : 'Print Out'}
+          </button>
+          <button
+            type="button"
             onClick={() => onNavigate('history')}
             className={`py-1 px-2 whitespace-nowrap ${currentView === 'history' ? 'text-[#ffd84d]' : 'text-slate-300'}`}
           >
-            Riwayat Nilai
+            Riwayat
           </button>
         </div>
       )}

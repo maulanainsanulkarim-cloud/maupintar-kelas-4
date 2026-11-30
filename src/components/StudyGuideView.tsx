@@ -6,6 +6,7 @@ import {
   Layers,
   Lightbulb,
   Play,
+  Printer,
   ScrollText,
   Volume2,
   VolumeX,
@@ -18,6 +19,7 @@ import {
   stopSpeech,
   unlockSpeechSynthesis,
 } from '../utils/soundEffects';
+import { downloadSingleSubjectStudyPdf } from '../utils/studyGuidePdfGenerator';
 import { MinecraftIllustratedTable, PixelSubjectIcon } from './MinecraftAssets';
 
 interface StudyGuideViewProps {
@@ -25,6 +27,8 @@ interface StudyGuideViewProps {
   onSelectSubject: (subject: SubjectConfig) => void;
   onBackHome: () => void;
   onStartExam: (subject: SubjectConfig) => void;
+  onPrintAllMaterials: () => void;
+  isPrintingAll?: boolean;
 }
 
 export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
@@ -32,12 +36,16 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
   onSelectSubject,
   onBackHome,
   onStartExam,
+  onPrintAllMaterials,
+  isPrintingAll = false,
 }) => {
   const { studyGuide } = subject;
   const chapters = studyGuide.chapters || [];
   const [selectedChapterNumber, setSelectedChapterNumber] = useState<number | 'all'>('all');
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [speechRate, setSpeechRate] = useState<number>(subject.speechLang === 'en-US' ? 0.9 : 1.0);
+  const [isPrintingSingle, setIsPrintingSingle] = useState(false);
+  const [singlePrintMsg, setSinglePrintMsg] = useState<string | null>(null);
 
   useEffect(() => {
     stopSpeech();
@@ -159,6 +167,43 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
 
           <button
             type="button"
+            disabled={isPrintingSingle || isPrintingAll}
+            onClick={async () => {
+              playBlockClick();
+              setIsPrintingSingle(true);
+              setSinglePrintMsg(null);
+              try {
+                const res = await downloadSingleSubjectStudyPdf(subject);
+                setSinglePrintMsg(
+                  `File ${res.filename} (${res.totalPages} halaman) berhasil diunduh.`
+                );
+              } finally {
+                setIsPrintingSingle(false);
+              }
+            }}
+            className="btn-block-stone px-3.5 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
+          >
+            <Printer className="w-4 h-4 text-[#3b8526]" />
+            <span>
+              {isPrintingSingle ? 'Membuat PDF...' : `Print Out ${subject.shortName} (2 Hal)`}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            disabled={isPrintingAll || isPrintingSingle}
+            onClick={() => {
+              playBlockClick();
+              onPrintAllMaterials();
+            }}
+            className="btn-block-stone px-3.5 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
+          >
+            <Printer className="w-4 h-4 text-[#b45309]" />
+            <span>{isPrintingAll ? 'Menyiapkan...' : 'Print Out Semua 8 Mapel'}</span>
+          </button>
+
+          <button
+            type="button"
             onClick={() => {
               stopSpeech();
               playBlockClick();
@@ -171,6 +216,19 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
           </button>
         </div>
       </div>
+
+      {singlePrintMsg && (
+        <div className="bg-[#eef7eb] border-2 border-[#3b8526] px-4 py-2.5 text-xs font-bold text-[#1e4d12] flex items-center justify-between gap-2">
+          <span>{singlePrintMsg}</span>
+          <button
+            type="button"
+            onClick={() => setSinglePrintMsg(null)}
+            className="underline shrink-0"
+          >
+            Tutup
+          </button>
+        </div>
+      )}
 
       {/* Quick Subject Switcher */}
       <div className="flex flex-wrap gap-2">
@@ -422,10 +480,10 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
           <section className="space-y-3 pt-4 border-t-2 border-[#e5dfd0]">
             <div className="space-y-1">
               <h2 className="text-base font-extrabold text-[#181a1f]">
-                Sumber Belajar Resmi (Kemendikbudristek &amp; Referensi Terpercaya)
+                Sumber Belajar Resmi (Buku Kemendikbudristek, Modul Pendamping &amp; Artikel)
               </h2>
               <p className="text-xs text-[#525763]">
-                Seluruh materi disarikan dari Buku Kurikulum Merdeka resmi Kemendikbudristek SIBI dan instansi berwenang.
+                Seluruh materi disusun terintegrasi untuk membantu siswa menguasai 30 soal latihan dan siap menghadapi SAS di sekolah, bersumber dari Buku Kurikulum Merdeka SIBI Kemendikdasmen, modul pendamping materi, dan portal resmi pemerintah/edukasi.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

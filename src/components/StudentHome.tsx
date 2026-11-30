@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react';
-import { BookOpen, Layers, Play, User, Volume2 } from 'lucide-react';
+import { BookOpen, Layers, Play, Printer, User, Volume2 } from 'lucide-react';
 import { SUBJECTS } from '../data/subjectsData';
 import { LocalExamRecord, SubjectConfig } from '../types/exam';
 import { playBlockClick } from '../utils/soundEffects';
@@ -10,6 +10,8 @@ interface StudentHomeProps {
   onStudentNameChange: (name: string) => void;
   onSelectSubjectForExam: (subject: SubjectConfig) => void;
   onSelectSubjectForStudy: (subject: SubjectConfig) => void;
+  onPrintAllMaterials: () => void;
+  isPrintingAll?: boolean;
   localHistory: LocalExamRecord[];
 }
 
@@ -18,6 +20,8 @@ export const StudentHome: React.FC<StudentHomeProps> = ({
   onStudentNameChange,
   onSelectSubjectForExam,
   onSelectSubjectForStudy,
+  onPrintAllMaterials,
+  isPrintingAll = false,
   localHistory,
 }) => {
   const [nameWarning, setNameWarning] = useState(false);
@@ -161,17 +165,31 @@ export const StudentHome: React.FC<StudentHomeProps> = ({
 
       {/* Subject Grid */}
       <section className="space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-3">
           <div>
             <h2 className="text-xl sm:text-2xl font-extrabold text-[#181a1f]">
               Pilih Mata Pelajaran Kelas 4
             </h2>
             <p className="text-sm text-[#525763]">
-              Klik kartu untuk mulai ujian, atau baca Materi Inti per Bab terlebih dahulu sebelum bertanding.
+              Klik kartu untuk mulai ujian, baca Materi Inti per Bab, atau unduh modul cetak PDF lengkap (maks. 2 halaman/mapel).
             </p>
           </div>
-          <div className="text-xs font-semibold text-[#525763] font-mono-num">
-            Total Bank Soal: 8 Mapel · 240 Soal (3 Bab Tiap Mapel)
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <span className="text-xs font-semibold text-[#525763] font-mono-num">
+              8 Mapel · 240 Soal
+            </span>
+            <button
+              type="button"
+              disabled={isPrintingAll}
+              onClick={() => {
+                playBlockClick();
+                onPrintAllMaterials();
+              }}
+              className="btn-block-gold px-4 py-2 text-xs font-extrabold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
+            >
+              <Printer className="w-4 h-4" />
+              <span>{isPrintingAll ? 'Menyiapkan PDF...' : 'Print Out Semua Materi (.PDF)'}</span>
+            </button>
           </div>
         </div>
 

@@ -98,6 +98,7 @@ export const SUBJECTS: SubjectConfig[] = [
             headers: ['Istilah Bahasa Inggris', 'Arti Bahasa Indonesia', 'Kategori', 'Contoh Makanan Sesuai Soal'],
             rows: [
               { cols: ['Sweet', 'Manis', 'Taste (Lidah)', 'Cake, honey, ripe mango, honey cereal'], badge: 'TASTE', badgeColor: '#eab308' },
+              { cols: ['Salty', 'Asin / Gurih', 'Taste (Lidah)', 'Fried egg, meatball (bakso), cheese'], badge: 'TASTE', badgeColor: '#0284c7' },
               { cols: ['Sour', 'Asam / Kecut', 'Taste (Lidah)', 'Fresh yellow lemon, lime, green tamarind'], badge: 'TASTE', badgeColor: '#84cc16' },
               { cols: ['Spicy / Hot', 'Pedas', 'Taste (Lidah)', 'Red chili sambal, pepper soup'], badge: 'TASTE', badgeColor: '#ef4444' },
               { cols: ['Bitter', 'Pahit', 'Taste (Lidah)', 'Bitter melon (pare), black coffee without sugar'], badge: 'TASTE', badgeColor: '#78350f' },
@@ -106,9 +107,9 @@ export const SUBJECTS: SubjectConfig[] = [
               { cols: ['Chewy', 'Kenyal / Elastis', 'Texture (Gigitan)', 'Meatball (bakso), boba pearls in milk tea'], badge: 'TEXTURE', badgeColor: '#a855f7' },
               { cols: ['Juicy', 'Banyak Air / Segar', 'Texture (Gigitan)', 'Red watermelon slice, sweet fresh orange'], badge: 'TEXTURE', badgeColor: '#10b981' }
             ],
-            note: 'Rasa (taste) dirasakan oleh indra pengecap di lidah, sedangkan tekstur (texture) dirasakan oleh gigi dan sentuhan saat mengunyah.'
+            note: 'Rasa (taste) dirasakan oleh indra pengecap di lidah (sweet, salty, sour, spicy, bitter, plain=tawar), sedangkan tekstur (texture) dirasakan gigi saat mengunyah.'
           },
-          mindsetTip: 'Jangan tertukar antara rasa (sweet/sour/spicy/bitter) dan tekstur fisik saat ditekan atau digigit (fluffy/crunchy/chewy/juicy).'
+          mindsetTip: 'Jangan tertukar antara rasa (sweet/salty/sour/spicy/bitter) dan tekstur fisik saat ditekan atau digigit (fluffy/crunchy/chewy/juicy).'
         },
         {
           chapterNumber: 3,
@@ -182,14 +183,19 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       officialSources: [
         {
-          title: 'Katalog Resmi Buku Teks Kurikulum Merdeka (My Next Words Grade 4)',
+          title: 'Buku Siswa My Next Words Grade 4 (EYLC Team, Kemendikbudristek, 2021)',
           publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Portal Resmi Perbukuan Kemendikdasmen RI',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan',
-          url: 'https://buku.kemendikdasmen.go.id/'
+          title: 'Modul Pendamping Bahasa Inggris Fase B Kelas IV Kurikulum Merdeka',
+          publisher: 'Portal Kurikulum Merdeka Kemendikdasmen RI',
+          url: 'https://kurikulum.kemdikbud.go.id/'
+        },
+        {
+          title: 'Artikel & Latihan Kosakata Anak: Telling Time, Food & Shapes',
+          publisher: 'British Council – LearnEnglish Kids',
+          url: 'https://learnenglishkids.britishcouncil.org/'
         }
       ]
     }
@@ -218,7 +224,7 @@ export const SUBJECTS: SubjectConfig[] = [
             'Idgham Bighunnah: bertemu 4 huruf YANMU (ي، ن، م، و) di lain kata, melebur disertai dengung 2 harakat. KECUALI jika bertemu ي atau و dalam 1 kata (hanya 4 kata di Al-Qur\'an: الدُّنْيَا, بُنْيَانٌ, صِنْوَانٌ, قِنْوَانٌ), hukumnya menjadi Izhar Wajib (Mutlaq) dibaca jelas.',
             'Idgham Bilaghunnah: bertemu Lam (ل) dan Ra (ر), melebur tanpa dengung (contoh: مِنْ رَبِّهِمْ, هُدًى لِلْمُتَّقِيْنَ).',
             'Iqlab: bertemu Ba (ب), bunyi nun/tanwin dibalik menjadi mim sukun dengan bibir dirapatkan ringan disertai dengung 2 harakat (contoh: لَيُنْبَذَنَّ, مِنْ بَعْدِ).',
-            'Ikhfa Haqiqi: bertemu 15 huruf, dibaca samar disertai dengung 2 harakat (contoh: اِنْسَانٌ, مِنْ تَحْتِهَا).',
+            'Ikhfa Haqiqi: bertemu 15 huruf (ت، ث، ج، د، ذ، ز، س، ش، ص، ض، ط، ظ، ف، ق، ك), dibaca samar antara izhar dan idgham disertai dengung 2 harakat (contoh: اِنْسَانٌ, مِنْ تَحْتِهَا).',
             'Hukum Mim Sukun (مْ): (1) Ikhfa Syafawi jika bertemu Ba (تَرْمِيْهِمْ بِحِجَارَةٍ); (2) Idgham Mimi / Mutamatsilain jika bertemu Mim (لَهُمْ مَا يَشَاءُوْنَ); (3) Izhar Syafawi jika bertemu 26 huruf selain Mim dan Ba, wajib sangat jelas tanpa dengung terutama pada Wau (و) dan Fa (ف) karena sama-sama keluar dari bibir.'
           ],
           illustratedTable: {
@@ -281,7 +287,7 @@ export const SUBJECTS: SubjectConfig[] = [
             'Mad Lazim Mutsaqqal Kilmi: Mad bertemu huruf bertasydid dalam satu kata (وَلَا الضَّالِّيْنَ, الْحَاقَّةُ), panjang 6 harakat.',
             'Mad Lazim Mukhaffaf Kilmi: Mad bertemu huruf bersukun asli dalam satu kata, hanya ada satu kata di Al-Qur\'an yaitu آلْآنَ (QS. Yunus: 51 & 91), panjang 6 harakat.',
             'Lam Jalalah (الله): Tafkhim (tebal dengan mengangkat pangkal lidah) jika didahului fathah/dhammah (نَصْرُ اللّٰهِ, رَسُوْلُ اللّٰهِ). Tarqiq (tipis dengan lidah mendatar) jika didahului kasrah (بِسْمِ اللّٰهِ).',
-            'Huruf Ra (ر): Tafkhim (tebal) saat berharakat fathah/dhammah atau sukun setelah fathah/dhammah (يَرْحَمُ, قُرْآنٌ, وَالْعَصْرِ saat waqaf). Tarqiq (tipis) saat kasrah (رِزْقًا, كَرِيْمٍ), sukun setelah kasrah asli tanpa bertemu isti\'la (فِرْعَوْنَ), atau waqaf setelah ya sukun (خَبِيْرٌ, قَدِيْرٌ). Jawazul Wajhain (boleh tebal/tipis) pada kata فِرْقٍ karena bertemu huruf isti\'la yang berharakat kasrah (قِ).'
+            'Huruf Ra (ر): Tafkhim (tebal) saat berharakat fathah/dhammah atau sukun setelah fathah/dhammah (يَرْحَمُ, قُرْآنٌ, serta وَالْعَصْرِ saat waqaf karena huruf sebelum Ra adalah صْ sukun dan dua huruf sebelumnya berharakat fathah عَ). Tarqiq (tipis) saat kasrah (رِزْقًا, كَرِيْمٍ), sukun setelah kasrah asli tanpa bertemu 7 huruf isti\'la خ ص ض ط غ ظ ق (فِرْعَوْنَ), atau waqaf setelah ya sukun (خَبِيْرٌ, قَدِيْرٌ). Jawazul Wajhain (boleh tebal/tipis) pada kata فِرْقٍ karena bertemu huruf isti\'la berharakat kasrah (قِ).'
           ],
           illustratedTable: {
             caption: 'Tabel Kaidah Hukum Mad, Lam Jalalah, dan Huruf Ra',
@@ -346,14 +352,19 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       officialSources: [
         {
-          title: "Al-Qur'an Daring & Mushaf Standar Indonesia (Kemenag RI)",
+          title: 'Buku PAI & Budi Pekerti Kelas IV SD (Ahmad Faozan & Jamaluddin, 2021)',
+          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          url: 'https://buku.kemendikdasmen.go.id/katalog'
+        },
+        {
+          title: "Al-Qur'an Daring & Mushaf Standar Indonesia (Pedoman Tajwid Resmi)",
           publisher: 'Lajnah Pentashihan Mushaf Al-Qur\'an Kementerian Agama RI',
           url: 'https://quran.kemenag.go.id/'
         },
         {
-          title: 'Katalog Resmi Buku PAI & Budi Pekerti Kelas IV SD',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
-          url: 'https://buku.kemendikdasmen.go.id/katalog'
+          title: 'Modul Pendamping BTQ & Pendidikan Islam SD Kurikulum Merdeka',
+          publisher: 'Kementerian Agama Republik Indonesia',
+          url: 'https://kemenag.go.id/'
         }
       ]
     }
@@ -517,13 +528,18 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       officialSources: [
         {
-          title: 'Katalog Resmi Buku IPAS Kelas IV SD Kurikulum Merdeka (SIBI Kemendikdasmen)',
+          title: 'Buku Siswa IPAS Kelas IV SD Kurikulum Merdeka (Amalia Fitri dkk., 2021/2023)',
           publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Edukasi Iklim & Cuaca BMKG Indonesia',
-          publisher: 'Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)',
+          title: 'Modul Ajar & Perangkat Pendamping IPAS Fase B Kurikulum Merdeka',
+          publisher: 'Portal Kurikulum Merdeka Kemendikdasmen RI',
+          url: 'https://kurikulum.kemdikbud.go.id/'
+        },
+        {
+          title: 'Artikel Resmi Edukasi Cuaca, Iklim Tropis & Perubahan Iklim Indonesia',
+          publisher: 'Badan Meteorologi, Klimatologi, dan Geofisika (BMKG RI)',
           url: 'https://www.bmkg.go.id/'
         }
       ]
@@ -666,27 +682,32 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       rulesOrFormulas: [
         {
-          label: 'Cara Cepat Bandingkan 2 Pecahan',
-          content: 'Gunakan perkalian silang: a/b ... c/d -> bandingkan (a × d) dengan (c × b). Contoh: 3/7 vs 1/2 -> (3×2=6) < (1×7=7), jadi 3/7 < 1/2.'
+          label: 'Cara Cepat Bandingkan & Sederhanakan Pecahan',
+          content: 'Bandingkan dengan perkalian silang: a/b vs c/d -> cek (a × d) vs (c × b). Sederhanakan dengan membagi pembilang & penyebut memakai FPB (misal 12/28 ÷ 4 = 3/7).'
         },
         {
-          label: 'Ubah Pecahan ke Persen & Desimal',
-          content: 'Ubah penyebut menjadi 100! Contoh: 1/25 = (1×4)/(25×4) = 4/100 = 0,04 = 4%.'
+          label: 'Ubah Pecahan ke Persen & Rumus Suku Pola',
+          content: 'Persen: jadikan penyebut 100 (1/25 = 4/100 = 0,04 = 4%). Pola bilangan selisih tetap: Un = U1 + (n - 1) × selisih | Bilangan ganjil ke-n = (2 × n) - 1.'
         }
       ],
       mindsetTips: [
         'Hati-hati dengan angka nol di tengah saat menulis bilangan seperti "tujuh ribu delapan belas" -> 7.018 (bukan 7.180).',
-        'Untuk soal pola bilangan, tulis selisih antar angkanya terlebih dahulu agar langsung terlihat aturannya!'
+        'Untuk soal pola bilangan, tulis selisih antar angkanya terlebih dahulu agar langsung terlihat aturan (+b) atau (-b)!'
       ],
       officialSources: [
         {
-          title: 'Katalog Resmi Buku Matematika Kelas IV SD/MI Kurikulum Merdeka',
+          title: 'Buku Siswa Matematika SD/MI Kelas IV (Hobri, Susanto, dkk., 2022)',
           publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Portal Resmi Perbukuan Kemendikdasmen RI',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan',
+          title: 'Buku Panduan Guru & Modul Pendamping Numerasi Fase B Kelas IV',
+          publisher: 'Portal Kurikulum Merdeka Kemendikdasmen RI',
+          url: 'https://kurikulum.kemdikbud.go.id/'
+        },
+        {
+          title: 'Portal Resmi Perbukuan & Bahan Ajar Matematika SD',
+          publisher: 'Pusat Perbukuan BSKAP Kemendikdasmen RI',
           url: 'https://buku.kemendikdasmen.go.id/'
         }
       ]
@@ -837,19 +858,19 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       officialSources: [
         {
-          title: 'Katalog Resmi Buku PAI dan Budi Pekerti Kelas IV SD (Kemendikdasmen - Kemenag)',
+          title: 'Buku Siswa PAI & Budi Pekerti Kelas IV SD (Ahmad Faozan & Jamaluddin, 2021)',
           publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Portal Resmi Perbukuan Kemendikdasmen RI',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan',
-          url: 'https://buku.kemendikdasmen.go.id/'
+          title: "Al-Qur'an Daring & Terjemahan Resmi QS. Al-Hujurat [49]: 13",
+          publisher: 'Lajnah Pentashihan Mushaf Al-Qur\'an Kementerian Agama RI',
+          url: 'https://quran.kemenag.go.id/'
         },
         {
-          title: "Portal Mushaf Al-Qur'an & Terjemahan Kemenag RI",
+          title: 'Modul Pendamping & Artikel Pendidikan Agama Islam Kurikulum Merdeka',
           publisher: 'Kementerian Agama Republik Indonesia',
-          url: 'https://quran.kemenag.go.id/'
+          url: 'https://kemenag.go.id/'
         }
       ]
     }
@@ -1008,14 +1029,19 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       officialSources: [
         {
-          title: 'Katalog Resmi Buku PJOK SD Kelas IV Kurikulum Merdeka (SIBI)',
+          title: 'Buku Panduan Guru PJOK SD/MI Kelas IV (Muhajir & Agus Gunawan, 2022)',
           publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Portal Resmi Perbukuan Kemendikdasmen RI',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan',
-          url: 'https://buku.kemendikdasmen.go.id/'
+          title: 'Modul Ajar Pendamping PJOK Fase B Kurikulum Merdeka (Pendekatan TGfU)',
+          publisher: 'Portal Kurikulum Merdeka Kemendikdasmen RI',
+          url: 'https://kurikulum.kemdikbud.go.id/'
+        },
+        {
+          title: 'Artikel Resmi Pembinaan Olahraga & Pelestarian Pencak Silat Indonesia',
+          publisher: 'Kementerian Pemuda dan Olahraga (Kemenpora RI)',
+          url: 'https://www.kemenpora.go.id/'
         }
       ]
     }
@@ -1164,18 +1190,18 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       officialSources: [
         {
-          title: 'Katalog Resmi Buku Pendidikan Pancasila Kelas IV SD/MI (SIBI)',
+          title: 'Buku Siswa Pendidikan Pancasila Kelas IV (Dede Kurniawan, Yusnawan Lubis dkk., 2023)',
           publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Portal Resmi Perbukuan Kemendikdasmen RI',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan',
-          url: 'https://buku.kemendikdasmen.go.id/'
+          title: 'Modul Pendamping Pendidikan Pancasila Fase B Kurikulum Merdeka',
+          publisher: 'Portal Kurikulum Merdeka Kemendikdasmen RI',
+          url: 'https://kurikulum.kemdikbud.go.id/'
         },
         {
-          title: 'Portal Pembinaan Ideologi Pancasila - Edukasi BPIP RI',
-          publisher: 'Badan Pembinaan Ideologi Pancasila (BPIP)',
+          title: 'Artikel & Portal Edukasi Kebhinekaan, Norma dan Ideologi Pancasila',
+          publisher: 'Badan Pembinaan Ideologi Pancasila (BPIP RI)',
           url: 'https://bpip.go.id/'
         }
       ]
@@ -1330,18 +1356,18 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       officialSources: [
         {
-          title: 'Katalog Resmi Buku Seni Rupa Kelas IV SD Kurikulum Merdeka (SIBI)',
+          title: 'Buku Panduan Guru Seni Rupa Kelas IV SD (Samuel Indratma & Faisal Kamandobat, 2021)',
           publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Portal Resmi Perbukuan Kemendikdasmen RI',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan',
-          url: 'https://buku.kemendikdasmen.go.id/'
+          title: 'Modul Pendamping Praktik Seni Rupa Fase B Kurikulum Merdeka',
+          publisher: 'Portal Kurikulum Merdeka Kemendikdasmen RI',
+          url: 'https://kurikulum.kemdikbud.go.id/'
         },
         {
-          title: 'Galeri Nasional Indonesia - Edukasi Seni Rupa Nusantara',
-          publisher: 'Kementerian Kebudayaan RI',
+          title: 'Artikel & Koleksi Edukasi Seni Rupa 2D/3D Nusantara',
+          publisher: 'Galeri Nasional Indonesia (Kementerian Kebudayaan RI)',
           url: 'https://galnas-id.com/'
         }
       ]

@@ -22,6 +22,10 @@ import {
   generateScoreCardSync,
   triggerBlobDownload,
 } from './utils/pngCardGenerator';
+import {
+  downloadAllSubjectsStudyPdf,
+  PrintPdfResult,
+} from './utils/studyGuidePdfGenerator';
 
 const STORAGE_NAME_KEY = 'maupintar_kls4_student_name';
 const STORAGE_HISTORY_KEY = 'maupintar_kls4_exam_history';
@@ -105,6 +109,48 @@ export default function App() {
     autoDownloaded: boolean;
     autoDownloadEnabled: boolean;
   } | null>(null);
+  const [printStatus, setPrintStatus] = useState<{
+    isPrinting: boolean;
+    progressText: string;
+    result: PrintPdfResult | null;
+    error: string | null;
+  }>({
+    isPrinting: false,
+    progressText: '',
+    result: null,
+    error: null,
+  });
+
+  const handlePrintAllMaterials = useCallback(async () => {
+    if (printStatus.isPrinting) return;
+    setPrintStatus({
+      isPrinting: true,
+      progressText: 'Menyiapkan modul cetak PDF lengkap (8 mapel, maks. 2 halaman/mapel)...',
+      result: null,
+      error: null,
+    });
+    try {
+      const res = await downloadAllSubjectsStudyPdf((p) => {
+        setPrintStatus((prev) => ({
+          ...prev,
+          progressText: `Menyusun halaman PDF Mapel ${p.current}/${p.total}: ${p.subjectName}...`,
+        }));
+      });
+      setPrintStatus({
+        isPrinting: false,
+        progressText: '',
+        result: res,
+        error: null,
+      });
+    } catch {
+      setPrintStatus({
+        isPrinting: false,
+        progressText: '',
+        result: null,
+        error: 'Gagal menyusun file PDF materi. Silakan coba klik Print Out Materi lagi.',
+      });
+    }
+  }, [printStatus.isPrinting]);
 
   useEffect(() => {
     try {
@@ -263,11 +309,65 @@ export default function App() {
       <Navbar
         currentView={view}
         examActive={view === 'exam'}
+        isPrintingAll={printStatus.isPrinting}
+        onPrintAllMaterials={handlePrintAllMaterials}
         onNavigate={(nextView) => {
           if (view === 'exam') return;
           setView(nextView);
         }}
       />
+
+      {(printStatus.isPrinting || printStatus.result || printStatus.error) && view !== 'exam' && (
+        <div className="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-6 pt-4">
+          <div
+            className={`border-2 px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm font-bold ${
+              printStatus.error
+                ? 'bg-[#fee2e2] border-[#c83232] text-[#991b1b]'
+                : printStatus.isPrinting
+                  ? 'bg-[#fffbeb] border-[#b45309] text-[#92400e]'
+                  : 'bg-[#eef7eb] border-[#3b8526] text-[#1e4d12]'
+            }`}
+            role="status"
+          >
+            <div>
+              {printStatus.isPrinting && <span>{printStatus.progressText}</span>}
+              {printStatus.error && <span>{printStatus.error}</span>}
+              {printStatus.result && (
+                <span>
+                  1 file PDF lengkap ({printStatus.result.subjectCount} mapel ·{' '}
+                  {printStatus.result.totalPages} halaman, tepat 2 halaman/mapel) selesai dibuat:{' '}
+                  <strong className="font-mono-num">{printStatus.result.filename}</strong>
+                </span>
+              )}
+            </div>
+            <div className="flex items-center gap-2 shrink-0">
+              {printStatus.result && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    printStatus.result &&
+                    triggerBlobDownload(printStatus.result.blob, printStatus.result.filename)
+                  }
+                  className="btn-block-emerald px-3 py-1.5 text-xs font-extrabold whitespace-nowrap"
+                >
+                  Unduh Ulang PDF
+                </button>
+              )}
+              {!printStatus.isPrinting && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    setPrintStatus({ isPrinting: false, progressText: '', result: null, error: null })
+                  }
+                  className="underline text-xs px-1"
+                >
+                  Tutup
+                </button>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
 
       <main className="flex-1 relative z-10">
         {view === 'home' && (
@@ -275,6 +375,8 @@ export default function App() {
             studentName={studentName}
             onStudentNameChange={setStudentName}
             localHistory={localHistory}
+            isPrintingAll={printStatus.isPrinting}
+            onPrintAllMaterials={handlePrintAllMaterials}
             onSelectSubjectForExam={(subj) => setHonestyModalSubject(subj)}
             onSelectSubjectForStudy={(subj) => {
               setSelectedStudySubject(subj);
@@ -288,6 +390,8 @@ export default function App() {
             subject={selectedStudySubject}
             onSelectSubject={(subj) => setSelectedStudySubject(subj)}
             onBackHome={() => setView('home')}
+            isPrintingAll={printStatus.isPrinting}
+            onPrintAllMaterials={handlePrintAllMaterials}
             onStartExam={(subj) => {
               if (!studentName.trim()) {
                 setView('home');
