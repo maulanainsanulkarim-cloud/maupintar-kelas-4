@@ -199,7 +199,7 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
             className="btn-block-stone px-3.5 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
           >
             <Printer className="w-4 h-4 text-[#b45309]" />
-            <span>{isPrintingAll ? 'Menyiapkan...' : 'Print Out Semua 8 Mapel'}</span>
+            <span>{isPrintingAll ? 'Menyiapkan...' : `Print Out Semua ${SUBJECTS.length} Mapel`}</span>
           </button>
 
           <button
@@ -266,7 +266,7 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
           </div>
           <div>
             <div className="font-pixel text-xs text-[#ffd84d] mb-1.5">
-              MATERI INTI KELAS 4 SD · 3 BAB LENGKAP DENGAN TABEL ILUSTRASI
+              MATERI INTI KELAS 4 SD · {chapters.length} BAB LENGKAP DENGAN TABEL ILUSTRASI
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold">{subject.name}</h1>
             <p className="mt-2.5 text-sm sm:text-base text-slate-200 leading-relaxed max-w-3xl">
@@ -294,7 +294,7 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
                 : 'bg-white text-[#181a1f] border-[#2b2e36] hover:bg-[#e4ddce]'
             }`}
           >
-            Semua Bab (1–3)
+            Semua Bab (1–{chapters.length})
           </button>
 
           {chapters.map((chap) => {

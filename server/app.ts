@@ -35,7 +35,18 @@ interface StoredTeacherAuth {
   claimedAt: string;
 }
 
-const VALID_SUBJECTS = new Set(['bing', 'btq', 'ipas', 'mtk', 'pai', 'pjok', 'pkn', 'seni']);
+const VALID_SUBJECTS = new Set([
+  'bindo',
+  'bing',
+  'bjawa',
+  'btq',
+  'ipas',
+  'mtk',
+  'pai',
+  'pjok',
+  'pkn',
+  'seni',
+]);
 const DRIVE_FOLDER_NAME = 'SAS Pintar - MauPintar Kelas 4';
 const SHEET_HEADERS = [
   'Nama Siswa',

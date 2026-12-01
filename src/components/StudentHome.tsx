@@ -143,7 +143,7 @@ export const StudentHome: React.FC<StudentHomeProps> = ({
             </div>
             <div className="space-y-2 text-center sm:text-left lg:text-center">
               <div className="font-pixel text-sm text-[#181a1f]">
-                8 MAPEL · 240 SOAL + DUBBING
+                {SUBJECTS.length} MAPEL · {SUBJECTS.length * 30} SOAL + DUBBING
               </div>
               <p className="text-xs sm:text-sm text-[#525763] leading-relaxed">
                 Materi 3 Bab lengkap dengan tabel ilustrasi resmi, Auto-Dubbing suara, dan pengawas kejujuran otomatis.
@@ -176,7 +176,7 @@ export const StudentHome: React.FC<StudentHomeProps> = ({
           </div>
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             <span className="text-xs font-semibold text-[#525763] font-mono-num">
-              8 Mapel · 240 Soal
+              {SUBJECTS.length} Mapel · {SUBJECTS.length * 30} Soal
             </span>
             <button
               type="button"

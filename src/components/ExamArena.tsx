@@ -243,10 +243,19 @@ export const ExamArena: React.FC<ExamArenaProps> = ({
     const spokenOptions = currentQuestion.options
       .map((opt, idx) => `${optionLetters[idx]}. ${opt}`)
       .join('. ');
+    const spokenTable = currentQuestion.table
+      ? ` ${currentQuestion.table.caption || 'Data tabel'}: ${currentQuestion.table.rows
+          .map((row) =>
+            row
+              .map((cell, cIdx) => `${currentQuestion.table?.headers[cIdx] || ''} ${cell}`)
+              .join(', ')
+          )
+          .join('. ')}.`
+      : '';
     const fullText =
       subject.speechLang === 'en-US'
-        ? `Question ${currentIndex + 1}. ${currentQuestion.question}. ${spokenOptions}`
-        : `Soal nomor ${currentIndex + 1}. ${currentQuestion.question}. Pilihan jawaban: ${spokenOptions}`;
+        ? `Question ${currentIndex + 1}. ${currentQuestion.question}.${spokenTable} ${spokenOptions}`
+        : `Soal nomor ${currentIndex + 1}. ${currentQuestion.question}.${spokenTable} Pilihan jawaban: ${spokenOptions}`;
 
     speakQuestionText(
       fullText,
@@ -478,6 +487,51 @@ export const ExamArena: React.FC<ExamArenaProps> = ({
           <div className="text-base sm:text-lg font-semibold text-[#181a1f] leading-relaxed whitespace-pre-line">
             {currentQuestion.question}
           </div>
+
+          {currentQuestion.table && (
+            <div className="border-2 border-[#2b2e36] bg-[#fcfbf9] overflow-hidden">
+              {currentQuestion.table.caption && (
+                <div className="bg-[#181a1f] text-[#ffd84d] px-3.5 py-2 text-xs font-extrabold tracking-wide border-b-2 border-[#2b2e36]">
+                  {currentQuestion.table.caption}
+                </div>
+              )}
+              <div className="overflow-x-auto">
+                <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-[#2a2d36] text-white border-b-2 border-[#181a1f]">
+                      {currentQuestion.table.headers.map((header, hIdx) => (
+                        <th
+                          key={hIdx}
+                          className="px-3 py-2 font-extrabold border-r border-[#3a3e4a] last:border-r-0"
+                        >
+                          {header}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#e2dac9]">
+                    {currentQuestion.table.rows.map((row, rIdx) => (
+                      <tr
+                        key={rIdx}
+                        className={rIdx % 2 === 0 ? 'bg-white' : 'bg-[#f7f2e7]'}
+                      >
+                        {row.map((cell, cIdx) => (
+                          <td
+                            key={cIdx}
+                            className={`px-3 py-2 border-r border-[#e2dac9] last:border-r-0 align-top ${
+                              cIdx === 0 ? 'font-bold text-[#181a1f]' : 'text-[#1c1e24]'
+                            }`}
+                          >
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          )}
 
           <div className="space-y-3">
             {currentQuestion.options.map((opt, idx) => {

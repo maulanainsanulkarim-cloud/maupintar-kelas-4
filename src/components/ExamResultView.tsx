@@ -418,6 +418,46 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                   {q.question}
                 </p>
 
+                {q.table && (
+                  <div className="border-2 border-[#2b2e36] bg-white overflow-hidden">
+                    {q.table.caption && (
+                      <div className="bg-[#181a1f] text-[#ffd84d] px-3 py-1.5 text-xs font-extrabold">
+                        {q.table.caption}
+                      </div>
+                    )}
+                    <div className="overflow-x-auto">
+                      <table className="w-full text-left border-collapse text-xs">
+                        <thead>
+                          <tr className="bg-[#2a2d36] text-white">
+                            {q.table.headers.map((h, hIdx) => (
+                              <th
+                                key={hIdx}
+                                className="px-2.5 py-1.5 font-extrabold border-r border-[#3a3e4a] last:border-r-0"
+                              >
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-[#e2dac9]">
+                          {q.table.rows.map((row, rIdx) => (
+                            <tr key={rIdx} className={rIdx % 2 === 0 ? 'bg-white' : 'bg-[#f7f2e7]'}>
+                              {row.map((cell, cIdx) => (
+                                <td
+                                  key={cIdx}
+                                  className="px-2.5 py-1.5 border-r border-[#e2dac9] last:border-r-0"
+                                >
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                )}
+
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm">
                   <div className="p-2.5 bg-white border border-[#2b2e36]">
                     <span className="font-bold text-[#525763]">Jawaban Kamu: </span>

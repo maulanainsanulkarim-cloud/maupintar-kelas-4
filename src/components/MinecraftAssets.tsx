@@ -136,6 +136,17 @@ export const PixelSubjectIcon: React.FC<{ subjectId: SubjectId; className?: stri
   className = 'w-10 h-10',
 }) => {
   switch (subjectId) {
+    case 'bindo': // Pixel Merah-Putih Book & Gold Feather Quill Block
+      return (
+        <svg viewBox="0 0 16 16" className={className} shapeRendering="crispEdges">
+          <rect x="2" y="2" width="12" height="12" fill="#991b1b" />
+          <rect x="3" y="3" width="10" height="5" fill="#dc2626" />
+          <rect x="3" y="8" width="10" height="5" fill="#ffffff" />
+          <rect x="4" y="4" width="3" height="2" fill="#ffd84d" />
+          <rect x="5" y="9" width="6" height="1" fill="#1e293b" />
+          <rect x="5" y="11" width="4" height="1" fill="#475569" />
+        </svg>
+      );
     case 'bing': // Pixel Compass / Globe Block
       return (
         <svg viewBox="0 0 16 16" className={className} shapeRendering="crispEdges">
@@ -144,6 +155,17 @@ export const PixelSubjectIcon: React.FC<{ subjectId: SubjectId; className?: stri
           <rect x="4" y="4" width="4" height="4" fill="#3b8526" />
           <rect x="9" y="7" width="3" height="4" fill="#3b8526" />
           <rect x="7" y="4" width="2" height="2" fill="#ffd84d" />
+        </svg>
+      );
+    case 'bjawa': // Pixel Blangkon / Golden Batik Scroll Block
+      return (
+        <svg viewBox="0 0 16 16" className={className} shapeRendering="crispEdges">
+          <rect x="2" y="2" width="12" height="12" fill="#78350f" />
+          <rect x="3" y="3" width="10" height="10" fill="#d97706" />
+          <rect x="4" y="5" width="8" height="6" fill="#fef3c7" />
+          <rect x="5" y="6" width="2" height="2" fill="#78350f" />
+          <rect x="9" y="6" width="2" height="2" fill="#78350f" />
+          <rect x="6" y="9" width="4" height="1" fill="#92400e" />
         </svg>
       );
     case 'btq': // Pixel Open Book / Holy Quran Block
@@ -331,14 +353,16 @@ interface MinecraftHotbarProps {
 }
 
 const HOTBAR_SUBJECTS: { id: SubjectId; label: string; slot: number }[] = [
-  { id: 'bing', label: 'B. Inggris', slot: 1 },
-  { id: 'btq', label: 'BTQ', slot: 2 },
-  { id: 'ipas', label: 'IPAS', slot: 3 },
-  { id: 'mtk', label: 'MTK', slot: 4 },
-  { id: 'pai', label: 'PAI', slot: 5 },
-  { id: 'pjok', label: 'PJOK', slot: 6 },
-  { id: 'pkn', label: 'Pancasila', slot: 7 },
-  { id: 'seni', label: 'Seni Rupa', slot: 8 },
+  { id: 'bindo', label: 'B. Indonesia', slot: 1 },
+  { id: 'bing', label: 'B. Inggris', slot: 2 },
+  { id: 'bjawa', label: 'B. Jawa', slot: 3 },
+  { id: 'btq', label: 'BTQ', slot: 4 },
+  { id: 'ipas', label: 'IPAS', slot: 5 },
+  { id: 'mtk', label: 'MTK', slot: 6 },
+  { id: 'pai', label: 'PAI', slot: 7 },
+  { id: 'pjok', label: 'PJOK', slot: 8 },
+  { id: 'pkn', label: 'Pancasila', slot: 9 },
+  { id: 'seni', label: 'Seni Rupa', slot: 10 },
 ];
 
 export const MinecraftHotbar: React.FC<MinecraftHotbarProps> = ({
@@ -347,7 +371,7 @@ export const MinecraftHotbar: React.FC<MinecraftHotbarProps> = ({
 }) => {
   return (
     <div className="flex flex-col items-center gap-2">
-      <div className="inline-flex items-center gap-1.5 p-1.5 bg-[#373a40] border-3 border-[#181a1f] shadow-lg rounded-none">
+      <div className="inline-flex flex-wrap justify-center items-center gap-1.5 p-1.5 bg-[#373a40] border-3 border-[#181a1f] shadow-lg rounded-none">
         {HOTBAR_SUBJECTS.map((s) => {
           const isActive = s.id === activeSubjectId;
           return (
@@ -376,8 +400,8 @@ export const MinecraftHotbar: React.FC<MinecraftHotbarProps> = ({
           );
         })}
       </div>
-      <span className="font-pixel text-[11px] text-[#4f5664]">
-        INVENTARIS 8 MATA PELAJARAN · 240 SOAL SAS KELAS 4
+      <span className="font-pixel text-[11px] text-[#4f5664] text-center">
+        INVENTARIS {HOTBAR_SUBJECTS.length} MATA PELAJARAN · {HOTBAR_SUBJECTS.length * 30} SOAL SAS KELAS 4
       </span>
     </div>
   );

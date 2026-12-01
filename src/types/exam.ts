@@ -1,4 +1,20 @@
-export type SubjectId = 'bing' | 'btq' | 'ipas' | 'mtk' | 'pai' | 'pjok' | 'pkn' | 'seni';
+export type SubjectId =
+  | 'bindo'
+  | 'bing'
+  | 'bjawa'
+  | 'btq'
+  | 'ipas'
+  | 'mtk'
+  | 'pai'
+  | 'pjok'
+  | 'pkn'
+  | 'seni';
+
+export interface QuestionTable {
+  caption?: string;
+  headers: string[];
+  rows: (string | number)[][];
+}
 
 export type ExamMode = 'simulasi' | 'latihan';
 
@@ -73,6 +89,7 @@ export interface ShuffledQuestion {
   id: string;
   originalNumber: number;
   question: string;
+  table?: QuestionTable;
   options: string[];
   correctIndex: number;
   explanation: string;

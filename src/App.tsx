@@ -55,6 +55,7 @@ function buildRandomizedExamQuestions(
       id: q.id,
       originalNumber: q.number,
       question: q.question,
+      table: q.table,
       options: shuffledOpts.map((o) => o.text),
       correctIndex: shuffledOpts.findIndex((o) => o.isCorrect),
       explanation: q.explanation,
@@ -125,7 +126,7 @@ export default function App() {
     if (printStatus.isPrinting) return;
     setPrintStatus({
       isPrinting: true,
-      progressText: 'Menyiapkan modul cetak PDF lengkap (8 mapel, maks. 2 halaman/mapel)...',
+      progressText: `Menyiapkan modul cetak PDF lengkap (${SUBJECTS.length} mapel, maks. 2 halaman/mapel)...`,
       result: null,
       error: null,
     });

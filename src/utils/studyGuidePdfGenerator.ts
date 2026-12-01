@@ -12,7 +12,7 @@ const PAGE2_TOP = 108;
 const BODY_BOTTOM = 1690;
 
 const FONT_SANS =
-  '"Plus Jakarta Sans", "Noto Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif';
+  '"Plus Jakarta Sans", "Noto Sans Javanese", "Noto Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif';
 const FONT_MONO = '"JetBrains Mono", "Courier New", monospace';
 
 export interface PrintPdfProgress {
@@ -838,7 +838,7 @@ export async function downloadAllSubjectsStudyPdf(
 ): Promise<PrintPdfResult> {
   return renderSubjectsToPdf(
     SUBJECTS,
-    'PrintOut_Materi_Lengkap_8_Mapel_SAS_Kelas4_MauPintar.pdf',
+    `PrintOut_Materi_Lengkap_${SUBJECTS.length}_Mapel_SAS_Kelas4_MauPintar.pdf`,
     'Print Out Materi Lengkap SAS Ganjil Kelas 4 SD - MauPintar',
     onProgress
   );

@@ -688,9 +688,11 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ onBackHome }) => {
                   })}
 
                   {subjectAverages.map((item, idx) => {
-                    const barW = 40;
-                    const gap = 22;
-                    const x = 48 + idx * (barW + gap);
+                    const count = Math.max(1, subjectAverages.length);
+                    const chartSpan = 496;
+                    const step = chartSpan / count;
+                    const barW = Math.min(40, Math.floor(step * 0.68));
+                    const x = 44 + idx * step + (step - barW) / 2;
                     const barH = Math.max(2, (item.avg / 100) * 145);
                     const y = 175 - barH;
                     return (
@@ -709,7 +711,7 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ onBackHome }) => {
                             x={x + barW / 2}
                             y={y - 6}
                             textAnchor="middle"
-                            fontSize="11"
+                            fontSize="10"
                             fontWeight="bold"
                             fill="#181a1f"
                             fontFamily="JetBrains Mono, monospace"
@@ -721,11 +723,11 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ onBackHome }) => {
                           x={x + barW / 2}
                           y="196"
                           textAnchor="middle"
-                          fontSize="10"
+                          fontSize="9"
                           fontWeight="bold"
                           fill="#1c1e24"
                         >
-                          {item.label.slice(0, 7)}
+                          {item.label.slice(0, 6)}
                         </text>
                       </g>
                     );
