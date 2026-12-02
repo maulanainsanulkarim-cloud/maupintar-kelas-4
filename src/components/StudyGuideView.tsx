@@ -64,10 +64,15 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
 
     let textParts: string[] = [];
     if (targetChapter) {
+      const tableText = targetChapter.illustratedTable
+        ? targetChapter.illustratedTable.rows
+            .map((r) => r.cols.slice(0, 3).join(', '))
+            .join('. ')
+        : '';
       textParts = [
         `Materi Inti ${subject.name} Kelas 4. ${targetChapter.title}.`,
-        targetChapter.subtitle,
         targetChapter.summary,
+        tableText,
         ...targetChapter.keyPoints,
         ...(targetChapter.rulesOrFormulas || []).map((r) => `${r.label}: ${r.content}`),
         targetChapter.mindsetTip ? `Trik cepat: ${targetChapter.mindsetTip}` : '',
@@ -77,13 +82,14 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
         `Materi Inti ${subject.name} Kelas 4 SD Kurikulum Merdeka.`,
         studyGuide.summary,
         ...chapters.flatMap((c) => [
-          `${c.title}: ${c.subtitle}.`,
+          `${c.title}.`,
           c.summary,
-          ...c.keyPoints,
+          ...(c.illustratedTable
+            ? c.illustratedTable.rows.map((r) => r.cols.slice(0, 3).join(', '))
+            : []),
           ...(c.rulesOrFormulas || []).map((r) => `${r.label}: ${r.content}`),
-          c.mindsetTip ? `Trik cepat: ${c.mindsetTip}` : '',
         ]),
-        `Aturan dan pola pikir: ${studyGuide.mindsetTips.join(' ')}`,
+        `Trik cepat: ${studyGuide.mindsetTips.join(' ')}`,
       ];
     }
 
@@ -266,7 +272,7 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
           </div>
           <div>
             <div className="font-pixel text-xs text-[#ffd84d] mb-1.5">
-              MATERI INTI KELAS 4 SD · {chapters.length} BAB LENGKAP DENGAN TABEL ILUSTRASI
+              TABEL HAFALAN INTI KELAS 4 SD · {chapters.length} BAB SIAP SAS (1 TARIKAN NAPAS)
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold">{subject.name}</h1>
             <p className="mt-2.5 text-sm sm:text-base text-slate-200 leading-relaxed max-w-3xl">
@@ -327,7 +333,7 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
           {displayedChapters.map((chap) => (
             <section
               key={chap.chapterNumber}
-              className="bg-[#fcfbf9] border-2 border-[#2b2e36] p-5 sm:p-6 space-y-6"
+              className="bg-[#fcfbf9] border-2 border-[#2b2e36] p-5 sm:p-6 space-y-5"
             >
               {/* Chapter Header */}
               <div className="border-b-2 border-[#2b2e36] pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -358,39 +364,37 @@ export const StudyGuideView: React.FC<StudyGuideViewProps> = ({
                 </button>
               </div>
 
-              {/* Summary */}
-              <div className="bg-[#f5f0e3] p-4 border border-[#e0d6be] text-sm text-[#1c1e24] leading-relaxed">
-                <span className="font-bold text-[#181a1f] mr-1">Ringkasan Materi:</span>
+              {/* Crisp 1-Line Summary */}
+              <div className="bg-[#f5f0e3] px-4 py-2.5 border border-[#e0d6be] text-sm text-[#1c1e24] leading-snug">
+                <span className="font-bold text-[#181a1f] mr-1.5">Inti Bab:</span>
                 {chap.summary}
               </div>
 
-              {/* Key Points */}
-              <div className="space-y-3">
-                <div className="flex items-center gap-2 text-sm font-extrabold text-[#181a1f]">
-                  <BookOpen className="w-4 h-4 text-[#3b8526]" />
-                  <h3>Poin Kunci &amp; Konsep Soal</h3>
-                </div>
-                <ul className="space-y-2 text-sm text-[#2b2e36] leading-relaxed list-none pl-0">
-                  {chap.keyPoints.map((pt, pIdx) => (
-                    <li key={pIdx} className="flex items-start gap-2.5">
-                      <span className="w-2 h-2 mt-2 bg-[#3b8526] shrink-0 border border-[#1e4d12]" />
-                      <span>{pt}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* ILLUSTRATED TABLE */}
+              {/* STRUCTURED TABLE FIRST FOR INSTANT FOCUS & MEMORIZATION */}
               {chap.illustratedTable && (
                 <div className="space-y-2">
-                  <div className="flex items-center gap-2 text-sm font-extrabold text-[#181a1f]">
-                    <Layers className="w-4 h-4 text-[#d97706]" />
-                    <h3>Tabel Ilustrasi Bab {chap.chapterNumber}</h3>
-                  </div>
                   <MinecraftIllustratedTable
                     table={chap.illustratedTable}
                     blockColor={subject.blockColor}
                   />
+                </div>
+              )}
+
+              {/* Concise 1-Breath Highlights */}
+              {chap.keyPoints.length > 0 && (
+                <div className="bg-white border border-[#dcd5c5] px-4 py-3 space-y-1.5">
+                  <div className="flex items-center gap-1.5 text-xs font-extrabold text-[#181a1f] uppercase tracking-wide">
+                    <BookOpen className="w-3.5 h-3.5 text-[#3b8526]" />
+                    <span>Hafalan Cepat 1 Tarikan Napas</span>
+                  </div>
+                  <ul className="space-y-1 text-xs sm:text-sm text-[#2b2e36] leading-snug list-none pl-0">
+                    {chap.keyPoints.map((pt, pIdx) => (
+                      <li key={pIdx} className="flex items-start gap-2">
+                        <span className="w-1.5 h-1.5 mt-1.5 bg-[#3b8526] shrink-0" />
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               )}
 

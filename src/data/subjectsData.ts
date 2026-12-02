@@ -13,123 +13,126 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#dc2626',
     blockBorder: '#991b1b',
     description:
-      'Bab 1–4 Lihat Sekitar: "Tak Muat Lagi", "Kepala Suku Len", "Ada Vampir di Rumah Ini", "Awas!", "Dikenal karena Menari", & "Tepuk Bulu".',
+      'Lihat Sekitar Bab 1–4 Kemendikdasmen: "Tak Muat Lagi", "Kepala Suku Len", "Ada Vampir di Rumah Ini", "Awas!", "Dikenal karena Menari", & "Tepuk Bulu".',
     studyGuide: {
       summary:
-        'Materi Bahasa Indonesia Kelas 4 Semester Ganjil Kurikulum Merdeka (Buku Siswa resmi Kemendikdasmen "Bahasa Indonesia: Lihat Sekitar" karya Eva Yulia Nukman & Cicilia Erni Setyowati serta Modul KKG Sidoarjo) terintegrasi penuh dengan 30 soal latihan dan bacaan asli: "Tak Muat Lagi", "Suka dan Tidak Suka", "Kepala Suku Len", "Ada Vampir di Rumah Ini", "Awas!", "Jauh dan Dekat", "Dikenal karena Menari", "Kuat untuk Melindungi", serta "Tepuk Bulu".',
+        'Tabel hafalan istilah asli Buku Siswa "Bahasa Indonesia: Lihat Sekitar" Kelas 4 Kemendikdasmen & Modul Sidoarjo dalam bahasa 1 tarikan napas, terpadu dengan 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
           title: 'Bab 1: Sudah Besar ("Tak Muat Lagi" & "Suka dan Tidak Suka")',
-          subtitle: 'Tokoh Cerita, Fobia & KBBI, Sinonim–Antonim, serta Kalimat Transitif–Intransitif & Pasif',
+          subtitle: 'Unsur SPOK, Kalimat Transitif–Intransitif & Pasif, Fobia, KBBI, serta Sinonim–Antonim',
           questionRange: 'Soal 1 – 7',
-          summary:
-            'Memahami sikap bijak Lala mengikhlaskan baju biru polkadot untuk Kiki karena tumbuh besar, arti fobia & kata baku KBBI, sinonim–antonim, serta membedakan kalimat transitif (berobjek, dapat dipasifkan) dan intransitif (tanpa objek).',
+          summary: 'Lala tumbuh besar di "Tak Muat Lagi", makna kata KBBI & fobia, sinonim–antonim, serta struktur SPOK kalimat transitif–intransitif.',
           keyPoints: [
-            'Bacaan "Tak Muat Lagi" & "Suka dan Tidak Suka" (Soal 1–2, 5–6): Baju polkadot Lala sesak di ketiak lalu diberikan ke Kiki. Fobia = ketakutan berlebihan terhadap benda/keadaan tertentu. Arti kata baku ("konsentrasi" = pemusatan perhatian) dicari di KBBI; sinonim = persamaan makna (gemar–suka), antonim = lawan makna (pemberani–penakut).',
-            'Kalimat Transitif & Pasif (Soal 3, 7): Memerlukan Objek (O) dan dapat diubah menjadi pasif berawalan di- ("Ibu menjahit baju" -> "Kamar tidur dirapikan oleh Lala").',
-            'Kalimat Intransitif (Soal 4): Bermakna utuh tanpa Objek (pola S–P / S–P–K), contoh: "Bunga melati bermekaran indah di taman sekolah."'
+            'Transitif berunsur S-P-O dan dapat diubah jadi kalimat pasif (di-); Intransitif berpola S-P/S-P-K tanpa Objek.',
+            'Sinonim = persamaan makna; Antonim = pertentangan makna; fobia = ketakutan berlebihan tak wajar.'
           ],
           illustratedTable: {
-            caption: 'Tabel Perbandingan Kalimat Transitif, Pasif, dan Intransitif',
-            headers: ['Jenis Kalimat', 'Pola & Ciri Utama', 'Contoh Sesuai Bacaan', 'Soal'],
+            caption: 'Tabel Inti Bab 1: Bacaan Asli, KBBI, & Kalimat Transitif–Intransitif',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Kaidah Penting', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Aktif Transitif', 'S + P (me-) + Objek', 'Ibu menjahit baju biru polkadot', 'Soal 3'],
-                badge: 'BEROBJEK',
-                badgeColor: '#dc2626',
+                cols: ['"Tak Muat Lagi"', 'Cerita Lala tumbuh besar', 'Baju polkadot sesak, ikhlas beri ke Kiki', 'Lala wariskan baju ke adik (Soal 1)'],
+                badge: 'BACAAN',
+                badgeColor: '#dc2626'
+              },
+              {
+                cols: ['Fobia & Entri KBBI', 'Takut berlebih & makna baku', 'Hambat aktivitas (araknofobia); cek kata dasar', 'Konsentrasi = pusatkan pikiran (Soal 2, 6)'],
+                badge: 'KBBI',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Sinonim & Antonim', 'Sama makna vs lawan makna', 'Kata sepadan (sinonim) >< bertentangan (antonim)', 'Gemar = suka; Pemberani >< penakut (Soal 5)'],
+                badge: 'MAKNA',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Transitif & Pasif (SPO)', 'Kalimat aktif perlu Objek (O)', 'Predikat prefiks me- dapat diubah pasif di-', 'Ibu menjahit baju; Kamar dirapikan (Soal 3, 7)'],
+                badge: 'OBJEK',
+                badgeColor: '#059669',
                 highlight: true
               },
               {
-                cols: ['Kalimat Pasif', 'O + P (di-) + oleh + S', 'Kamar tidur dirapikan oleh Lala', 'Soal 7'],
-                badge: 'UBAHAN PASIF',
-                badgeColor: '#059669'
-              },
-              {
-                cols: ['Kalimat Intransitif', 'S + P (+ K) tanpa Objek', 'Bunga melati bermekaran di taman', 'Soal 4'],
-                badge: 'TANPA OBJEK',
-                badgeColor: '#2563eb'
+                cols: ['Kalimat Intransitif', 'Kalimat lengkap tanpa Objek', 'Pola S–P atau S–P–K, tak bisa dipasifkan', 'Bunga melati bermekaran di taman (Soal 4)'],
+                badge: 'NO OBJEK',
+                badgeColor: '#7c3aed'
               }
             ],
-            note: 'Uji cepat: jika sebuah kalimat dapat diubah memakai awalan di- secara logis, kalimat tersebut pasti transitif.'
+            note: 'Uji cepat transitif: balik ke kalimat pasif berawalan di-. Jika logis ("baju dijahit Ibu"), itu transitif.'
           },
-          mindsetTip: 'Cermati kata kerja berawalan me-: apakah setelahnya ada benda yang dikenai tindakan (Objek)? Jika ada, itu transitif!'
+          mindsetTip: 'Cek kata setelah predikat me-: jika ada benda yang dikenai tindakan (Objek), itu kalimat transitif.'
         },
         {
           chapterNumber: 2,
           title: 'Bab 2: Di Bawah Atap ("Kepala Suku Len" & "Ada Vampir di Rumah Ini")',
-          subtitle: 'Homonim, Peluluhan Awalan me- (K-T-S-P), Awalan ber-, & Kalimat Majemuk Setara',
+          subtitle: 'Homonim, Vampir Listrik (Steker), Prefiks me- (Luluh K-T-S-P), & Alomorf ber-',
           questionRange: 'Soal 8 – 15',
-          summary:
-            'Memahami kata homonim melalui kisah Tigor & kucingnya Molen ("sukulen" disangka Suku Len), pesan hemat listrik ("cabut steker dari stopkontak"), hukum peluluhan K-T-S-P awalan me-, variasi awalan ber-, serta konjungsi majemuk setara.',
+          summary: 'Memahami homonim ("sukulen"), hemat energi cabut steker, peluluhan prefiks me- (K-T-S-P), serta alomorf prefiks ber-.',
           keyPoints: [
-            'Homonim & Cerita "Kepala Suku Len" (Soal 8–10): Homonim = ejaan dan lafal sama persis tetapi beda arti sesuai konteks (bisa = mampu / racun; rapat = musyawarah / berdekatan). Tigor menyangka tanaman "sukulen" Kak Tiur nama suku.',
-            'Hemat Listrik "Ada Vampir di Rumah Ini" (Soal 11): "Vampir listrik" ialah alat elektronik yang stekernya tetap menancap saat mati; solusinya cabut steker setelah dipakai.',
-            'Hukum Peluluhan me- & Awalan ber- (Soal 12–15): Awalan me- meluluhkan konsonan tunggal K-T-S-P (kunci -> mengunci, tulis -> menulis, sapu -> menyapu, potong -> memotong), KECUALI gugus konsonan (traktir -> mentraktir, proses -> memproses). Awalan ber- + ajar = belajar; ber- + kerja = bekerja.'
+            'Prefiks me- meluluhkan konsonan tunggal K-T-S-P, KECUALI gugus konsonan (tr-, pr-, kr-).',
+            'Vampir listrik = arus daya siaga dari steker yang tetap menancap di stopkontak meski alat mati.'
           ],
           illustratedTable: {
-            caption: 'Tabel Kaidah Peluluhan me- (K-T-S-P), Awalan ber-, & Homonim',
-            headers: ['Kaidah Kebahasaan', 'Aturan Baku EYD', 'Contoh Tepat', 'Soal'],
+            caption: 'Tabel Inti Bab 2: Homonim, Steker Listrik, & Prefiks me-/ber-',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Kaidah Penting', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Luluh K-T-S-P', 'Konsonan tunggal K/T/S/P luluh', 'me- + sapu = menyapu · kunci = mengunci', 'Soal 12–13'],
+                cols: ['Homonim & Suku Len', 'Sama ejaan/lafal, beda arti', 'Arti ikut konteks; Tigor kira sukulen nama suku', 'Bisa (mampu/racun); Rapat (diskusi/dekat) (Soal 8–10)'],
+                badge: 'HOMONIM',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Vampir Listrik (Steker)', 'Boros listrik posisi siaga', 'Steker tetap menancap di stopkontak saat mati', 'Cabut steker usai pakai (Soal 11, 30)'],
+                badge: 'HEMAT',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Prefiks me- (K-T-S-P)', 'Konsonan tunggal K-T-S-P luluh', 'Huruf awal lebur saat bertemu imbuhan me-', 'sapu->menyapu; kunci->mengunci (Soal 12–13)'],
                 badge: 'LULUH',
                 badgeColor: '#dc2626',
                 highlight: true
               },
               {
-                cols: ['Gugus Konsonan', 'Dua konsonan (tr-, pr-, kr-) tidak luluh', 'me- + traktir = mentraktir · memproses', 'Soal 14'],
-                badge: 'TIDAK LULUH',
-                badgeColor: '#d97706'
-              },
-              {
-                cols: ['Alomorf ber-', 'Variasi khusus belajar & bekerja', 'ber- + ajar = belajar · ber- + kerja = bekerja', 'Soal 15'],
-                badge: 'KHUSUS',
+                cols: ['Gugus & Alomorf ber-', 'Kebal luluh & variasi ber-', 'tr-/pr- tetap; ber+ajar=belajar, ber+kerja=bekerja', 'mentraktir; memproses (Soal 14–15)'],
+                badge: 'IMBUHAN',
                 badgeColor: '#2563eb'
-              },
-              {
-                cols: ['Kata Homonim', 'Sama ejaan & lafal, beda arti', 'bisa (mampu / racun) · rapat (diskusi / dekat)', 'Soal 8–9'],
-                badge: 'KONTEKS',
-                badgeColor: '#059669'
               }
             ]
-          },
-          rulesOrFormulas: [
-            {
-              label: 'Konjungsi Majemuk Setara (Soal 16)',
-              content: 'dan / serta = setara gabung | sedangkan / tetapi = pertentangan | atau = pilihan.'
-            }
-          ]
+          }
         },
         {
           chapterNumber: 3,
           title: 'Bab 3: Lihat Sekitar ("Awas!" & "Jauh dan Dekat")',
-          subtitle: 'Paragraf Argumentasi & Deskripsi, Kata Depan di vs Imbuhan di-, Tanda Petik, Rambu, & Denah',
+          subtitle: 'Majemuk Setara, Argumentasi–Deskripsi, Preposisi di vs di-, Tanda Petik, Rambu, & Denah',
           questionRange: 'Soal 16 – 22',
-          summary:
-            'Membedakan paragraf argumentasi (pendapat beralasan logis) dan deskripsi (lukisan pancaindra "Jauh dan Dekat"), penulisan "di" tempat vs "di-" pasif, tanda petik langsung EYD V, fungsi warna rambu lalu lintas ("Awas!"), dan membaca rute denah.',
+          summary: 'Konjungsi majemuk setara, paragraf argumentasi vs deskripsi, preposisi di vs imbuhan di-, tanda petik EYD V, rambu, dan denah.',
           keyPoints: [
-            'Argumentasi vs Deskripsi (Soal 17–18): Argumentasi memaparkan pendapat + alasan logis ("wajib memakai helm agar kepala terlindungi"); Deskripsi menggambarkan suasana nyata seakan pembaca melihat/mendengar ("Jauh dan Dekat").',
-            'Ejaan di & Tanda Petik EYD V (Soal 19–20): "di" tempat dipisah ("di dapur"), imbuhan pasif "di-" serangkai ("digoreng"). Kalimat langsung: koma sebelum petik, huruf awal petikan kapital, titik di dalam petik penutup.',
-            'Rambu Lalu Lintas & Denah (Soal 21–22): Rambu kuning = peringatan hati-hati (zebra cross); merah = larangan; biru = perintah; hijau = petunjuk arah. Utara berada di atas denah.'
+            'Preposisi "di" tempat dipisah (di dapur); imbuhan pasif "di-" dirangkai (digoreng).',
+            'Warna rambu "Awas!": Kuning = peringatan, Merah = larangan, Biru = perintah, Hijau = petunjuk.'
           ],
           illustratedTable: {
-            caption: 'Tabel Warna Rambu Lalu Lintas & Ejaan EYD V',
-            headers: ['Topik Bab 3', 'Makna / Kaidah Baku', 'Contoh Tepat', 'Soal'],
+            caption: 'Tabel Inti Bab 3: Paragraf, Ejaan EYD V, Rambu, & Denah',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Kaidah Penting', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Kata Depan vs Imbuhan', 'Tempat ditulis terpisah; pasif dirangkai', 'di dapur (tempat) · digoreng (kata kerja pasif)', 'Soal 19'],
+                cols: ['Majemuk Setara', 'Dua klausa setara berkonjungsi', 'Konjungsi: dan (gabung), sedangkan/tetapi (lawan)', 'Lala baca, sedangkan Kiki gambar (Soal 16)'],
+                badge: 'MAJEMUK',
+                badgeColor: '#7c3aed'
+              },
+              {
+                cols: ['Argumentasi & Deskripsi', 'Alasan logis vs lukisan indra', 'Argumen pakai bukti; Deskripsi libat pancaindra', 'Wajib helm; Ramai jalan ("Jauh & Dekat") (Soal 17–18)'],
+                badge: 'PARAGRAF',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Preposisi di & Petik', 'Tempat/pasif & kalimat langsung', 'Tempat pisah, pasif gabung; koma + huruf kapital', 'di dapur · digoreng · Kak Lita, "Cabut!" (Soal 19–20)'],
                 badge: 'EYD V',
-                badgeColor: '#2563eb',
+                badgeColor: '#dc2626',
                 highlight: true
               },
               {
-                cols: ['Tanda Petik Langsung', 'Koma sebelum petik, kapital di awal petikan', 'Kak Lita berpesan, "Cabut kabel televisi!"', 'Soal 20'],
-                badge: 'PETIK',
-                badgeColor: '#059669'
-              },
-              {
-                cols: ['Rambu Kuning / Merah', 'Kuning = peringatan; Merah = larangan', 'Rambu kuning zebra cross = awas penyeberang', 'Soal 21'],
+                cols: ['Rambu & Mata Angin', 'Warna rambu & arah pada denah', 'Kuning=awas, Merah=larang; Utara di atas denah', 'Rambu kuning zebra cross; rute sekolah (Soal 21–22)'],
                 badge: 'RAMBU',
                 badgeColor: '#d97706'
               }
@@ -139,64 +142,80 @@ export const SUBJECTS: SubjectConfig[] = [
         {
           chapterNumber: 4,
           title: 'Bab 4: Meliuk dan Menerjang ("Dikenal karena Menari" & "Tepuk Bulu")',
-          subtitle: 'Ide Pokok Paragraf, Surat Pribadi, ADiKSiMBa (Wawancara), Majas Personifikasi, & Poster',
+          subtitle: 'Ide Pokok–Pendukung, Surat Pribadi, ADiKSiMBa, Majas Personifikasi, & Poster Persuasif',
           questionRange: 'Soal 23 – 30',
-          summary:
-            'Menentukan ide pokok bacaan budaya "Dikenal karena Menari" (Tari Seblang Olehsari), unsur surat pribadi, menyusun pertanyaan wawancara ADiKSiMBa pada teks "Kuat untuk Melindungi", memahami majas personifikasi ("Tepuk Bulu"), serta langkah membuat poster hemat energi.',
+          summary: 'Ide pokok (deduktif/induktif) & ide pendukung, surat pribadi, wawancara ADiKSiMBa, majas personifikasi, dan poster persuasif.',
           keyPoints: [
-            'Ide Pokok & Surat Pribadi (Soal 23–24): Ide pokok adalah gagasan inti paragraf (Desa Olehsari terkenal menjaga tradisi Tari Seblang). Surat pribadi diawali tempat & tanggal surat serta salam pembuka hangat.',
-            'ADiKSiMBa untuk Wawancara (Soal 25–26): Apa, Di mana, Kapan, Siapa, Mengapa (sebab), Bagaimana (cara/proses). Gunakan kata tanya tepat sebelum mewawancarai narasumber.',
-            'Majas Personifikasi & Literasi Poster (Soal 27–30): Personifikasi mengumpamakan benda mati hidup seperti manusia ("kok berbulu putih menari lincah", "kipas menatap tajam"). Poster memakai kalimat persuasif singkat, padat, jelas.'
+            'Majas personifikasi menghidupkan benda mati seolah bertindak seperti manusia.',
+            'Wawancara mempertemukan pewawancara dan narasumber berpedoman daftar tanya ADiKSiMBa.'
           ],
-          mindsetTip: 'Pada soal majas personifikasi, carilah benda mati (angin, kok, ombak, pena) yang melakukan kata kerja khas manusia (menari, berbisik, bernyanyi).'
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 4: Ide Pokok, Wawancara, Personifikasi, & Poster',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Kaidah Penting', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Ide Pokok & Pendukung', 'Gagasan utama & penjelas', 'Di kalimat utama (deduktif awal/induktif akhir)', 'Olehsari lestarikan Tari Seblang (Soal 23)'],
+                badge: 'PARAGRAF',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Surat & ADiKSiMBa', 'Surat kerabat & tanya narasumber', 'Tanggal/salam; Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana', 'Mengapa (sebab); Bagaimana (proses) (Soal 24–26)'],
+                badge: 'WAWANCARA',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Majas Personifikasi', 'Benda mati hidup bak manusia', 'Benda mati melakukan kata kerja makhluk hidup', 'Kok menari lincah di atas net ("Tepuk Bulu") (Soal 27–28)'],
+                badge: 'MAJAS',
+                badgeColor: '#dc2626',
+                highlight: true
+              },
+              {
+                cols: ['Prosedur & Poster', 'Langkah kerja & imbauan persuasif', 'Baca utuh, catat inti; kalimat persuasif singkat', '"Matikan lampu & cabut kabel!" (Soal 29–30)'],
+                badge: 'POSTER',
+                badgeColor: '#d97706'
+              }
+            ]
+          }
         }
       ],
       keyPoints: [
         {
-          title: 'Rangkuman Inti Bacaan & Tata Bahasa',
+          title: 'Inti Tata Bahasa & Literasi Kelas 4',
           points: [
-            'Transitif berobjek dan bisa dipasifkan (di-); Intransitif utuh tanpa objek.',
-            'Awalan me- meluluhkan konsonan tunggal K-T-S-P, tidak meluluhkan gugus konsonan (tr-, pr-).',
-            'Di tempat dipisah (di sekolah), di- kata kerja pasif dirangkai (dibaca).'
-          ]
-        },
-        {
-          title: 'Literasi Teks, Rambu, & Majas',
-          points: [
-            'Rambu kuning = peringatan; biru = perintah; merah = larangan; hijau = petunjuk.',
-            'ADiKSiMBa: Mengapa menanya alasan, Bagaimana menanya proses/cara.',
-            'Majas personifikasi menghidupkan benda mati seakan bertindak seperti manusia.'
+            'Transitif berunsur S-P-O dan bisa dipasifkan (di-); Intransitif utuh tanpa Objek.',
+            'Prefiks me- meluluhkan konsonan tunggal K-T-S-P; gugus konsonan (tr-, pr-) tetap.',
+            'Preposisi di tempat dipisah (di rumah); imbuhan pasif di- digabung (ditulis).'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Peluluhan K-T-S-P & EYD V',
-          content: 'me- + K/T/S/P tunggal = luluh (menyapu, menulis). Di tempat = dipisah ("di rumah"); di- pasif = serangkai ("ditulis").'
+          label: 'Rumus K-T-S-P & Preposisi "di"',
+          content: 'me- + K/T/S/P tunggal = luluh (menyapu) | di + tempat = pisah (di dapur) | di- + kerja = gabung (digoreng).'
         },
         {
-          label: 'Rumus Majas Personifikasi & ADiKSiMBa',
-          content: 'Benda mati + aktivitas manusia = personifikasi | ADiKSiMBa = Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana.'
+          label: 'Majas Personifikasi & ADiKSiMBa',
+          content: 'Benda mati + aktivitas manusia = Personifikasi | ADiKSiMBa = Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana.'
         }
       ],
       mindsetTips: [
-        'Baca teks kutipan soal hingga kalimat terakhir sebelum memilih ide pokok atau kesimpulan tokoh.',
-        'Periksa tanda baca petik langsung: tanda koma sebelum petik buka dan huruf kapital di dalam petik.'
+        'Baca teks bacaan sampai kalimat akhir sebelum menyimpulkan ide pokok atau amanat cerita.',
+        'Periksa tanda koma sebelum petik buka, huruf kapital awal petikan, dan titik di dalam petik penutup.'
       ],
       officialSources: [
         {
-          title: 'Buku Siswa Bahasa Indonesia: Lihat Sekitar Kelas IV SD (Eva Yulia Nukman & Cicilia Erni S., Kemendikbudristek)',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          title: 'Buku Siswa Bahasa Indonesia: Lihat Sekitar Kelas IV SD (Eva Yulia Nukman & Cicilia Erni S.)',
+          publisher: 'SIBI Kemendikdasmen',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Pedoman Umum Ejaan Bahasa Indonesia yang Disempurnakan Edisi V (EYD V) & KBBI VI Daring',
-          publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen',
+          title: 'Pedoman Umum Ejaan Bahasa Indonesia (EYD V) & KBBI Daring',
+          publisher: 'Badan Bahasa Kemendikdasmen',
           url: 'https://ejaan.kemendikdasmen.go.id/'
         },
         {
-          title: 'Artikel Edukasi Kalimat Transitif–Intransitif & Majas Personifikasi',
-          publisher: 'Gramedia Literasi & Ruangguru Edu',
+          title: 'Kalimat Transitif–Intransitif & Majas Personifikasi',
+          publisher: 'Gramedia Literasi',
           url: 'https://www.gramedia.com/literasi/kalimat-transitif-dan-intransitif/'
         }
       ]
@@ -214,76 +233,81 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#2563eb',
     blockBorder: '#1e40af',
     description:
-      'My Next Words Units 1–7: Present Continuous, Numbers 50–100, Rooms & Prepositions, Kitchen/Bathroom Objects, Can/Can’t, Telling Time, & Shapes.',
+      'My Next Words Grade 4 Units 1–7: Present Continuous, Numbers 50–100, Rooms & Prepositions, Kitchen/Bathroom Objects, Can/Can’t, Telling Time, & Shapes.',
     studyGuide: {
       summary:
-        'Materi Bahasa Inggris Kelas 4 Kurikulum Merdeka (Buku resmi Kemendikdasmen "My Next Words Grade 4" oleh EYLC Team) mencakup Present Continuous (is/am/are + V-ing), Numbers 50–100, Morning Routine (Simple Present), Rooms & Prepositions, Kitchen–Bathroom Objects & Can/Can’t, Telling Time (o’clock/quarter/half/a.m.-p.m.), serta Taste, Texture, & Shapes.',
+        'Tabel hafalan istilah asli "My Next Words Grade 4" (EYLC Team Kemendikdasmen) ditulis ringkas 1 tarikan napas meliputi grammar, kosakata, dan 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
-          title: 'Bab 1 (Unit 1–2): Activities Now & Numbers 50–100 + Daily Morning',
-          subtitle: 'Present Continuous Tense, Counting & Penjumlahan 50–100, serta Rutinitas Pagi',
+          title: 'Bab 1 (Unit 1–2): Activities Now, Cardinal Numbers 50–100, & Daily Routine',
+          subtitle: 'Present Continuous (am/is/are + V-ing), There is/are, Numbers 50–100, & Morning Habit',
           questionRange: 'Soal 1 – 8',
-          summary:
-            'Menjelaskan kegiatan yang sedang berlangsung sekarang memakai to be + V-ing, membaca/menghitung angka puluhan hingga seratus (50–100), serta menyusun kalimat Simple Present kebiasaan pagi ("make the bed", "has breakfast").',
+          summary: 'Present Continuous Tense, Cardinal Numbers 50–100 dengan There are/How many, dan Simple Present rutinitas pagi.',
           keyPoints: [
-            'Present Continuous (Soal 1–2): Menyatakan aktivitas yang sedang terjadi sekarang: I + am + V-ing; He/She/Joshua + is + V-ing; You/We/They + are + V-ing ("They are playing football").',
-            'Numbers 50–100 (Soal 3–5): 67 = sixty-seven, 78 = seventy-eight, 82 = eighty-two, 100 = one hundred. Menanyakan jumlah benda jamak gunakan "How many ... are there?".',
-            'Morning Routine & Simple Present (Soal 6–8): make the bed (merapikan kasur), brush the teeth, put on uniform, have breakfast (pagi), have dinner (malam). Subjek tunggal He/She/Joshua memakai verb + -s/-es ("has breakfast", "studies").'
+            'Present Continuous = Subject + to be (am/is/are) + Verb-ing untuk kegiatan yang sedang berlangsung.',
+            'Simple Present subjek tunggal (He/She/Joshua) memakai Verb-s/-es (studies, has breakfast).'
           ],
           illustratedTable: {
-            caption: 'Tabel Rumus To Be Present Continuous & Angka Puluhan Inggris',
-            headers: ['Topik Unit 1–2', 'Pola / Penulisan Baku', 'Contoh Kalimat Sesuai Soal', 'Soal'],
+            caption: 'Tabel Inti Bab 1: Present Continuous, Numbers 50–100, & Morning Routine',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Rumus / Kaidah Baku', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['To Be + V-ing', 'I am · He/She/It is · They/We are', 'Made is reading · They are playing football', 'Soal 1–2'],
+                cols: ['Present Continuous Tense', 'Kejadian sedang terjadi sekarang', 'I am · He/She is · You/We/They are + Verb-ing', 'Made is reading; They are playing (Soal 1–2)'],
                 badge: 'NOW',
                 badgeColor: '#2563eb',
                 highlight: true
               },
               {
-                cols: ['Numbers 50–100', 'Puluhan + tanda hubung (-) + satuan', '67 + 15 = 82 (eighty-two) · 78 (seventy-eight)', 'Soal 3–4'],
+                cols: ['Cardinal Numbers 50–100', 'Angka & jumlah benda jamak', 'Pakai tanda (-); There are / How many...?', '78 seventy-eight; 67+15=82 eighty-two (Soal 3–5)'],
                 badge: 'NUMBERS',
                 badgeColor: '#059669'
               },
               {
-                cols: ['Simple Present', 'I/You/They + V1 | He/She + V-s/es', 'Joshua has breakfast at six o’clock', 'Soal 6–8'],
-                badge: 'HABIT',
+                cols: ['Morning Activities', 'Kegiatan pagi sebelum sekolah', 'Make the bed (rapikan kasur), put on uniform', 'Have dinner malam bukan kegiatan pagi (Soal 6–7)'],
+                badge: 'MORNING',
                 badgeColor: '#d97706'
+              },
+              {
+                cols: ['Simple Present Tense', 'Kebiasaan rutin berulang harian', 'He/She/Nama pakai V-s/es (studies, has)', 'Joshua has breakfast at six o’clock (Soal 8)'],
+                badge: 'HABIT',
+                badgeColor: '#7c3aed'
               }
             ]
-          },
-          mindsetTip: 'Perhatikan subjek sebelum memilih kata kerja: satu orang (Cici/Joshua) memakai "is" atau verb + s ("cooks/has"), sedangkan banyak orang memakai "are"!'
+          }
         },
         {
           chapterNumber: 2,
-          title: 'Bab 2 (Unit 3–5): Rooms, Prepositions, & Household Activities',
-          subtitle: 'Ruangan di Rumah, Kata Depan Posisi Benda, Clean vs Tidy, & Does/Doesn’t',
+          title: 'Bab 2 (Unit 3–5): Rooms, Prepositions of Place, & Household Habits',
+          subtitle: 'Rooms in the House, Things in Rooms, Adjectives (Clean/Messy), & Doesn’t + V1',
           questionRange: 'Soal 9 – 16',
-          summary:
-            'Mengenali fungsi ruangan rumah (living room, dining room, kitchen, bedroom, garage), memahami preposisi letak (in, on, under, beside, between, behind, in front of), serta bentuk positif & negatif Simple Present (cooks / doesn’t watch).',
+          summary: 'Fungsi ruang rumah, Things in Bedroom (pillow, bolster, wardrobe), Prepositions of Place, Adjectives, dan Doesn’t + V1.',
           keyPoints: [
-            'Rooms in the House (Soal 9, 11, 16): Living room = ruang tamu; Dining room = ruang makan; Kitchen = dapur; Bedroom = kamar tidur; Garage = garasi. Clean & tidy = bersih & rapi (lawan messy/dirty).',
-            'Prepositions of Place (Soal 10, 13): in (di dalam), on (menempel di atas), under (di bawah), beside (di samping), between (di antara dua benda), behind (di belakang), in front of (di depan).',
-            'Simple Present Habit & Negative (Soal 12, 14–15): Kalimat negatif untuk He/She/Made menggunakan "does not (doesn’t) + V1 tanpa -s" ("No, he doesn’t watch TV there").'
+            'Prepositions of Place: in (dalam), on (atas), under (bawah), beside (samping), between (di antara dua), behind (belakang).',
+            'Kalimat negatif Simple Present subjek tunggal He/She/Made memakai "does not (doesn’t) + Verb 1 polos".'
           ],
           illustratedTable: {
-            caption: 'Tabel Preposisi Posisi & Fungsi Ruangan Rumah',
-            headers: ['Preposisi / Ruang', 'Arti Bahasa Indonesia', 'Contoh Penggunaan', 'Soal'],
+            caption: 'Tabel Inti Bab 2: Rooms, Prepositions of Place, & Simple Present (-)',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Aturan Baku', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['beside / between', 'di samping / di antara dua objek', 'Dining room is between living room and kitchen', 'Soal 10'],
+                cols: ['Rooms in the House', 'Fungsi ruangan di rumah', 'Living (tamu), dining (makan), garage (parkir)', 'Welcome guests in living room (Soal 9, 16)'],
+                badge: 'ROOMS',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Prepositions of Place', 'Kata depan letak benda/ruang', 'in, on, under, beside, between, behind, in front of', 'On desk, under bed, between rooms (Soal 10, 13)'],
                 badge: 'POSISI',
-                badgeColor: '#2563eb',
+                badgeColor: '#059669',
                 highlight: true
               },
               {
-                cols: ['on / under / in', 'di atas menempel / di bawah / di dalam', 'Pencil is on the desk, bag is under the bed', 'Soal 13'],
-                badge: 'LETAK',
-                badgeColor: '#059669'
+                cols: ['Adjectives (Clean/Tidy)', 'Kata sifat kondisi ruangan', 'Clean & tidy (bersih rapi) >< dirty & messy', 'Sweeps & folds clothes -> clean & tidy (Soal 11)'],
+                badge: 'ADJECTIVE',
+                badgeColor: '#d97706'
               },
               {
-                cols: ['doesn’t + V1', 'Kalimat negatif rutin subjek tunggal', 'Made doesn’t watch television in the bathroom', 'Soal 14'],
+                cols: ['Negative Doesn’t + V1', 'Kebiasaan positif & negatif', 'He/She (+) V-s/es; (-) doesn’t + V1 tanpa -s', 'Mom cooks; He doesn’t watch TV (Soal 12, 14–15)'],
                 badge: 'GRAMMAR',
                 badgeColor: '#dc2626'
               }
@@ -292,54 +316,76 @@ export const SUBJECTS: SubjectConfig[] = [
         },
         {
           chapterNumber: 3,
-          title: 'Bab 3 (Unit 6–7 + Time): Things in Rooms, Can/Can’t, & Telling Time',
-          subtitle: 'Benda Dapur & Kamar Mandi, Kemampuan can/can’t, serta Jam Inggris & a.m./p.m.',
+          title: 'Bab 3 (Unit 6–7 + Time): Kitchen/Bathroom, Modal Can/Can’t, & Telling Time',
+          subtitle: 'Objects in Kitchen/Bathroom, Modal Auxiliary Can/Can’t, Past/To, & Ante/Post Meridiem',
           questionRange: 'Soal 17 – 23',
-          summary:
-            'Memilah benda dapur (stove, frying pan, spatula) dan kamar mandi (dipper, soap, towel, toothbrush), memakai modal can/can’t + V1, serta membaca jam tepat (o’clock), kurang (to), seperempat (quarter), dan a.m./p.m.',
+          summary: 'Alat dapur vs kamar mandi, Modal Auxiliary can/can’t + V1, Telling Time (o’clock/past/to), dan a.m. vs p.m.',
           keyPoints: [
-            'Kitchen vs Bathroom Objects (Soal 17, 23): Dapur = stove (kompor), frying pan (wajan), plate, spoon. Kamar mandi = dipper (gayung), soap (sabun), towel (handuk), toothbrush.',
-            'Can / Can’t + Verb 1 (Soal 18): Modal "can" (bisa) dan "can’t" (tidak bisa) selalu diikuti kata kerja dasar V1 ("Made can make a fried egg in the kitchen").',
-            'Telling Time & a.m./p.m. (Soal 19–22): :00 = o’clock (06.00 = six o’clock); menit 01–30 pakai "past"; menit 31–59 pakai "to" menuju jam berikutnya (07.50 = ten to eight; 08.45 = a quarter to nine). a.m. = 00.00–11.59; p.m. = 12.00–23.59 (lunch saat siang hari).'
-          ],
-          rulesOrFormulas: [
-            {
-              label: 'Rumus Jam "Past" & "To" (Soal 20–21)',
-              content: 'Menit <= 30 -> [menit] past [jam] (06.30 = half past six) | Menit > 30 -> [60 - menit] to [jam + 1] (07.50 = ten to eight, 08.45 = a quarter to nine).'
-            }
-          ]
-        },
-        {
-          chapterNumber: 4,
-          title: 'Bab 4 (Pengayaan): Taste, Texture, Toys, & 2D/3D Shapes',
-          subtitle: 'Rasa Makanan, Tekstur Benda, Kalimat Sopan Meminjam, & Bangun Datar/Ruang',
-          questionRange: 'Soal 24 – 30',
-          summary:
-            'Mendeskripsikan rasa makanan (sweet, sour, salty, bitter) dan tekstur (soft, fluffy, rough), menanggapi izin pinjam mainan (kite) dengan sopan, serta membedakan bangun datar 2D dan ruang 3D dalam bahasa Inggris.',
-          keyPoints: [
-            'Taste & Texture (Soal 24–25): Lemon/lime/tamarind = sour (asam); sugar/honey = sweet; salt = salty; coffee = bitter. Fresh bread = soft & fluffy (empuk lembut).',
-            'Polite Borrowing (Soal 26): Merespons permintaan "May I borrow your kite?" secara sopan menggunakan "Sure, here you are."',
-            '2D & 3D Geometric Shapes (Soal 27–30): 2D = circle (lingkaran), rectangle (persegi panjang, pintu/papan tulis), square, triangle. 3D = sphere (bola/kelereng), cylinder (tabung/drum), cube, cone.'
+            'Modal "can / can’t" selalu diikuti kata kerja dasar V1 ("Made can make a fried egg").',
+            'a.m. (Ante Meridiem = 00.00–11.59 pagi) vs p.m. (Post Meridiem = 12.00–23.59 siang–malam).'
           ],
           illustratedTable: {
-            caption: 'Tabel Rasa Makanan & Kosakata Bangun Datar/Ruang',
-            headers: ['Kategori', 'Kosakata Bahasa Inggris', 'Contoh Benda Sesuai Soal', 'Soal'],
+            caption: 'Tabel Inti Bab 3: Kitchen–Bathroom, Can/Can’t, & Telling Time',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Rumus / Aturan Baku', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Taste (Rasa)', 'sour (asam) · sweet · salty · bitter', 'Yellow lemon & tamarind taste sour', 'Soal 24'],
-                badge: 'TASTE',
-                badgeColor: '#d97706'
+                cols: ['Kitchen & Bathroom', 'Alat masak vs alat mandi', 'Kitchen: stove, frying pan; Bath: dipper, soap, towel', 'Soap, towel & toothbrush di bathroom (Soal 17, 23)'],
+                badge: 'OBJECTS',
+                badgeColor: '#059669'
               },
               {
-                cols: ['2D Shapes', 'circle · rectangle · triangle · square', 'Wheel = circle · Classroom door = rectangle', 'Soal 27–28'],
-                badge: '2D',
+                cols: ['Modal Can / Can’t', 'Kemampuan melakukan sesuatu', 'Subject + can / can’t + Verb 1 polos', 'Made can make a fried egg (Soal 18)'],
+                badge: 'MODAL',
+                badgeColor: '#7c3aed'
+              },
+              {
+                cols: ['Telling Time (Past/To)', 'Cara baca jam tepat/lebih/kurang', ':00 o’clock; <=30 past; >30 to [jam+1]', '07.50 ten to eight; 08.45 quarter to nine (Soal 19–21)'],
+                badge: 'CLOCK',
                 badgeColor: '#2563eb',
                 highlight: true
               },
               {
-                cols: ['3D Shapes', 'sphere · cylinder · cube · cone', 'Toy drum/tin = cylinder · Football = sphere', 'Soal 29'],
-                badge: '3D',
+                cols: ['a.m. & p.m. Notation', 'Ante & Post Meridiem waktu', 'a.m. pagi (00.00–11.59); p.m. siang–malam', 'Have lunch at 12.30 p.m. noon (Soal 22)'],
+                badge: 'AM / PM',
+                badgeColor: '#d97706'
+              }
+            ]
+          }
+        },
+        {
+          chapterNumber: 4,
+          title: 'Bab 4 (Pengayaan): Taste, Texture, Polite Borrowing, & 2D/3D Shapes',
+          subtitle: 'Food Taste, Surface Texture, Polite Request Response, serta 2D & 3D Geometric Shapes',
+          questionRange: 'Soal 24 – 30',
+          summary: 'Kosakata rasa makanan, tekstur benda, ungkapan sopan meminjam mainan, serta bangun datar 2D & ruang 3D.',
+          keyPoints: [
+            'Food Taste: sweet (manis), sour (asam), salty (asin), bitter (pahit); Texture: soft, fluffy, rough.',
+            '2D Shapes = circle, rectangle, square; 3D Shapes = sphere (bola), cylinder (tabung), cube.'
+          ],
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 4: Taste, Texture, Polite Request, & 2D/3D Shapes',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Padanan Arti', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Food Taste (Rasa)', 'Empat rasa makanan & buah', 'sweet (manis), sour (asam), salty (asin), bitter', 'Lemon & tamarind taste sour (Soal 24)'],
+                badge: 'TASTE',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Texture & Toys', 'Sifat permukaan & deskripsi', 'soft/fluffy (empuk), rough (kasar), light brown', 'Bread is fluffy & soft; plushie bear (Soal 25, 30)'],
+                badge: 'TEXTURE',
                 badgeColor: '#059669'
+              },
+              {
+                cols: ['Polite Borrowing', 'Izin sopan meminjam barang', 'Tanya "May I borrow..."; Jawab "Sure, here you are"', 'Borrow Budi’s colorful kite (Soal 26)'],
+                badge: 'POLITE',
+                badgeColor: '#7c3aed'
+              },
+              {
+                cols: ['2D & 3D Shapes', 'Bangun datar (2D) & ruang (3D)', '2D: circle, rectangle; 3D: sphere, cylinder', 'Door = rectangle; drum = cylinder (Soal 27–29)'],
+                badge: 'SHAPES',
+                badgeColor: '#2563eb',
+                highlight: true
               }
             ]
           }
@@ -347,49 +393,40 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       keyPoints: [
         {
-          title: 'Tenses & Grammar Inti Kelas 4',
+          title: 'Rumus Inti Grammar & Waktu Inggris',
           points: [
-            'Present Continuous = Subject + am/is/are + V-ing (kejadian sedang berlangsung).',
-            'Simple Present negatif tunggal memakai "doesn’t + V1" tanpa imbuhan -s.',
-            'Can / Can’t selalu langsung diikuti kata kerja dasar V1.'
-          ]
-        },
-        {
-          title: 'Kosakata Angka, Jam, Rumah, & Bentuk',
-          points: [
-            'Jam lebih 45 menit = "a quarter to [jam berikutnya]"; lebih 50 menit = "ten to [jam berikutnya]".',
-            'Bedroom, living room, dining room, kitchen, bathroom, garage beserta benda-bendanya.',
-            'Rectangle (persegi panjang), circle (lingkaran), cylinder (tabung), sphere (bola).'
+            'Present Continuous: am/is/are + V-ing | Simple Present (-) tunggal: doesn’t + V1.',
+            'Menit >30 pakai "to" menuju jam berikutnya: 07.50 = ten to eight; 08.45 = a quarter to nine.'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Pola Jam Inggris',
-          content: ':00 = o’clock | :15 = a quarter past | :30 = half past | :45 = a quarter to [jam+1].'
+          label: 'Rumus Jam & To Be',
+          content: ':00 o’clock · :15 quarter past · :30 half past · :45 quarter to [jam+1] || I am · He/She is · You/We/They are.'
         },
         {
-          label: 'To Be & Simple Present',
-          content: 'I -> am | He/She/It -> is / V-s / doesn’t V1 | You/We/They -> are / V1 / don’t V1.'
+          label: 'Modal Can & Simple Present',
+          content: 'Subject + can / can’t + Verb 1 polos | He/She (+) V-s/es; (-) doesn’t + Verb 1 polos.'
         }
       ],
       mindsetTips: [
-        'Pada soal angka atau jam, ubah dulu penjumlahan atau menitnya ke angka sebelum memilih kata bahasa Inggrisnya.',
-        'Hafalkan preposisi penting: beside (samping), between (di antara dua), behind (belakang), under (bawah).'
+        'Cek jumlah subjek: 1 orang pakai "is/has/cooks/doesn’t", banyak orang pakai "are/have/cook".',
+        'Pada jam "to", tambahkan +1 ke angka jam (07.50 menuju jam 8 = ten to eight).'
       ],
       officialSources: [
         {
-          title: 'Buku Siswa My Next Words Grade 4 for Elementary School (EYLC Team, Kemendikbudristek)',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          title: 'Buku Siswa My Next Words Grade 4 for Elementary School (EYLC Team)',
+          publisher: 'SIBI Kemendikdasmen',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Materi Present Continuous Tense & Tata Bahasa Inggris Dasar',
+          title: 'Panduan Present Continuous Tense & Simple Present Dasar',
           publisher: 'Ruangguru Blog Edukasi',
           url: 'https://www.ruangguru.com/blog/present-continuous-tense'
         },
         {
-          title: 'Artikel Penjelasan & Contoh Kalimat Present Continuous Tense',
+          title: 'Contoh Kalimat & Penggunaan Present Continuous Tense',
           publisher: 'Gramedia Literasi',
           url: 'https://www.gramedia.com/literasi/present-continuous-tense/'
         }
@@ -408,152 +445,177 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#d97706',
     blockBorder: '#92400e',
     description:
-      'Tantri Basa Kelas 4 Wulangan 1–4: Geguritan "Sapu Sada", Gemi Energi & Pacelathon, Unggah-ungguh, Crita "Guwa Ngerong" & Pandhawa, serta Aksara Jawa.',
+      'Tantri Basa Kelas 4 Wulangan 1–4: Geguritan "Sapu Sada" (4W), Gemi Energi & Pacelathon, Lingga–Andhahan, Crita "Guwa Ngerong" & Pandhawa, serta Aksara Jawa.',
     studyGuide: {
       summary:
-        'Materi Bahasa Jawa Kelas 4 Semester Ganjil Kurikulum Merdeka Muatan Lokal Jawa Timur (Buku Paket resmi "Tantri Basa Kelas IV SD/MI" terbitan Dinas Pendidikan Provinsi Jawa Timur serta Modul MGMP/KKG Sidoarjo) selaras 100% dengan 30 soal: Geguritan "Sapu Sada", teknik 4W & parafrase, Tembung Saroja & Entar, Gemi Energi & Pacelathon Krama Alus, Ukara Tanduk–Tanggap, Crita "Guwa Ngerong" & Pandhawa Lima, Tembang Dolanan, serta "Loper Koran" & 20 Aksara Jawa + Sandhangan.',
+        'Tabel hafalan istilah asli Buku Paket "Tantri Basa Kelas IV SD/MI" Dinas Pendidikan Jatim & Modul Sidoarjo ing basa cekak 1 tarikan napas tumrap 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
           title: 'Wulangan 1: Guyub Rukun ("Sapu Sada", Geguritan 4W, & Tembung Saroja)',
-          subtitle: 'Pengertian Geguritan, Panggurit, Pada/Bait, Teknik 4W, Parafrase, & Tembung Saroja',
+          subtitle: 'Geguritan Gagrag Anyar, Panggurit, Pada–Gatra, Teknik 4W, Parafrase, & Tembung Saroja',
           questionRange: 'Soal 1 – 8',
-          summary:
-            'Memahami amanat geguritan asli "Sapu Sada" (nyawiji dadi kuwat), istilah panggurit lan pada, teknik maca geguritan 4W (Wicara, Wirama, Wirasa, Wiraga), parafrase (nggancarake), budaya gugur gunung, lan tembung saroja.',
+          summary: 'Amanat "Sapu Sada", istilah panggurit/pada/gatra, teknik maca 4W, nggancarake (parafrase), gugur gunung, lan tembung saroja.',
           keyPoints: [
-            'Geguritan & "Sapu Sada" (Soal 1–3, 5): Puisi Jawa gagrag anyar tanpa aturan guru gatra/wilangan/lagu sing ketat. Pengarange diarani panggurit; sa-klompok larik diarani pada (bait). Ngowahi geguritan dadi gancaran/prosa diarani parafrase utawa nggancarake.',
-            'Teknik Maca Geguritan 4W (Soal 4): Wicara (cetha pangucapane saben tembung), Wirama (cendhek-dhuwure swara lan irama), Wirasa (penghayatan rasa), Wiraga (solah bawa lan ekspresi awak).',
-            'Guyub Rukun & Tembung Saroja (Soal 6–8): Gugur gunung = kerja bakti bebarengan. Tembung saroja = rong tembung padha tegese digabung kanggo mbangetake (guyub rukun, ayem tentrem, saiyeg saeka praya = rukun nyawiji).'
+            'Geguritan ora kaiket guru gatra, guru wilangan, lan guru lagu; pengarange diarani panggurit/pangripta.',
+            '4W maca geguritan = Wicara (lafal cetha), Wirama (lagu), Wirasa (rasa), Wiraga (gerak).'
           ],
           illustratedTable: {
-            caption: 'Tabel Teknik 4W Maca Geguritan & Tembung Saroja Tantri Basa',
-            headers: ['Unsur Wulangan 1', 'Tegese Ing Bahasa Jawa', 'Tuladha Penerapan', 'Soal'],
+            caption: 'Tabel Inti Wulangan 1: Geguritan, 4W, & Tembung Saroja',
+            headers: ['Istilah Asli Buku', 'Teges (1 Tarikan Napas)', 'Titikan / Aturan Baku', 'Tuladha & Soal'],
             rows: [
               {
-                cols: ['Wicara & Wirama', 'Kejelasan lafal & alun irama swara', 'Ngucapake aksara vokal/konsonan kanthi cetha', 'Soal 4'],
-                badge: '4W MACA',
+                cols: ['Geguritan & "Sapu Sada"', 'Puisi Jawa gagrag anyar', 'Bebas guru gatra/wilangan/lagu; nyawiji kuwat', 'Panggurit (pangripta); pada (bait) (Soal 1–3)'],
+                badge: 'GEGURITAN',
                 badgeColor: '#d97706',
                 highlight: true
               },
               {
-                cols: ['Wirasa & Wiraga', 'Penghayatan isi & obahing awak', 'Polatan sedhih/semangat trep karo isi geguritan', 'Soal 4'],
-                badge: 'EKSPRESI',
+                cols: ['Teknik Maca 4W', 'Patokan maca geguritan becik', 'Wicara, Wirama, Wirasa, lan Wiraga', 'Wicara = cetha pangucapane tembung (Soal 4)'],
+                badge: '4W MACA',
                 badgeColor: '#dc2626'
               },
               {
-                cols: ['Tembung Saroja', 'Rong tembung padha tegese digabung', 'guyub rukun · ayem tentrem · saiyeg saeka praya', 'Soal 7–8'],
-                badge: 'SAROJA',
+                cols: ['Parafrase & Gugur Gunung', 'Nggancarake & gotong royong', 'Owah puisi dadi prosa; tulung-tinulung warga', 'Parafrase; kerja bakti Gelam (Soal 5–6)'],
+                badge: 'GUYUB',
                 badgeColor: '#059669'
+              },
+              {
+                cols: ['Tembung Saroja', 'Rong tembung padha tegese', 'Digabung bareng kanggo mbangetake teges', 'guyub rukun · saiyeg saeka praya (Soal 7–8)'],
+                badge: 'SAROJA',
+                badgeColor: '#2563eb'
               }
             ]
           }
         },
         {
           chapterNumber: 2,
-          title: 'Wulangan 2: Gemi Nggunakake Energi, Pacelathon, & Unggah-ungguh Basa',
-          subtitle: 'Ngirit Energi, Aturan Teks Pacelathon, Ragam Ngoko–Krama Alus, & Ukara Tanduk–Tanggap',
+          title: 'Wulangan 2: Gemi Energi, Pacelathon, & Unggah-ungguh Basa',
+          subtitle: 'Gemi Energi, Teks Pacelathon, Ngoko–Krama Inggil, Lingga–Andhahan, & Tanduk–Tanggap',
           questionRange: 'Soal 9 – 16',
-          summary:
-            'Nglatih sikap gemi (irit listrik & banyu), nulis teks pacelathon nganggo titik loro lan tandha petik, milih unggah-ungguh basa (Ngoko Lugu, Krama Alus/Inggil), sarta ngowahi ukara tanduk (aktif) dadi ukara tanggap (pasif).',
+          summary: 'Sikap gemi energi, aturan pacelathon, unggah-ungguh Ngoko–Krama Inggil, tembung lingga–andhahan, lan ukara tanduk–tanggap.',
           keyPoints: [
-            'Gemi Energi & Pacelathon (Soal 9–10): Gemi = irit lan ngati-ati (mateni lampu/TV, nutup kran). Pacelathon = dialog wong loro utawa luwih nganggo jeneng paraga, titik loro (:), lan tandha petik ("...").',
-            'Unggah-ungguh Basa Jawa (Soal 11–15): Ngoko Lugu kanggo kanca akrab sakpantaran; Krama Alus/Inggil kanggo matur marang wong tuwa, simbah, utawa guru (tindak = lunga, sare = turu, dhahar = mangan, nyuwun pirsa = takon).',
-            'Ukara Tanduk & Tanggap (Soal 16): Ukara tanduk nganggo ater-ater anuswara (Budi nulis surat) -> Ukara tanggap nganggo seselan/ater-ater di- ("Surat ditulis dening Budi").'
+            'Pacelathon nganggo jeneng paraga, titik loro (:), lan tandha petik ("...").',
+            'Ukara Tanduk (ater-ater anuswara m-/n-/ny-/ng-) >< Ukara Tanggap (ater-ater di- / dak- / ko-).'
           ],
           illustratedTable: {
-            caption: 'Tabel Kosakata Ngoko – Krama Madya – Krama Inggil',
-            headers: ['Ngoko (Kanca Akrab)', 'Krama Inggil (Wong Tuwa/Guru)', 'Teges Bahasa Indonesia', 'Soal'],
+            caption: 'Tabel Inti Wulangan 2: Gemi, Pacelathon, Unggah-ungguh, & Tanduk',
+            headers: ['Istilah Asli Buku', 'Teges (1 Tarikan Napas)', 'Titikan / Aturan Baku', 'Tuladha & Soal'],
             rows: [
               {
-                cols: ['turu · mangan · lunga', 'sare · dhahar · tindak', 'tidur · makan · pergi', 'Soal 13–14'],
-                badge: 'KRAMA INGGIL',
-                badgeColor: '#059669',
-                highlight: true
+                cols: ['Gemi Energi', 'Irit lan ngati-ati daya', 'Mateni lampu/TV & nutup kran yen ora kanggo', 'Mateni lampu awan & tutup kran (Soal 9)'],
+                badge: 'GEMI',
+                badgeColor: '#059669'
               },
               {
-                cols: ['takon · njaluk · weruh', 'nyuwun pirsa · nyuwun · mirsa', 'bertanya · meminta · melihat', 'Soal 11, 15'],
-                badge: 'MATUR ALUS',
+                cols: ['Teks Pacelathon', 'Guneman wong loro utawa luwih', 'Dialog nganggo titik loro (:) & petik ("...")', 'Bima : "Ibu, kula nyuwun pirsa." (Soal 10–11)'],
+                badge: 'DIALOG',
                 badgeColor: '#2563eb'
               },
               {
-                cols: ['Ukara Tanduk -> Tanggap', 'nulis -> ditulis dening...', 'Budi nulis surat -> Surat ditulis Budi', 'Soal 16'],
-                badge: 'TANGGAP',
-                badgeColor: '#d97706'
+                cols: ['Ngoko & Krama Inggil', 'Unggah-ungguh sopan santun', 'Ngoko Lugu (kanca); Krama Inggil (wong tuwa)', 'turu->sare, mangan->dhahar, lunga->tindak (Soal 12–15)'],
+                badge: 'KRAMA',
+                badgeColor: '#d97706',
+                highlight: true
+              },
+              {
+                cols: ['Ukara Tanduk & Tanggap', 'Kalimat aktif & pasif (di-)', 'Tanduk (anuswara n-); Tanggap (ater-ater di-)', 'nulis surat -> ditulis dening Budi (Soal 16)'],
+                badge: 'UKARA',
+                badgeColor: '#7c3aed'
               }
             ]
           }
         },
         {
           chapterNumber: 3,
-          title: 'Wulangan 3: Peduli Lingkungan ("Guwa Ngerong", Unsur Intrinsik, & Budaya)',
-          subtitle: 'Crita Rakyat Jawa Timur, Latar Crita, Jenis Tembung, Pandhawa Lima, & Tembang Dolanan',
+          title: 'Wulangan 3: Peduli Lingkungan ("Guwa Ngerong") & Budaya',
+          subtitle: 'Crita Rakyat & Unsur Intrinsik, Tembung Kriya–Kahanan, Pandhawa Lima, & Tembang Dolanan',
           questionRange: 'Soal 17 – 23',
-          summary:
-            'Nyinaoni pesen pelestarian alam saka crita rakyat "Asal-Usul Guwa Ngerong" (Tuban), unsur intrinsik crita (tema, paraga, watak, latar, alur, amanat), mbedakake tembung kriya & kahanan, tokoh Pandhawa Lima, panel surya, lan tembang dolanan.',
+          summary: 'Amanat "Guwa Ngerong", unsur intrinsik crita, tembung kriya/kahanan, putra Pandhawa Lima, lan tembang dolanan.',
           keyPoints: [
-            'Crita "Guwa Ngerong" & Unsur Intrinsik (Soal 17–19): Amanat Guwa Ngerong = njaga lestarine sumber banyu lan lingkungan. Latar = papan, wektu, lan kahanan kedadeyan. Tembung kriya = kata kerja (nyirami); tembung kahanan = kata sifat (resik, endah).',
-            'Budaya Pandhawa & Tembang Dolanan (Soal 20, 23): Putra Pandhu Dewanata (Pandhawa Lima) urut tuwa-enom: Yudhistira (Puntadewa), Bima (Werkudara), Arjuna (Janaka), Nakula, lan Sadewa. "Gundhul-Gundhul Pacul" ngajari pemimpin supaya amanah lan ora sombong.',
-            'Energi Surya & Nglestarekake Kali (Soal 21–22): Panel surya ngowahi cahya/panas srengenge dadi listrik; warga Sidoarjo njaga resike Kali Pucang supaya bebas banjir.'
-          ]
-        },
-        {
-          chapterNumber: 4,
-          title: 'Wulangan 4: Sregep Makarya ("Loper Koran") & Aksara Jawa',
-          subtitle: 'Tuladha "Loper Koran", 20 Aksara Jawa Nglegena, Sandhangan Swara (Pepet vs Taling), & Panyigeg Wanda',
-          questionRange: 'Soal 24 – 30',
-          summary:
-            'Njupuk tuladha becik saka crita "Loper Koran" (sregep, jujur, gemati wong tuwa), ngurutake 20 Aksara Jawa Nglegena, sarta maca/nulis sandhangan swara (wulu, suku, taling, pepet, taling tarung) lan sandhangan panyigeg wanda (wignyan, layar, cecak, pangkon).',
-          keyPoints: [
-            'Crita "Loper Koran" (Soal 24): Bocah sekolah kudu sregep nyambut gawe, jujur, disiplin wektu, lan tansah ngabekti/gemati marang wong tuwa.',
-            '20 Aksara Jawa Nglegena (Soal 25): Ha-Na-Ca-Ra-Ka | Da-Ta-Sa-Wa-La | Pa-Dha-Ja-Ya-Nya | Ma-Ga-Ba-Tha-Nga.',
-            'Sandhangan Swara & Panyigeg Wanda (Soal 26–30): Wulu = /i/ (dhuwur); Suku = /u/ (ngisor kaya pancing); Taling = /é/ kaya "sate"; Pepet = /ê/ kaya "sega/kelas"; Taling Tarung = /o/. Panyigeg wanda: Layar = -r (dhuwur); Wignyan = -h (sisih tengen); Cecak = -ng (dhuwur); Pangkon mung ing pungkasan ukara.'
+            'Unsur intrinsik crita: Tema, Paraga, Watak, Latar (papan/wektu), Alur, lan Amanat.',
+            'Pandhawa Lima urut tuwa–enom: Yudhistira, Bima, Arjuna, Nakula, lan Sadewa.'
           ],
           illustratedTable: {
-            caption: 'Tabel Sandhangan Swara & Sandhangan Panyigeg Wanda Aksara Jawa',
-            headers: ['Jenis Sandhangan', 'Swara / Konsonan', 'Papan & Tuladha Tembung', 'Soal'],
+            caption: 'Tabel Inti Wulangan 3: Crita Rakyat, Jenis Tembung, & Budaya',
+            headers: ['Istilah Asli Buku', 'Teges (1 Tarikan Napas)', 'Titikan / Aturan Baku', 'Tuladha & Soal'],
             rows: [
               {
-                cols: ['Wulu / Suku / Taling Tarung', '/i/ · /u/ · /o/', 'Wulu (dhuwur) · Suku (ngisor) · Taling tarung (apit)', 'Soal 26, 29'],
-                badge: 'SWARA',
+                cols: ['"Guwa Ngerong" & Latar', 'Crita rakyat Tuban & unsur crita', 'Latar = papan/wektu; Amanat = njaga alam', 'Njaga sumber banyu & lingkungan (Soal 17–18)'],
+                badge: 'INTRINSIK',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Tembung Kriya & Kahanan', 'Kata kerja vs kata sifat', 'Kriya = tumindak; Kahanan = sifat barang', 'nyirami (kriya); resik/endah (kahanan) (Soal 19)'],
+                badge: 'TEMBUNG',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Pandhawa & Dolanan', '5 putra Pandhu & lagu bocah', 'Satriya utama; piwulang amanah aja sombong', 'Yudhistira–Sadewa; Gundhul Pacul (Soal 20, 23)'],
+                badge: 'BUDAYA',
                 badgeColor: '#d97706',
                 highlight: true
               },
               {
-                cols: ['Taling vs Pepet', '/é/ (taling) vs /ê/ (pepet)', '"sate" nganggo taling · "sega/kelas" nganggo pepet', 'Soal 27'],
-                badge: 'BEDAKNO',
+                cols: ['Panel Surya & Kali', 'Energi srengenge & resik kali', 'Cahya srengenge->listrik; ora mbuwang sampah', 'Panel surya SD Sedati; Kali Pucang (Soal 21–22)'],
+                badge: 'ALAM',
                 badgeColor: '#dc2626'
-              },
-              {
-                cols: ['Layar / Wignyan / Cecak', 'Panyigeg mati -r / -h / -ng', 'Layar (-r) · Wignyan (-h) · Cecak (-ng) · Pangkon (pungkasan)', 'Soal 28, 30'],
-                badge: 'PANYIGEG',
-                badgeColor: '#059669'
               }
             ]
-          },
-          mindsetTip: 'Aja kliru mbedakake Taling (muni é kaya lele/sate) lan Pepet (muni ê kaya sega/pelem/kelas)!'
+          }
+        },
+        {
+          chapterNumber: 4,
+          title: 'Wulangan 4: Sregep Makarya ("Loper Koran") & Aksara Jawa',
+          subtitle: 'Crita "Loper Koran", 20 Aksara Nglegena/Carakan, Sandhangan Swara, & Panyigeg Wanda',
+          questionRange: 'Soal 24 – 30',
+          summary: 'Tuladha "Loper Koran", 20 Aksara Jawa Nglegena, Sandhangan Swara (Taling vs Pepet), lan Sandhangan Panyigeg Wanda.',
+          keyPoints: [
+            '20 Aksara Nglegena: Ha-Na-Ca-Ra-Ka | Da-Ta-Sa-Wa-La | Pa-Dha-Ja-Ya-Nya | Ma-Ga-Ba-Tha-Nga.',
+            'Taling (/é/) kanggo "sate"; Pepet (/ê/) kanggo "sega/kelas"; Pangkon mung ing pungkasan ukara.'
+          ],
+          illustratedTable: {
+            caption: 'Tabel Inti Wulangan 4: Loper Koran & Aksara Jawa Carakan',
+            headers: ['Istilah Asli Buku', 'Teges (1 Tarikan Napas)', 'Titikan / Aturan Baku', 'Tuladha & Soal'],
+            rows: [
+              {
+                cols: ['Crita "Loper Koran"', 'Tuladha bocah sregep makarya', 'Sregep nyambut gawe, jujur, gemati wong tuwa', 'Nrewangi wong tuwa kanthi disiplin (Soal 24)'],
+                badge: 'TULADHA',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Aksara Jawa Nglegena', '20 aksara pokok durung sandhang', '4 larik: Ha..Ka | Da..La | Pa..Nya | Ma..Nga', 'Larik ke-2 = Da-Ta-Sa-Wa-La (Soal 25)'],
+                badge: 'CARAKAN',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Sandhangan Swara', 'Tandha vokal i, u, é, ê, o', 'Wulu (i), Suku (u), Taling (é), Pepet (ê), Tarung (o)', 'suku (u); sate=taling; sega=pepet (Soal 26–27, 29)'],
+                badge: 'SWARA',
+                badgeColor: '#dc2626',
+                highlight: true
+              },
+              {
+                cols: ['Panyigeg Wanda & Pangkon', 'Mateni konsonan pungkasan wanda', 'Layar (-r), Wignyan (-h), Cecak (-ng), Pangkon (akhir)', 'Layar dhuwur (-r); Wignyan tengen (-h) (Soal 28, 30)'],
+                badge: 'PANYIGEG',
+                badgeColor: '#2563eb'
+              }
+            ]
+          }
         }
       ],
       keyPoints: [
         {
-          title: 'Sastra, Pacelathon, & Unggah-ungguh',
+          title: 'Inti Unggah-ungguh & Aksara Jawa',
           points: [
-            'Geguritan diwaca nganggo 4W (Wicara, Wirama, Wirasa, Wiraga); nggancarake = parafrase.',
-            'Matur marang guru utawa wong tuwa nganggo basa Krama Alus (tindak, sare, dhahar, nyuwun pirsa).',
-            'Pandhawa Lima urut: Yudhistira, Bima, Arjuna, Nakula, Sadewa.'
-          ]
-        },
-        {
-          title: 'Aksara Jawa & Sandhangan Pokok',
-          points: [
-            'Urutan 20 aksara: Ha-Na-Ca-Ra-Ka, Da-Ta-Sa-Wa-La, Pa-Dha-Ja-Ya-Nya, Ma-Ga-Ba-Tha-Nga.',
-            'Layar mateni -r, Wignyan mateni -h, Cecak mateni -ng (pangkon ora oleh ing tengah ukara).'
+            'Matur marang wong tuwa/guru nganggo Krama Alus/Inggil; kanca akrab nganggo Ngoko Lugu.',
+            'Layar (-r), Wignyan (-h), Cecak (-ng); Taling (/é/ sate) beda karo Pepet (/ê/ sega).'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Rumus Sandhangan Swara & Panyigeg',
-          content: 'i = Wulu | u = Suku | é = Taling | ê = Pepet | o = Taling Tarung | -r = Layar | -h = Wignyan | -ng = Cecak.'
+          label: 'Rumus Sandhangan Aksara Jawa',
+          content: 'i=Wulu · u=Suku · é=Taling · ê=Pepet · o=Taling Tarung | -r=Layar · -h=Wignyan · -ng=Cecak.'
         },
         {
           label: 'Urutan Pandhawa Lima',
@@ -561,22 +623,22 @@ export const SUBJECTS: SubjectConfig[] = [
         }
       ],
       mindsetTips: [
-        'Yen nggoleki basa Krama Alus bocah marang wong tuwa, priksa tembung kriya: kula "nyuwun" (dudu "njaluk"), Ibu "tindak/dhahar".',
-        'Waca cetha soal Aksara Jawa apa sing ditakoni: vokal (swara) utawa huruf mati (panyigeg wanda).'
+        'Bedakake swara Taling (é kaya sate) lan Pepet (ê kaya sega/kelas) saben maca aksara Jawa.',
+        'Ing Krama Inggil, gunakake "nyuwun" kanggo awake dhewe lan "tindak/dhahar/sare" kanggo wong tuwa.'
       ],
       officialSources: [
         {
-          title: 'Buku Paket Bahasa Jawa Tantri Basa Kelas IV SD/MI (Dinas Pendidikan Provinsi Jawa Timur)',
-          publisher: 'Portal Pendidikan Kemendikdasmen (Rumah Pendidikan)',
+          title: 'Buku Paket Tantri Basa Kelas IV SD/MI (Dinas Pendidikan Jawa Timur)',
+          publisher: 'Portal Pendidikan Kemendikdasmen',
           url: 'https://rumah.pendidikan.go.id/'
         },
         {
-          title: 'Pengenalan 20 Aksara Jawa, Pasangan, & Sandhangan Lengkap',
+          title: 'Pengenalan 20 Aksara Jawa & Sandhangan Lengkap',
           publisher: 'Ruangguru Blog Edukasi',
           url: 'https://www.ruangguru.com/blog/aksara-jawa'
         },
         {
-          title: 'Materi Geguritan, Crita Rakyat, & Fabel Nusantara',
+          title: 'Materi Geguritan, Crita Rakyat, & Fabel',
           publisher: 'Gramedia Literasi',
           url: 'https://www.gramedia.com/literasi/geguritan/'
         }
@@ -595,81 +657,81 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#059669',
     blockBorder: '#065f46',
     description:
-      'Menulis Huruf Hijaiah Bersambung (6 Huruf Pemisah), Harakat, Hukum Nun Sukun/Tanwin, Mim Sukun, Alif Lam, Hukum Mad, Lam Jalalah, & Hukum Ra.',
+      'BTQ Sidoarjo & Tajwid Kemenag: Hijaiah Bersambung (6 Pemisah), Harakat–Tasydid, Nun Sukun/Tanwin, Mim Sukun, Alif Lam, Mad, Lam Jalalah, & Hukum Ra.',
     studyGuide: {
       summary:
-        'Materi BTQ Kelas 4 SD Semester Ganjil Kabupaten Sidoarjo (Kurikulum Muatan Lokal BTQ Jatim & Pedoman Tajwid Kemenag RI) membekali siswa keterampilan menulis serta merangkai huruf hijaiah bersambung dari kanan ke kiri hingga penguasaan kaidah Tajwid: Nun Sukun/Tanwin (termasuk Izhar Wajib), Mim Sukun, Alif Lam Qamariyah–Syamsiyah, Hukum Mad, Lam Jalalah, dan Hukum Ra.',
+        'Tabel hafalan istilah asli Ilmu Tajwid Kemenag RI & Kurikulum BTQ Sidoarjo disusun ringkas 1 tarikan napas meliputi seluruh kaidah dan 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
           title: 'Bab 1: Menulis & Merangkai Huruf Hijaiah Bersambung serta Harakat',
-          subtitle: 'Arah Kanan-ke-Kiri, 6 Huruf Pemisah, Bentuk Awal–Tengah–Akhir, & Tanda Baca',
+          subtitle: 'Arah Kanan-ke-Kiri, 6 Huruf Pemisah, Posisi Awal–Tengah–Akhir, & Harakat Tasydid',
           questionRange: 'Soal 1 – 7',
-          summary:
-            'Menguasai aturan dasar menulis Arab dari kanan ke kiri, hafal 6 huruf pemisah yang tidak mau menyambung ke kiri, perubahan bentuk huruf di awal/tengah/akhir kata (seperti Kaf كـ / ـكـ / ـك), serta fungsi 6 harakat dasar termasuk sukun & tasydid.',
+          summary: 'Arah menulis Arab kanan-ke-kiri, 6 huruf pemisah, bentuk awal–tengah–akhir, serta harakat sukun dan tasydid/syaddah.',
           keyPoints: [
-            'Arah Penulisan & 6 Huruf Pemisah (Soal 1–2, 7): Tulisan Arab ditulis dari KANAN ke KIRI. Hampir semua huruf bisa menyambung ke kanan dan ke kiri, KECUALI 6 huruf pemisah (ا، د، ذ، ر، ز، و) yang hanya menerima sambungan dari kanan namun TIDAK dapat menyambung ke kiri (contoh: رَسُوْلٌ -> ر dan و memutus).',
-            'Perubahan Bentuk Huruf & Merangkai Kata (Soal 3–4): Huruf bisa berubah bentuk sesuai letaknya (contoh Kaf: awal كـ, tengah ـكـ, akhir ـك; مَ - سْ - جِ - دٌ disambung rapi menjadi مَسْجِدٌ).',
-            'Harakat & Tasydid (Soal 5–6): Fathah (ـَ = a), Kasrah (ـِ = i), Dhammah (ـُ = u), Sukun (ـْ = huruf mati), serta Tasydid/Syaddah (ـّ kepala huruf sin) untuk membaca huruf rangkap/ganda (إِنَّ رَبِّيْ).'
+            '6 huruf pemisah (ا، د، ذ، ر، ز، و) menerima sambungan kanan tetapi PUTUS sambungan ke kiri.',
+            'Tasydid/Syaddah (ـّ) membaca huruf ganda; Sukun (ـْ) mematikan huruf.'
           ],
           illustratedTable: {
-            caption: 'Tabel 6 Huruf Pemisah Hijaiah & Perubahan Bentuk Kata',
-            headers: ['Kaidah Menulis Arab', 'Daftar Huruf / Tanda', 'Contoh Rangkaian Tepat', 'Soal'],
+            caption: 'Tabel Inti Bab 1: Rangkai Huruf Hijaiah, 6 Pemisah, & Harakat',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Kaidah Baku', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['6 Huruf Pemisah', 'ا ، د ، ذ ، ر ، ز ، و', 'Bisa disambung dari kanan, putus ke kiri (رَسُوْلٌ)', 'Soal 2, 7'],
+                cols: ['Arah & Rangkai Kata', 'Tata tulis huruf hijaiah Arab', 'Ditulis dari KANAN ke KIRI berangkai rapat', 'مَ-سْ-جِ-دٌ -> مَسْجِدٌ (Soal 1, 4)'],
+                badge: 'ARAH',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['6 Huruf Pemisah', 'Huruf tolak sambung ke kiri', 'Terima kanan, putus kiri: ا، د، ذ، ر، ز، و', 'رَسُوْلٌ (Ra & Wau memutus kiri) (Soal 2, 7)'],
                 badge: 'PEMISAH',
                 badgeColor: '#dc2626',
                 highlight: true
               },
               {
-                cols: ['Posisi Awal–Tengah–Akhir', 'Contoh huruf Kaf (ك) & Mim (م)', 'Kaf tengah: ـكـ · Merangkai: مَسْجِدٌ', 'Soal 3–4'],
-                badge: 'SAMBUNG',
-                badgeColor: '#059669'
+                cols: ['Awal–Tengah–Akhir', 'Bentuk huruf ikut letak kata', 'Berubah wujud di awal, tengah, & akhir kata', 'Huruf Kaf tengah ـكـ sambung dua sisi (Soal 3)'],
+                badge: 'BENTUK',
+                badgeColor: '#2563eb'
               },
               {
-                cols: ['Harakat & Tasydid', 'ـَ (a), ـِ (i), ـُ (u), ـْ (mati), ـّ (ganda)', 'Kasrah = i · Dhammah = u · Tasydid = ganda', 'Soal 5–6'],
+                cols: ['Harakat & Tasydid', 'Tanda vokal & konsonan ganda', 'Fathah a, Kasrah i, Dhammah u, Tasydid/Syaddah ganda', 'إِنَّ رَبِّيْ bertasydid (ـّ) ganda (Soal 5–6)'],
                 badge: 'HARAKAT',
-                badgeColor: '#2563eb'
+                badgeColor: '#d97706'
               }
-            ],
-            note: 'Ingat jembatan keledai 6 huruf pemisah: Alif, Dal, Dzal, Ra, Zai, Wau.'
+            ]
           }
         },
         {
           chapterNumber: 2,
-          title: 'Bab 2: Hukum Nun Sukun/Tanwin, Mim Sukun, & Alif Lam',
-          subtitle: 'Idzhar Halqi, Idgham (+ Izhar Wajib), Iqlab, Ikhfa, Hukum Mim Sukun, & Alif Lam',
+          title: 'Bab 2: Hukum Nun Sukun/Tanwin, Mim Sukun, & Alif Lam Ta’rif',
+          subtitle: 'Idzhar Halqi & Wajib, Idgham, Iqlab, Ikhfa, Mim Sukun, & Qamariyah–Syamsiyah',
           questionRange: 'Soal 8 – 16',
-          summary:
-            'Membedakan 5 hukum Nun Sukun/Tanwin (termasuk pengecualian Izhar Wajib pada الدُّنْيَا), 3 hukum Mim Sukun (Idgham Mimi, Ikhfa Syafawi, Idzhar Syafawi), serta ciri & huruf Alif Lam Qamariyah vs Syamsiyah.',
+          summary: 'Lima hukum Nun Sukun/Tanwin (termasuk Izhar Wajib), tiga hukum Mim Sukun, dan Alif Lam Qamariyah vs Syamsiyah.',
           keyPoints: [
-            'Hukum Nun Sukun / Tanwin (Soal 8–11): Idzhar Halqi (ء هـ ع ح غ خ -> jelas tanpa dengung); Idgham Bighunnah (ي ن م و -> dengung; KECUALI satu kata seperti الدُّنْيَا / صِنْوَانٌ dibaca Izhar Wajib jelas!); Idgham Bilaghunnah (ل ر -> lebur tanpa dengung: مِنْ رَبِّهِمْ); Iqlab (ب -> jadi mim dengung: مِنْ بَعْدِ); Ikhfa Haqiqi (15 huruf sisa -> samar: اِنْسَانٌ).',
-            'Hukum Mim Sukun (Soal 12–13): Idgham Mimi/Mutamatsilain (مْ bertemu م); Ikhfa Syafawi (مْ bertemu ب -> samar di bibir); Idzhar Syafawi (مْ bertemu 26 huruf sisa -> jelas, paling hati-hati saat bertemu Wau و dan Fa ف).',
-            'Alif Lam Qamariyah vs Syamsiyah (Soal 14–16): Qamariyah (14 huruf, Lam bertanda sukun الْـ, dibaca jelas: الْحَمْدُ); Syamsiyah (14 huruf ت ث د ذ ر ز س ش ص ض ط ظ ل ن, Lam dilebur ke tasydid huruf berikut: الشَّمْسُ، النَّاسُ).'
+            'Idgham Bighunnah (ي ن م و) wajib beda kata; jika satu kata (الدُّنْيَا) dibaca Izhar Wajib jelas!',
+            'Idzhar Qamariyah (Lam sukun الْـ dibaca jelas); Idgham Syamsiyah (Lam lebur ke tasydid).'
           ],
           illustratedTable: {
-            caption: 'Tabel Ringkas Tajwid Nun Sukun, Mim Sukun, & Alif Lam',
-            headers: ['Hukum Tajwid', 'Huruf Pertemuan', 'Cara Baca & Contoh', 'Soal'],
+            caption: 'Tabel Inti Bab 2: Hukum Nun Sukun, Mim Sukun, & Alif Lam',
+            headers: ['Istilah Asli Tajwid', 'Pengertian (1 Tarikan Napas)', 'Huruf & Cara Baca', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Izhar Halqi & Wajib', 'Halqi: ء هـ ع ح غ خ | Wajib: 1 kata', 'Jelas tanpa dengung (مِنْ خَوْفٍ · الدُّنْيَا)', 'Soal 8–9'],
+                cols: ['Idzhar Halqi & Wajib', 'Nun sukun/tanwin dibaca jelas', 'Halqi (ء هـ ع ح غ خ); Wajib 1 kata (ي/و)', 'مِنْ خَوْفٍ · الدُّنْيَا jelas (Soal 8–9)'],
                 badge: 'JELAS',
-                badgeColor: '#059669',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Idgham, Iqlab, Ikhfa', 'Lebur, balik mim, atau samar', 'Bilaghunnah (ل ر); Iqlab (ب); Ikhfa Haqiqi (15)', 'مِنْ رَبِّهِمْ · مِنْ بَعْدِ · اِنْسَانٌ (Soal 10–11)'],
+                badge: 'NUN MATI',
+                badgeColor: '#2563eb',
                 highlight: true
               },
               {
-                cols: ['Idgham Bilaghunnah & Ikhfa', 'Bilaghunnah: ل ر | Ikhfa: 15 huruf', 'مِنْ رَبِّهِمْ (lebur) · اِنْسَانٌ (samar)', 'Soal 10–11'],
-                badge: 'NUN SUKUN',
-                badgeColor: '#2563eb'
-              },
-              {
-                cols: ['3 Hukum Mim Sukun', 'م (Idgham Mimi) · ب (Ikhfa) · 26 (Idzhar)', 'Awas dibaca jelas pada و dan ف (Idzhar Syafawi)', 'Soal 12–13'],
-                badge: 'MIM SUKUN',
+                cols: ['3 Hukum Mim Sukun', 'Mim sukun bertemu huruf hidup', 'Idgham Mimi (م); Ikhfa Syafawi (ب); Idzhar Syafawi (26)', 'Awas tetap jelas di huruf و dan ف (Soal 12–13)'],
+                badge: 'MIM MATI',
                 badgeColor: '#d97706'
               },
               {
-                cols: ['Alif Lam Qamariyah/Syamsiyah', '14 Huruf Qamariyah vs 14 Syamsiyah', 'الْحَمْدُ (Lam sukun) vs الشَّمْسُ (tasydid)', 'Soal 14–16'],
+                cols: ['Alif Lam Qamariyah/Syamsiyah', '14 Qamariyah vs 14 Syamsiyah', 'Idzhar Qamariyah (الْـ sukun); Syamsiyah (tasydid)', 'الْحَمْدُ vs الشَّمْسُ، النَّاسُ (Soal 14–16)'],
                 badge: 'ALIF LAM',
                 badgeColor: '#dc2626'
               }
@@ -679,59 +741,48 @@ export const SUBJECTS: SubjectConfig[] = [
         {
           chapterNumber: 3,
           title: 'Bab 3: Hukum Bacaan Mad, Lam Jalalah, & Hukum Huruf Ra (ر)',
-          subtitle: 'Mad Thabi’i, Muttasil–Munfasil, Mad Lazim, Lam Tafkhim–Tarqiq, & Ra Tafkhim–Tarqiq',
+          subtitle: 'Mad Thabi’i, Wajib Muttasil, Jaiz Munfasil, Mad Lazim, Lam & Ra Tafkhim–Tarqiq',
           questionRange: 'Soal 17 – 30',
-          summary:
-            'Menghitung harakat Mad Thabi’i (2), Mad Wajib Muttasil (4–5), Mad Jaiz Munfasil (4–5/2), dan Mad Lazim Mutsaqqal/Mukhaffaf Kilmi (6 harakat), membedakan Lam Jalalah Tafkhim vs Tarqiq, serta menguasai syarat Ra Tafkhim, Tarqiq, dan Jawazul Wajhain (فِرْقٍ).',
+          summary: 'Panjang harakat Mad (2, 4–5, 6 harakat), Lam Jalalah Tafkhim–Tarqiq, serta Ra Tafkhim, Tarqiq, dan Jawazul Wajhain.',
           keyPoints: [
-            'Hukum Mad (Soal 17–21): Mad Thabi’i (2 harakat: fathah+alif, dhammah+wau sukun, kasrah+ya sukun). Mad bertemu hamzah 1 kata = Mad Wajib Muttasil (سَمَاءُ, 4–5 harakat); beda kata = Mad Jaiz Munfasil (يَا أَيُّهَا). Mad bertemu tasydid = Mad Lazim Mutsaqqal Kilmi (وَلَا الضَّالِّيْنَ, 6 harakat); bertemu sukun asli = Mad Lazim Mukhaffaf Kilmi (آلْآنَ).',
-            'Lam Jalalah اللّٰه (Soal 22–23): Didahului fathah atau dhammah dibaca Tafkhim/tebal (قُلْ هُوَ اللّٰهُ); didahului kasrah dibaca Tarqiq/tipis (بِسْمِ اللّٰهِ، لِلّٰهِ).',
-            'Hukum Bacaan Ra (Soal 24–30): Tafkhim (tebal): Ra fathah/dhammah, Ra sukun setelah fathah/dhammah (يَرْحَمُ), atau waqaf didahului sukun selain ya setelah fathah (وَالْعَصْرِ). Tarqiq (tipis): Ra kasrah (رِزْقًا، كَرِيْمٍ), Ra sukun setelah kasrah asli & bukan huruf isti’la (فِرْعَوْنَ), atau waqaf didahului Ya sukun (خَبِيْرٌ). Jawazul Wajhain (boleh tebal/tipis): فِرْقٍ.'
+            'Mad Lazim Mutsaqqal/Mukhaffaf Kilmi wajib dibaca sepanjang 6 harakat (3 alif).',
+            '7 huruf Isti’la (خ ص ض غ ط ق ظ) memengaruhi bacaan Ra sukun pada lafaz فِرْقٍ (Jawazul Wajhain).'
           ],
           illustratedTable: {
-            caption: 'Tabel Hukum Bacaan Mad, Lam Jalalah, & Huruf Ra',
-            headers: ['Kaidah Tajwid', 'Syarat Utama', 'Ukuran / Cara Baca & Contoh', 'Soal'],
+            caption: 'Tabel Inti Bab 3: Hukum Mad, Lam Jalalah, & Huruf Ra',
+            headers: ['Istilah Asli Tajwid', 'Pengertian (1 Tarikan Napas)', 'Syarat & Panjang Bacaan', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Mad Thabi’i / Muttasil / Lazim', 'Asli / Hamzah 1 kata / Tasydid', '2 harakat / 4–5 harakat (جَاءَ) / 6 harakat (الضَّالِّيْنَ)', 'Soal 17–21'],
+                cols: ['Mad Thabi’i, Wajib, Jaiz', 'Mad dasar & bertemu hamzah', 'Asli (2 hrk); Wajib 1 kata (4–5); Jaiz beda kata', 'جَاءَ (Wajib) · قُلْ يَا أَيُّهَا (Jaiz) (Soal 17–19)'],
                 badge: 'MAD',
-                badgeColor: '#059669',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Mad Lazim Kilmi', 'Mad + tasydid atau sukun asli', 'Mutsaqqal (tasydid) & Mukhaffaf (sukun): 6 harakat', 'وَلَا الضَّالِّيْنَ · آلْآنَ (Soal 20–21)'],
+                badge: '6 HARAKAT',
+                badgeColor: '#dc2626',
                 highlight: true
               },
               {
-                cols: ['Lam Jalalah (اللّٰه)', 'Sebelumnya fathah/dhammah vs kasrah', 'Tebal (هُوَ اللّٰهُ) vs Tipis (بِسْمِ اللّٰهِ)', 'Soal 22–23'],
+                cols: ['Lam Jalalah (اللّٰه)', 'Tafkhim (tebal) vs Tarqiq (tipis)', 'Setelah fathah/dhammah Tafkhim; kasrah Tarqiq', 'هُوَ اللّٰهُ (tebal) · بِسْمِ اللّٰهِ (tipis) (Soal 22–23)'],
                 badge: 'LAM',
                 badgeColor: '#2563eb'
               },
               {
-                cols: ['Hukum Ra (ر)', 'Fathah/dhammah vs kasrah/ya sukun', 'Tafkhim (يَرْحَمُ، وَالْعَصْرِ) · Tarqiq (رِزْقًا، خَبِيْرٌ)', 'Soal 24–29'],
-                badge: 'RA',
+                cols: ['Ra Tafkhim/Tarqiq/Jawaz', 'Tebal, Tipis, atau 2 Cara', 'Fathah/dhammah/يَرْحَمُ Tebal; kasrah/فِرْعَوْنَ Tipis; فِرْقٍ 2 cara', 'رِزْقًا (tipis) · وَالْعَصْرِ (tebal) (Soal 24–30)'],
+                badge: 'HUKUM RA',
                 badgeColor: '#d97706'
-              },
-              {
-                cols: ['Jawazul Wajhain', 'Ra sukun setelah kasrah + huruf isti’la berkasrah', 'Boleh dibaca tebal atau tipis pada kata فِرْقٍ', 'Soal 30'],
-                badge: '2 CARA',
-                badgeColor: '#dc2626'
               }
             ]
-          },
-          mindsetTip: 'Hafalkan 7 huruf Isti’la (خ ص ض غ ط ق ظ): jika muncul setelah Ra sukun berkasrah seperti فِرْقَةٌ atau فِرْقٍ, hukum Ra berubah dari Tarqiq!'
+          }
         }
       ],
       keyPoints: [
         {
-          title: 'Penulisan Hijaiah & Hukum Nun/Mim/Alif Lam',
+          title: 'Inti Penulisan Hijaiah & Tajwid Dasar',
           points: [
-            '6 huruf pemisah (ا د ذ ر ز و) tidak bisa disambung ke huruf sebelah kirinya.',
-            'Idgham Bighunnah (ي ن م و) harus beda kata; jika satu kata (الدُّنْيَا) dibaca Izhar Wajib.',
-            'Alif Lam Qamariyah memiliki Lam sukun dan dibaca jelas; Syamsiyah bertasydid dan melebur.'
-          ]
-        },
-        {
-          title: 'Mad, Lam Jalalah, & Hukum Huruf Ra',
-          points: [
-            'Mad Lazim (الضَّالِّيْنَ / آلْآنَ) wajib dibaca paling panjang yaitu 6 harakat.',
-            'Lam Jalalah setelah kasrah = Tarqiq (tipis); setelah fathah/dhammah = Tafkhim (tebal).'
+            '6 huruf pemisah (ا د ذ ر ز و) tidak bisa disambung ke kiri; Idgham Bighunnah 1 kata (الدُّنْيَا) jadi Izhar Wajib.',
+            'Mad Lazim (6 harakat) > Mad Wajib Muttasil (4–5 harakat) > Mad Thabi’i (2 harakat).'
           ]
         }
       ],
@@ -741,27 +792,27 @@ export const SUBJECTS: SubjectConfig[] = [
           content: 'ا (Alif) · د (Dal) · ذ (Dzal) · ر (Ra) · ز (Zai) · و (Wau).'
         },
         {
-          label: 'Panjang Bacaan Mad Populer',
-          content: 'Mad Thabi’i = 2 harakat | Mad Wajib Muttasil = 4–5 harakat | Mad Lazim Kilmi = 6 harakat.'
+          label: 'Rumus Cepat Lam Jalalah & Mad',
+          content: 'a/u + اللّٰه = Tafkhim | i + اللّٰه = Tarqiq || Thabi’i = 2 hrk · Wajib = 4–5 hrk · Lazim = 6 hrk.'
         }
       ],
       mindsetTips: [
-        'Bedakan Mad Wajib Muttasil (hamzah masih satu kata: السَّمَاءُ) dan Mad Jaiz Munfasil (hamzah di kata terpisah: يَا أَيُّهَا).',
-        'Saat memeriksa Alif Lam, lihat harakat huruf setelah Lam: ada tasydid berarti Syamsiyah; huruf Lam berharakat sukun berarti Qamariyah.'
+        'Cek apakah hamzah berada di SATU kata (Wajib Muttasil: السَّمَاءُ) atau BEDA kata (Jaiz Munfasil: يَا أَيُّهَا).',
+        'Cek apakah Alif Lam diikuti tasydid (Syamsiyah) atau huruf Lam bertanda sukun (Qamariyah).'
       ],
       officialSources: [
         {
-          title: "Al-Qur'an Digital & Pedoman Tajwid Resmi Lajnah Pentashihan Mushaf Al-Qur'an",
+          title: "Al-Qur'an Digital & Pedoman Tajwid Lajnah Pentashihan Mushaf",
           publisher: 'Kementerian Agama Republik Indonesia',
           url: 'https://quran.kemenag.go.id/'
         },
         {
-          title: 'Portal Pendidikan & Pembinaan Keagamaan Islam',
+          title: 'Portal Pembinaan Pendidikan Agama Islam',
           publisher: 'Kementerian Agama Republik Indonesia',
           url: 'https://kemenag.go.id/'
         },
         {
-          title: 'Panduan Lengkap Ilmu Tajwid: Nun Sukun, Mim Sukun, Alif Lam, Mad, & Hukum Ra',
+          title: 'Panduan Ilmu Tajwid: Nun Sukun, Mim Sukun, Mad, & Hukum Ra',
           publisher: 'Gramedia Literasi',
           url: 'https://www.gramedia.com/literasi/tajwid/'
         }
@@ -780,123 +831,147 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#16a34a',
     blockBorder: '#166534',
     description:
-      'Bab 1–4 IPAS Kemendikdasmen: Tubuh Tumbuhan & Fotosintesis, Wujud Zat & 6 Perubahan Wujud, Transformasi Energi–Gaya–Magnet, Peta, Iklim, & Aksi Hijau.',
+      'IPAS Kelas 4 Kemendikdasmen: Organ Tumbuhan & Fotosintesis, Wujud Zat & 6 Perubahan Wujud, Energi–Gaya–Magnet, Peta–Iklim, & Emisi Karbon.',
     studyGuide: {
       summary:
-        'Materi IPAS Kelas 4 Semester Ganjil Kurikulum Merdeka (Buku Siswa resmi Kemendikdasmen karya Amalia Fitri, Anggayudha A. Rasa, dkk.) memadukan IPA dan IPS sesuai 30 soal latihan: Anatomi Tumbuhan & Fotosintesis, Sifat & 6 Perubahan Wujud Zat (serap/lepas kalor), Transformasi Energi, Gaya & Magnet, Peta & Bentang Alam Sidoarjo, hingga Cuaca, Iklim Tropis–Subtropis, & Emisi Karbon.',
+        'Tabel hafalan istilah asli Buku Siswa IPAS Kelas 4 Kemendikdasmen (Amalia Fitri dkk.) disusun ringkas 1 tarikan napas dan terpadu dengan 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
-          title: 'Bab 1: Tumbuhan, Sumber Kehidupan di Bumi (Bagian Tubuh & Fotosintesis)',
-          subtitle: 'Fungsi Akar, Batang (Xilem/Floem), Bunga Sempurna, Penyebaran Biji, & Fotosintesis',
+          title: 'Bab 1: Tumbuhan, Sumber Kehidupan di Bumi (Organ & Fotosintesis)',
+          subtitle: 'Akar Umbi, Pembuluh Xilem–Floem, Bunga Sempurna, Penyebaran Biji, Klorofil & Stomata',
           questionRange: 'Soal 1 – 8',
-          summary:
-            'Mengenal fungsi bagian tubuh tumbuhan (akar menyimpan cadangan seperti singkong, xilem & floem pada batang, benang sari & putik bunga), cara penyebaran biji (kelapa lewat air), serta proses fotosintesis di daun berklorofil beserta bahan dan hasilnya.',
+          summary: 'Fungsi organ tumbuhan (akar, xilem/floem, benang sari/putik), penyebaran biji, serta fotosintesis di daun berklorofil.',
           keyPoints: [
-            'Bagian Tubuh Tumbuhan (Soal 1–4): Akar menyerap air/mineral dan sebagian menjadi umbi cadangan makanan (singkong/wortel). Batang memiliki pembuluh XILEM (angkut air-mineral dari akar ke daun) dan FLOEM (edar hasil fotosintesis dari daun ke seluruh tubuh). Bunga punya benang sari (serbuk sari jantan) & putik (betina). Buah kelapa tersebar lewat aliran air sungai/laut.',
-            'Fotosintesis di Daun Klorofil (Soal 5–8): Terjadi di daun berkat klorofil (zat hijau daun). Bahan = Air (H2O) + Karbon dioksida (CO2) + Cahaya matahari. Hasil = Karbohidrat (glukosa) + Gas Oksigen (O2) yang dipakai makhluk hidup bernapas. Tanpa cahaya matahari, tanaman tidak bisa berfotosintesis.'
+            'Xilem (pembuluh kayu) naikkan air ke daun; Floem (pembuluh tapis) edarkan glukosa ke seluruh tubuh.',
+            'Fotosintesis lewat stomata & klorofil: Air (H2O) + CO2 + Cahaya -> Glukosa + Oksigen (O2).'
           ],
           illustratedTable: {
-            caption: 'Tabel Bagian Tumbuhan & Reaksi Fotosintesis Bab 1 IPAS',
-            headers: ['Bagian / Proses', 'Fungsi / Bahan Baku Utama', 'Hasil / Contoh Nyata', 'Soal'],
+            caption: 'Tabel Inti Bab 1: Organ Tubuh Tumbuhan & Fotosintesis',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Fungsi Utama', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Akar & Batang (Xilem)', 'Serap air, cadangan umbi, pembuluh xilem', 'Singkong simpan makanan; xilem naikkan air ke daun', 'Soal 1–2'],
+                cols: ['Akar & Xilem–Floem', 'Penyerap air & pembuluh angkut', 'Cadangan umbi; xilem naikkan air, floem edar makanan', 'Singkong simpan di akar; xilem angkut air (Soal 1–2)'],
                 badge: 'ORGAN',
-                badgeColor: '#16a34a',
-                highlight: true
+                badgeColor: '#16a34a'
               },
               {
-                cols: ['Bunga & Penyebaran Biji', 'Benang sari (serbuk sari) + Putik; biji menyebar', 'Penyerbukan bunga; biji kelapa terbawa arus air', 'Soal 3–4'],
+                cols: ['Benang Sari, Putik, Biji', 'Alat kawin bunga & sebar biji', 'Benang sari (serbuk sari) + Putik; hidrokori via air', 'Kelapa terbawa arus air laut (Soal 3–4)'],
                 badge: 'BIJI',
                 badgeColor: '#d97706'
               },
               {
-                cols: ['Proses Fotosintesis', 'Air + CO2 + Cahaya Matahari + Klorofil (daun)', 'Menghasilkan Glukosa (makanan) + Oksigen (O2)', 'Soal 5–8'],
-                badge: 'PRODUKSI',
-                badgeColor: '#2563eb'
+                cols: ['Fotosintesis (Klorofil)', 'Masak makanan pakai sinar surya', 'Bahan: H2O + CO2 + Cahaya + Klorofil -> Glukosa + O2', 'O2 untuk bernapas; gelap gagal (Soal 5–8)'],
+                badge: 'FOTOSINTESIS',
+                badgeColor: '#2563eb',
+                highlight: true
               }
             ]
-          },
-          mindsetTip: 'Ingat pasangan pembuluh batang: Xilem = naikkan Air dari akar (XI = naik); Floem = alirkan hasil Fotosintesis (F-F) ke seluruh tubuh.'
+          }
         },
         {
           chapterNumber: 2,
-          title: 'Bab 2: Wujud Zat dan Perubahannya (Padat, Cair, Gas & 6 Perubahan Wujud)',
-          subtitle: 'Sifat Materi Padat–Cair–Gas serta Mencair, Membeku, Menguap, Mengembun, Menyublim, Mengkristal',
+          title: 'Bab 2: Wujud Zat dan Perubahannya (Materi & 6 Perubahan Kalor)',
+          subtitle: 'Massa–Volume Padat/Cair/Gas serta Mencair, Membeku, Menguap, Mengembun, Menyublim, Mengkristal',
           questionRange: 'Soal 9 – 16',
-          summary:
-            'Memahami sifat benda padat, cair, dan gas berdasarkan bentuk dan volumenya, serta membedakan 6 perubahan wujud zat beserta kelompok peristiwa yang menyerap kalor maupun melepaskan kalor.',
+          summary: 'Sifat materi padat–cair–gas dan 6 perubahan wujud benda beserta proses yang menyerap kalor vs melepaskan kalor.',
           keyPoints: [
-            'Sifat 3 Wujud Zat (Soal 9–10): Padat (bentuk & volume tetap); Cair (volume tetap, bentuk mengikuti wadahnya); Gas (bentuk & volume berubah memenuhi seluruh ruangan serta menekan ke segala arah, seperti balon & ban sepeda).',
-            '3 Perubahan MENYERAP Kalor (Soal 11–12, 14, 16): Mencair (es padat -> cair), Menguap/Evaporasi (baju basah cair -> uap gas), Menyublim (kapur barus padat -> gas).',
-            '3 Perubahan MELEPAS Kalor (Soal 13, 15): Membeku (air cair -> es padat), Mengembun/Kondensasi (uap air gas -> titik embun di daun/gelas es), Mengkristal/Deposisi (gas dingin -> kristal salju/bunga es).'
+            'Menyerap kalor: Mencair (Melebur), Menguap (Evaporasi), Menyublim.',
+            'Melepas kalor: Membeku, Mengembun (Kondensasi), Mengkristal (Deposisi).'
           ],
           illustratedTable: {
-            caption: 'Tabel 6 Perubahan Wujud Zat & Pengaruh Kalor (Panas)',
-            headers: ['Nama Perubahan', 'Arah Perubahan Wujud', 'Aliran Kalor & Contoh Nyata', 'Soal'],
+            caption: 'Tabel Inti Bab 2: Tiga Wujud Zat & 6 Perubahan Wujud',
+            headers: ['Istilah Asli Buku', 'Arah Perubahan Wujud', 'Aliran Kalor (Panas)', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Mencair & Membeku', 'Padat -> Cair | Cair -> Padat', 'Mencair serap panas (es); Membeku lepas panas', 'Soal 11, 16'],
-                badge: 'CAIR/ES',
+                cols: ['Padat, Cair, & Gas', 'Materi bermassa & bervolume', 'Padat tetap; Cair ikut wadah; Gas penuhi ruang', 'Air botol; gas tekan ban/balon (Soal 9–10)'],
+                badge: 'WUJUD',
                 badgeColor: '#2563eb'
               },
               {
-                cols: ['Menguap & Mengembun', 'Cair -> Gas | Gas -> Cair', 'Menguap jemuran (serap); Mengembun pagi (lepas)', 'Soal 12–13'],
-                badge: 'AIR/UAP',
-                badgeColor: '#059669',
+                cols: ['Mencair & Menguap', 'Padat->Cair | Cair->Gas', 'MENYERAP kalor (evaporasi karena panas)', 'Es mencair; jemuran menguap (Soal 11–12, 16)'],
+                badge: 'SERAP PANAS',
+                badgeColor: '#dc2626',
                 highlight: true
               },
               {
-                cols: ['Menyublim & Mengkristal', 'Padat -> Gas | Gas -> Padat', 'Kamper mengecil (serap); Uap jadi salju (lepas)', 'Soal 14–16'],
-                badge: 'GAS/PADAT',
+                cols: ['Menyublim', 'Padat langsung jadi Gas', 'MENYERAP kalor suhu ruang perlahan', 'Kapur barus/kamper mengecil (Soal 14, 16)'],
+                badge: 'SUBLIM',
                 badgeColor: '#d97706'
+              },
+              {
+                cols: ['Mengembun & Kristal', 'Gas->Cair | Gas->Padat', 'MELEPAS kalor (kondensasi & deposisi)', 'Embun pagi daun; salju kristal (Soal 13, 15)'],
+                badge: 'LEPAS PANAS',
+                badgeColor: '#059669'
               }
             ]
           }
         },
         {
           chapterNumber: 3,
-          title: 'Bab 3: Gaya & Energi di Sekitar Kita (Transformasi Energi & Magnet)',
-          subtitle: 'Perubahan Bentuk Energi, Pengaruh Gaya, Gaya Gesek & Pegas/Gravitasi, & Kutub Magnet',
+          title: 'Bab 3: Gaya di Sekitar Kita & Transformasi Energi',
+          subtitle: 'Transformasi Energi, Gaya Pegas–Gravitasi–Gesek, Kutub Magnet, & Benda Magnetis',
           questionRange: 'Soal 17 – 23',
-          summary:
-            'Mengidentifikasi perubahan energi pada peralatan rumah tangga dan dinamo sepeda, pengaruh gaya terhadap gerak benda, cara memperbesar/memperkecil gaya gesek, gaya pegas & gravitasi, serta sifat kutub magnet dan benda magnetis.',
+          summary: 'Perubahan bentuk energi pada dinamo/alat listrik, gaya gesek/pegas/gravitasi, dan sifat kutub magnet.',
           keyPoints: [
-            'Transformasi Energi (Soal 17–18): Kipas angin = Listrik -> Gerak; Setrika = Listrik -> Panas; Dinamo sepeda ontel = Energi Gerak (roda) -> Listrik -> Cahaya (lampu).',
-            'Gaya, Gesek, Pegas, & Gravitasi (Soal 19–21): Gaya mengubah arah gerak bola yang dipukul. Panah melesat = gaya pegas elastis; mangga jatuh = gravitasi Bumi. Pul/aluran karet sepatu bola MEMPERBESAR gaya gesek agar pemain tidak terpeleset.',
-            'Sifat Magnet (Soal 22–23): Kutub senama (U–U / S–S) tolak-menolak; tidak senama (U–S) tarik-menarik. Benda magnetis = besi, baja, nikel, kobalt (paku, jarum, klip baja).'
-          ]
-        },
-        {
-          chapterNumber: 4,
-          title: 'Bab 4: Peta, Bentang Alam Sidoarjo, Iklim–Cuaca, & Aksi Hijau Emisi',
-          subtitle: 'Jenis Peta & Skala Angka, Dataran Rendah & Danau, Cuaca vs Iklim Tropis, serta Kurangi CO2',
-          questionRange: 'Soal 24 – 30',
-          summary:
-            'Membedakan peta umum (topografi/korografi) & skala numerik (1:250.000), mengenali dataran rendah Sidoarjo (0–200 mdpl) dan danau, perbedaan cuaca vs iklim tropis/subtropis, serta langkah siswa mengurangi gas rumah kaca CO2.',
-          keyPoints: [
-            'Peta, Skala, & Bentang Alam (Soal 24–26): Peta topografi & korografi = peta umum; skala angka/numerik misalnya 1:250.000. Sidoarjo & Surabaya berada di dataran rendah (0–200 mdpl). Cekungan luas berisi air yang dikelilingi daratan = danau.',
-            'Cuaca vs Iklim (Soal 27–28): Cuaca = keadaan udara jangka pendek di area sempit; Iklim = rata-rata pola cuaca jangka panjang wilayah luas. Indonesia beriklim tropis (hujan & kemarau); wilayah subtropis memiliki 4 musim (semi, panas, gugur, dingin).',
-            'Emisi Karbon & Aksi Hijau (Soal 29–30): Pembakaran BBM/batu bara melepas gas rumah kaca CO2 berlebih pemicu pemanasan global. Siswa berperan menghemat listrik, bersepeda/jalan kaki, dan menanam pohon.'
+            'Dinamo sepeda mengubah energi gerak -> listrik -> cahaya; alur sol/pul sepatu memperbesar gaya gesek.',
+            'Kutub senama (U–U) tolak-menolak; benda feromagnetik/magnetis = besi, baja, nikel, kobalt.'
           ],
           illustratedTable: {
-            caption: 'Tabel Gaya, Magnet, Peta, & Perbedaan Cuaca–Iklim',
-            headers: ['Topik Bab 3–4', 'Konsep Kunci', 'Contoh Penerapan Soal', 'Soal'],
+            caption: 'Tabel Inti Bab 3: Transformasi Energi, Gaya, & Magnet',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Hukum Utama', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Transformasi & Gesek', 'Dinamo ubah gerak->listrik->cahaya; pul sepatu', 'Alur sol sepatu perbesar gesek supaya tidak selip', 'Soal 18, 21'],
-                badge: 'FISIKA',
+                cols: ['Transformasi Energi', 'Perubahan bentuk energi kerja', 'Energi kekal, berubah bentuk antar-alat', 'Kipas (listrik->gerak); Dinamo (listrik->cahaya) (Soal 17–18)'],
+                badge: 'ENERGI',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Gaya Gesek & Pegas', 'Tarikan/dorongan pengubah gerak', 'Ubah arah bola; alur/pul sol perbesar gesek', 'Pukul kasti; panah pegas; jatuh gravitasi (Soal 19–21)'],
+                badge: 'GAYA',
                 badgeColor: '#dc2626'
               },
               {
-                cols: ['Magnet & Kutub', 'Senama tolak-menolak · Beda tarik-menarik', 'Kutub U & U tolak-menolak · Besi/baja ditarik kuat', 'Soal 22–23'],
+                cols: ['Magnet & Feromagnetik', 'Penarik kuat besi dan baja', 'Kutub senama tolak-menolak; beda tarik-menarik', 'U–U tolak; paku, jarum, klip baja (Soal 22–23)'],
                 badge: 'MAGNET',
+                badgeColor: '#2563eb',
+                highlight: true
+              }
+            ]
+          }
+        },
+        {
+          chapterNumber: 4,
+          title: 'Bab 4: Peta, Bentang Alam Sidoarjo, Iklim–Cuaca, & Gas Rumah Kaca',
+          subtitle: 'Peta Topografi/Korografi & Skala Numerik, Dataran Rendah, Tropis–Subtropis, & Emisi CO2',
+          questionRange: 'Soal 24 – 30',
+          summary: 'Peta umum berskala angka, dataran rendah Sidoarjo & danau, beda cuaca vs iklim, dan aksi hijau tekan gas rumah kaca CO2.',
+          keyPoints: [
+            'Cuaca = kondisi udara singkat di area sempit; Iklim = pola cuaca tahunan wilayah luas.',
+            'Emisi CO2 berlebih picu efek rumah kaca; kurangi lewat hemat listrik, bersepeda, tanam pohon.'
+          ],
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 4: Peta, Bentang Alam, Iklim, & Gas Rumah Kaca',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Kaidah Utama', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Peta & Skala Numerik', 'Gambar Bumi datar berlegenda', 'Topografi/korografi peta umum; skala angka 1:N', 'Skala numerik 1:250.000 Sidoarjo (Soal 24–25)'],
+                badge: 'PETA',
                 badgeColor: '#2563eb'
               },
               {
-                cols: ['Peta, Iklim, & Emisi CO2', 'Skala 1:250.000; Tropis 2 musim; kurangi CO2', 'Hemat listrik, bersepeda, tanam pohon serap CO2', 'Soal 25, 28–30'],
-                badge: 'BUMI',
+                cols: ['Dataran Rendah & Danau', 'Bentang alam darat & perairan', 'Dataran rendah 0–200 mdpl; Danau terkurung darat', 'Sidoarjo dataran rendah; danau cekungan (Soal 26)'],
+                badge: 'BENTANG',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Cuaca vs Iklim Tropis', 'Udara sesaat vs pola jangka panjang', 'Tropis 2 musim; Subtropis 4 musim (semi–dingin)', 'Hujan-kemarau Indonesia; 4 musim subtropis (Soal 27–28)'],
+                badge: 'IKLIM',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Gas Rumah Kaca (CO2)', 'Emisi karbon pemanas atmosfer', 'BBM/batu bara lepas CO2; tekan pakai aksi hijau', 'Hemat listrik, bersepeda, tanam pohon (Soal 29–30)'],
+                badge: 'AKSI HIJAU',
                 badgeColor: '#16a34a',
                 highlight: true
               }
@@ -906,48 +981,40 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       keyPoints: [
         {
-          title: 'Biologi Tumbuhan & Fisika Materi/Energi',
+          title: 'Hafalan Cepat Biologi, Fisika, & Geografi Kelas 4',
           points: [
-            'Fotosintesis butuh Air + CO2 + Cahaya + Klorofil -> menghasilkan Glukosa + Oksigen.',
-            'Menyerap panas: Mencair, Menguap, Menyublim. Melepas panas: Membeku, Mengembun, Mengkristal.',
-            'Kutub magnet senama tolak-menolak; benda besi/baja tertarik kuat (magnetis).'
-          ]
-        },
-        {
-          title: 'Geografi Peta, Bentang Alam, & Iklim',
-          points: [
-            'Cuaca = singkat & sempit; Iklim = puluhan tahun & wilayah luas.',
-            'Mengurangi CO2 dilakukan dengan hemat listrik, bersepeda, dan penghijauan.'
+            'SERAP kalor: Mencair, Menguap, Menyublim | LEPAS kalor: Membeku, Mengembun, Mengkristal.',
+            'Fotosintesis daun butuh Air + CO2 + Cahaya + Klorofil menghasilkan Glukosa + Oksigen.'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Persamaan Reaksi Fotosintesis',
-          content: 'Air (H2O) + Karbon Dioksida (CO2) + Cahaya + Klorofil  ==>  Karbohidrat (Glukosa) + Oksigen (O2).'
+          label: 'Rumus Fotosintesis & Aliran Kalor',
+          content: 'H2O + CO2 + Cahaya + Klorofil -> Glukosa + O2 | Serap = Cair, Uap, Sublim | Lepas = Beku, Embun, Kristal.'
         },
         {
-          label: 'Hafalan Kalor Perubahan Wujud',
-          content: 'SERAP PANAS = Mencair, Menguap, Menyublim | LEPAS PANAS = Membeku, Mengembun, Mengkristal.'
+          label: 'Hukum Kutub Magnet & Gaya Gesek',
+          content: 'Kutub Senama (U–U) = Tolak | Tak Senama (U–S) = Tarik || Permukaan kasar / pul sepatu = Memperbesar gesek.'
         }
       ],
       mindsetTips: [
-        'Untuk menentukan perubahan wujud, perhatikan wujud AWAL dan wujud AKHIR-nya sebelum memilih nama prosesnya.',
-        'Pada soal magnet, ingat selalu: Kutub Sama = Tolak, Kutub Beda = Tarik.'
+        'Tentukan wujud AWAL dan wujud AKHIR benda sebelum memilih nama perubahan wujudnya.',
+        'Bedakan cuaca (singkat & wilayah sempit) dengan iklim (puluhan tahun & wilayah luas).'
       ],
       officialSources: [
         {
-          title: 'Buku Siswa Ilmu Pengetahuan Alam dan Sosial (IPAS) Kelas IV SD (Amalia Fitri dkk., Kemendikbudristek)',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          title: 'Buku Siswa IPAS Kelas IV SD (Amalia Fitri dkk., Kemendikbudristek)',
+          publisher: 'SIBI Kemendikdasmen',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Informasi Prakiraan Cuaca, Iklim Tropis Indonesia, & Peringatan Dini Wilayah',
-          publisher: 'Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)',
+          title: 'Informasi Cuaca, Iklim Tropis Indonesia, & Peringatan Dini',
+          publisher: 'BMKG Republik Indonesia',
           url: 'https://www.bmkg.go.id/'
         },
         {
-          title: 'Artikel Bagian Tubuh Tumbuhan & Perubahan Wujud Zat Lengkap',
+          title: 'Artikel Bagian Tubuh Tumbuhan & Perubahan Wujud Benda',
           publisher: 'Ruangguru Blog & Gramedia Literasi',
           url: 'https://www.ruangguru.com/blog/bagian-tubuh-tumbuhan-dan-fungsinya'
         }
@@ -966,163 +1033,200 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#d97706',
     blockBorder: '#92400e',
     description:
-      'Bab 1–4 Matematika Kemendikdasmen: Bilangan Cacah 0–10.000, Kelipatan–Faktor–KPK–FPB, Pecahan–Desimal–Persen, Pola Bilangan, Luas, Volume, & Sudut.',
+      'Matematika Kelas 4 Kemendikdasmen: Bilangan Cacah 0–10.000 (Komposisi–Dekomposisi), Kelipatan–Faktor–KPK–FPB, Pecahan–Desimal–Persen, Pola, Luas, Volume, & Sudut.',
     studyGuide: {
       summary:
-        'Materi Matematika Kelas 4 Semester Ganjil Kurikulum Merdeka (Buku Siswa resmi Kemendikdasmen karya Hobri dkk. serta Modul KKG Sidoarjo) mencakup 4 bab terintegrasi dengan 30 soal cerita dan tabel: Bilangan Cacah 0–10.000, Kelipatan–Faktor–KPK–FPB & Penyederhanaan Pecahan, Pecahan (termasuk penjumlahan/pengurangan penyebut sama), Desimal & Persen, hingga Pola Bilangan, Luas Persegi Panjang, Volume Liter–Mililiter, dan Jenis Sudut.',
+        'Tabel hafalan istilah asli Buku Siswa Matematika Kelas 4 Kemendikdasmen (Hobri dkk.) dirangkum 1 tarikan napas sesuai 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
           title: 'Bab 1: Bilangan Cacah sampai 10.000 & Operasi Hitung Soal Cerita',
-          subtitle: 'Definisi Cacah, Baca–Tulis Bilangan, Nilai Tempat & Dekomposisi, Urutan, & 4 Operasi Hitung',
+          subtitle: 'Himpunan Cacah, Komposisi & Dekomposisi Nilai Tempat, Urutan, & Soal Cerita + - x :',
           questionRange: 'Soal 1 – 9',
-          summary:
-            'Membedakan himpunan bilangan cacah (mulai 0: 0, 1, 2, ...), membaca dan menulis angka ribuan, menguraikan nilai tempat (ribuan, ratusan, puluhan, satuan), mengurutkan terbesar ke terkecil, serta menyelesaikan soal cerita (+, -, x, :).',
+          summary: 'Bilangan cacah mulai 0, komposisi & dekomposisi nilai tempat ribuan–satuan, membandingkan, dan soal cerita operasi hitung.',
           keyPoints: [
-            'Bilangan Cacah & Nilai Tempat (Soal 1–5): Bilangan cacah = bilangan bulat tak negatif mulai 0 (bukan negatif/pecahan). Dekomposisi 5.952 = 5.000 + 900 + 50 + 2. Bandingkan angka mulai dari nilai tempat paling kiri (ribuan -> ratusan -> puluhan -> satuan).',
-            'Soal Cerita 4 Operasi Hitung (Soal 6–9): Jumlahkan koleksi buku (485 + 368 = 853); selisih sisa buah terjual (924 - 468 = 456); perkalian wadah (14 x 6 = 84); pembagian rata banyak pohon (72 : 6 = 12).'
+            'Bilangan cacah adalah bilangan bulat tak negatif mulai 0 (bukan negatif dan bukan pecahan).',
+            'Dekomposisi mengurai bilangan per nilai tempat; bandingkan dari nilai tempat paling kiri (ribuan).'
           ],
           illustratedTable: {
-            caption: 'Tabel Nilai Tempat, Dekomposisi, & Operasi Hitung Bilangan Cacah',
-            headers: ['Komponen Bilangan', 'Aturan Pengerjaan', 'Contoh Hitungan Sesuai Soal', 'Soal'],
+            caption: 'Tabel Inti Bab 1: Bilangan Cacah, Dekomposisi, & Operasi Hitung',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Rumus / Kaidah Baku', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Nilai Tempat & Urai', 'Ribuan | Ratusan | Puluhan | Satuan', '5.952 = 5.000+900+50+2 · 9.747 (7 ratusan=700)', 'Soal 3–4'],
+                cols: ['Bilangan Cacah', 'Bilangan bulat mulai dari 0', 'Bukan negatif (-5) & bukan pecahan (1/2)', '7.018 tujuh ribu delapan belas (Soal 1–2)'],
+                badge: 'CACAH',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Komposisi & Dekomposisi', 'Susun & urai nilai tempat', 'Ribuan–ratusan–puluhan–satuan; cek dari kiri', '5.952=5000+900+50+2; 4.320 terbesar (Soal 3–5)'],
                 badge: 'DEKOMPOSISI',
-                badgeColor: '#d97706',
+                badgeColor: '#2563eb',
                 highlight: true
               },
               {
-                cols: ['Urutkan Terbesar', 'Cek ribuan -> ratusan -> puluhan -> satuan', '4.320 > 4.302 > 4.230 > 4.203', 'Soal 5'],
-                badge: 'URUTKAN',
-                badgeColor: '#2563eb'
+                cols: ['Penjumlahan & Pengurangan', 'Gabung total (+) & cari sisa (-)', 'Susun sejajar nilai tempat satuan ke ribuan', '485+368=853 buku; 924-468=456 jeruk (Soal 6–7)'],
+                badge: 'TAMBAH/KURANG',
+                badgeColor: '#059669'
               },
               {
-                cols: ['Soal Cerita + - x :', 'Gabung (+) · Sisa (-) · Kelipatan (x) · Bagi (:)', '14 x 6 = 84 butir · 72 : 6 = 12 pohon', 'Soal 6–9'],
-                badge: 'CERITA',
-                badgeColor: '#059669'
+                cols: ['Perkalian & Pembagian', 'Kelipatan wadah (x) & bagi rata (:)', 'Banyak wadah x isi = kali; Bagi sama rata = bagi', '14 x 6 = 84 butir; 72 : 6 = 12 pohon (Soal 8–9)'],
+                badge: 'KALI/BAGI',
+                badgeColor: '#dc2626'
               }
             ]
           }
         },
         {
           chapterNumber: 2,
-          title: 'Bab 2: Kelipatan, Faktor, Soal Cerita KPK & FPB, serta Sederhanakan Pecahan',
-          subtitle: 'Kelipatan Bilangan, Himpunan Faktor, KPK Jadwal Bersama, FPB Bagi Sama Banyak, & 12/28',
+          title: 'Bab 2: Kelipatan, Faktor, KPK, FPB, & Menyederhanakan Pecahan',
+          subtitle: 'Kelipatan Bilangan, Faktor Pembagi Habis, Soal Cerita KPK vs FPB, & Sederhanakan 12/28',
           questionRange: 'Soal 10 – 14',
-          summary:
-            'Menentukan kelipatan dan faktor pembagi habis suatu bilangan, membedakan soal cerita KPK ("bertemu bersama lagi setiap berapa hari") dengan soal cerita FPB ("membagi bingkisan sama banyak"), serta menyederhanakan pecahan memakai FPB.',
+          summary: 'Kelipatan & faktor bilangan, soal cerita KPK (jadwal bersama) vs FPB (bagi sama rata), serta menyederhanakan pecahan.',
           keyPoints: [
-            'Kelipatan & Faktor (Soal 10–11): 5 kelipatan pertama dari 6 = 6, 12, 18, 24, 30. Faktor dari 12 (pembagi habis) = 1, 2, 3, 4, 6, 12.',
-            'Soal Cerita KPK vs FPB (Soal 12–13): KPK (jadwal bersama: 4 hari & 6 hari -> KPK = 12 hari; 2 Nov + 12 hari = 14 Nov). FPB (dibagi sama banyak ke kotak terbanyak: FPB dari 18 & 24 = 6 kotak).',
-            'Menyederhanakan Pecahan (Soal 14): Bagi pembilang & penyebut dengan FPB-nya (12/28 dibagi FPB 4 -> 3/7).'
-          ],
-          rulesOrFormulas: [
-            {
-              label: 'Trik Bedakan Soal Cerita KPK & FPB',
-              content: 'Kata kunci KPK = "setiap berapa hari", "bersama-sama lagi", "tanggal pertemuan". Kata kunci FPB = "dibagi sama banyak", "paling banyak berapa kotak/anak".'
-            }
-          ]
-        },
-        {
-          chapterNumber: 3,
-          title: 'Bab 3: Pecahan, Penjumlahan–Pengurangan Pecahan, Desimal, & Persen',
-          subtitle: 'Bandingkan Pecahan Pembilang 1, Pecahan Senilai, Operasi Penyebut Sama, Desimal & Persen',
-          questionRange: 'Soal 15 – 23',
-          summary:
-            'Membandingkan pecahan (makin besar penyebut pada pembilang 1, nilainya makin kecil), mencari pecahan senilai, menghitung penjumlahan & pengurangan pecahan penyebut sama, serta konversi pecahan–desimal–persen (per seratus).',
-          keyPoints: [
-            'Perbandingan & Senilai (Soal 15–17): Pada pembilang 1, penyebut besar nilainya lebih kecil (1/10 < 1/8 < 1/4 < 1/2). Pecahan senilai dikali/dibagi bilangan sama (2/4 x 2/2 = 4/8; 18/42 = 3/7 < 1/2).',
-            'Penjumlahan & Pengurangan Penyebut Sama (Soal 18–19): Penyebut TETAP, hanya pembilang yang dijumlah/dikurang (3/8 + 2/8 = 5/8; 7/10 - 3/10 = 4/10).',
-            'Desimal & Persen (Soal 20–23): Penyebut 10 = 1 angka belakang koma (3/10 = 0,3). Penyebut 100 = 2 angka belakang koma & langsung jadi persen (4/100 = 0,04 = 4%; 35% = 0,35). Pada 0,35: angka 3 = persepuluhan, angka 5 = perseratusan.'
+            'KPK menjawab soal jadwal bertemu lagi ("setiap berapa hari"); FPB menjawab soal bagi sama banyak ("kotak terbanyak").',
+            'Menyederhanakan pecahan = membagi pembilang dan penyebut dengan FPB kedua bilangan.'
           ],
           illustratedTable: {
-            caption: 'Tabel Operasi Pecahan & Konversi Pecahan – Desimal – Persen',
-            headers: ['Materi Pecahan', 'Aturan Rumus', 'Contoh Hitungan Tepat', 'Soal'],
+            caption: 'Tabel Inti Bab 2: Kelipatan, Faktor, KPK, FPB, & Sederhana',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Cara Hitung & Kata Kunci', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Pembilang 1 & Senilai', 'Penyebut besar -> nilai kecil | Kali angka sama', '1/10 < 1/8 < 1/4 < 1/2 · 2/4 = 4/8', 'Soal 16–17'],
-                badge: 'BANDINGKAN',
+                cols: ['Kelipatan & Faktor', 'Hasil kali asli vs pembagi habis', 'Kelipatan x1,x2,x3..; Faktor bagi habis tanpa sisa', 'Kelipatan 6: 6,12,18..; Faktor 12: 1..12 (Soal 10–11)'],
+                badge: 'FAKTOR',
                 badgeColor: '#2563eb'
               },
               {
-                cols: ['+ dan - Penyebut Sama', 'Jumlah/kurangi pembilang, penyebut TETAP', '3/8 + 2/8 = 5/8 · 7/10 - 3/10 = 4/10', 'Soal 18–19'],
+                cols: ['Soal Cerita KPK', 'Kelipatan Persekutuan Terkecil', 'Kata kunci: "setiap ... hari", "bersama lagi"', 'KPK 4 & 6 = 12 hari -> 2+12 = 14 Nov (Soal 12)'],
+                badge: 'JADWAL KPK',
+                badgeColor: '#d97706',
+                highlight: true
+              },
+              {
+                cols: ['Soal Cerita FPB', 'Faktor Persekutuan Terbesar', 'Kata kunci: "dibagi sama banyak", "paling banyak"', 'FPB 18 & 24 = 6 kotak bingkisan (Soal 13)'],
+                badge: 'BAGI FPB',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Pecahan Sederhana', 'Bentuk paling kecil pecahan', 'Bagi pembilang & penyebut dengan FPB-nya', '12/28 dibagi FPB 4 -> 3/7 (Soal 14)'],
+                badge: 'SEDERHANA',
+                badgeColor: '#7c3aed'
+              }
+            ]
+          }
+        },
+        {
+          chapterNumber: 3,
+          title: 'Bab 3: Pecahan, Operasi Penyebut Sama, Desimal, & Persen',
+          subtitle: 'Pembilang Satu, Pecahan Senilai, + dan - Penyebut Sama, Persepuluhan/Perseratusan, & Persen',
+          questionRange: 'Soal 15 – 23',
+          summary: 'Pecahan pembilang 1 & senilai, penjumlahan/pengurangan penyebut sama, serta konversi desimal per 10/100 dan persen (%).',
+          keyPoints: [
+            'Pada operasi + dan - pecahan berpenyebut sama: penyebut TETAP, hanya pembilang yang dihitung.',
+            'Per 10 = 1 angka belakang koma (3/10 = 0,3); Per 100 = 2 angka = persen (4/100 = 0,04 = 4%).'
+          ],
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 3: Pecahan Senilai, Operasi, Desimal, & Persen',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Rumus / Aturan Baku', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Pembilang 1 & Senilai', 'Urut pembilang 1 & nilai sama', 'Penyebut makin besar = nilai makin kecil; kali sama', '1/10 < 1/8 < 1/4 < 1/2; 2/4=4/8 (Soal 15–17)'],
+                badge: 'SENILAI',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['+ dan - Penyebut Sama', 'Operasi pecahan penyebut sama', 'Jumlah/kurangi pembilang saja, penyebut TETAP', '3/8 + 2/8 = 5/8; 7/10 - 3/10 = 4/10 (Soal 18–19)'],
                 badge: 'OPERASI',
                 badgeColor: '#059669',
                 highlight: true
               },
               {
-                cols: ['Desimal <-> Persen', 'Per 10 = 0,x | Per 100 = 0,xx = xx%', '3/10 = 0,3 · 4/100 = 0,04 = 4% · 35% = 0,35', 'Soal 20–23'],
-                badge: 'KONVERSI',
+                cols: ['Desimal Per 10/100', 'Pecahan berkoma per 10 & 100', '1 angka koma = /10; 2 angka koma = /100', '3/10 = 0,3; 0,35 (3=/10, 5=/100) (Soal 20–21)'],
+                badge: 'DESIMAL',
                 badgeColor: '#d97706'
+              },
+              {
+                cols: ['Persen (%)', 'Bentuk pecahan perseratus', 'x/100 = x% = 0,0x atau 0,xx', '4/100 = 0,04 = 4%; 35% = 0,35 (Soal 22–23)'],
+                badge: 'PERSEN',
+                badgeColor: '#dc2626'
               }
             ]
           }
         },
         {
           chapterNumber: 4,
-          title: 'Bab 4: Pola Bilangan, Pengukuran Luas & Volume, serta Jenis Sudut',
-          subtitle: 'Pola Membesar & Mengecil, Luas Persegi Panjang (cm²), Liter ke Mililiter, & Sudut Jam',
+          title: 'Bab 4: Pola Gambar & Bilangan, Luas, Volume, serta Jenis Sudut',
+          subtitle: 'Pola Membesar & Mengecil, Luas Persegi Panjang (cm²), Liter ke mL, & Sudut Siku-siku 90°',
           questionRange: 'Soal 24 – 30',
-          summary:
-            'Menentukan selisih tetap pada pola gambar dan bilangan membesar maupun mengecil, menghitung luas persegi panjang (p x l), mengonversi satuan volume liter ke mililiter (1 L = 1.000 mL), serta menentukan jenis sudut lancip, siku-siku (90°), dan tumpul.',
+          summary: 'Pola gambar/bilangan membesar & mengecil, luas satuan baku cm², volume liter–mililiter, dan sudut lancip/siku-siku/tumpul.',
           keyPoints: [
-            'Pola Bilangan Membesar & Mengecil (Soal 24–27): Hitung selisih antar-suku berurutan lalu ulangi sampai suku yang ditanya (pola +3: 3, 6, 9, 12, 15, 18; ganjil ke-10 = 19; kursi +8; tomat -9: 73.. -> 28).',
-            'Pengukuran Luas & Volume (Soal 28–29): Luas persegi panjang = panjang x lebar (12 cm x 8 cm = 96 cm²). Volume cair: 1 liter = 1.000 mL (2 L + 500 mL = 2.500 mL).',
-            'Jenis Sudut (Soal 30): Lancip (< 90°), Siku-siku (= tepat 90°, misalnya jarum jam pukul 03.00 atau 09.00), Tumpul (> 90° dan < 180°).'
+            'Luas persegi panjang = panjang x lebar (cm²); Volume cairan: 1 Liter = 1.000 mililiter (mL).',
+            'Sudut lancip (<90°), sudut siku-siku (=90° pada pukul 03.00), sudut tumpul (>90°).'
           ],
-          rulesOrFormulas: [
-            {
-              label: 'Rumus Luas, Volume, & Sudut (Soal 28–30)',
-              content: 'Luas = p x l (cm²) | 1 Liter = 1.000 mL | Sudut Siku-siku = 90° (jam 03.00).'
-            }
-          ]
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 4: Pola Bilangan, Luas–Volume, & Jenis Sudut',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Rumus / Aturan Baku', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Pola Membesar', 'Barisan gambar/angka tambah tetap', 'Cari selisih (+) antar-suku berurutan lalu ulangi', '3..(+3)->18; ganjil ke-10=19; +8->76 (Soal 24–26)'],
+                badge: 'POLA +',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Pola Mengecil', 'Barisan angka berkurang tetap', 'Cari selisih (-) suku ke-1 dikurangi ke-2', '73, 64, 55 (-9)... suku ke-6 = 28 (Soal 27)'],
+                badge: 'POLA -',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Luas (cm²) & Volume', 'Ukuran bidang & isi zat cair', 'Luas = p x l; 1 Liter = 1.000 mililiter (mL)', '12x8 = 96 cm²; 2 L+500 mL = 2.500 mL (Soal 28–29)'],
+                badge: 'UKUR',
+                badgeColor: '#2563eb',
+                highlight: true
+              },
+              {
+                cols: ['Sudut Lancip/Siku/Tumpul', 'Besar bukaan dua sinar garis', 'Lancip <90°; Siku-siku =90°; Tumpul >90°', 'Jarum jam pukul 03.00 = siku-siku 90° (Soal 30)'],
+                badge: 'SUDUT',
+                badgeColor: '#dc2626'
+              }
+            ]
+          }
         }
       ],
       keyPoints: [
         {
-          title: 'Bilangan Cacah, KPK–FPB, & Pecahan',
+          title: 'Ringkasan Rumus Hitung Kelas 4',
           points: [
-            'KPK untuk soal jadwal bertemu lagi; FPB untuk soal pembagian rata kotak terbanyak.',
-            'Penjumlahan/pengurangan pecahan penyebut sama: penyebut tetap, pembilang dijumlah/dikurang.',
-            'Desimal 1 angka di belakang koma = per 10; 2 angka di belakang koma = per 100 = persen.'
-          ]
-        },
-        {
-          title: 'Pola, Luas, Volume, & Sudut',
-          points: [
-            'Luas persegi panjang = panjang x lebar (cm²); 1 liter = 1.000 mililiter.',
-            'Sudut 90° (seperti pukul 03.00) disebut sudut siku-siku.'
+            'KPK = jadwal bersama lagi | FPB = dibagi sama banyak kotak terbanyak.',
+            '4/100 = 0,04 = 4% | Luas = p x l (cm²) | 1 Liter = 1.000 mL | Siku-siku = 90°.'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Rumus Cepat Desimal & Persen',
-          content: 'a/10 = 0,a | ab/100 = 0,ab = ab% | Contoh: 4/100 = 0,04 = 4%, 35/100 = 0,35 = 35%.'
+          label: 'Rumus Desimal, Persen, Luas, & Volume',
+          content: 'a/10=0,a · ab/100=0,ab=ab% | Luas = p x l (cm²) | 1 Liter = 1.000 mL | Siku-siku = 90°.'
         },
         {
-          label: 'Tangga Satuan Volume & Pola',
-          content: '1 L = 1.000 mL | Cari selisih suku ke-2 dikurangi suku ke-1 untuk meneruskan pola.'
+          label: 'Kata Kunci Soal Cerita KPK vs FPB',
+          content: 'KPK = "setiap berapa hari / tanggal bertemu" | FPB = "dibagi sama banyak / kotak terbanyak".'
         }
       ],
       mindsetTips: [
-        'Hati-hati menulis nilai 4/100 menjadi desimal: karena perseratusan harus 2 angka di belakang koma (0,04), bukan 0,4!',
-        'Selalu baca satuan akhir pertanyaan pada soal volume (liter atau ml) dan luas (cm²).'
+        'Hati-hati pada 4/100: tulis 0,04 (dua angka di belakang koma), bukan 0,4!',
+        'Cek satuan akhir pertanyaan sebelum memilih jawaban: cm², liter, atau ml.'
       ],
       officialSources: [
         {
-          title: 'Buku Siswa Matematika untuk SD/MI Kelas IV (Hobri, Susanto, dkk., Kemendikbudristek)',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          title: 'Buku Siswa Matematika Kelas IV SD (Hobri, Susanto, dkk., Kemendikbudristek)',
+          publisher: 'SIBI Kemendikdasmen',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Materi Bilangan Cacah, Pecahan, Desimal, & Persen SD',
+          title: 'Materi Bilangan Pecahan, Desimal, & Persen SD',
           publisher: 'Ruangguru Blog Edukasi',
           url: 'https://www.ruangguru.com/blog/bilangan-pecahan'
         },
         {
-          title: 'Cara Menentukan FPB, KPK, dan Penerapannya pada Soal Cerita',
+          title: 'Cara Menentukan KPK dan FPB pada Soal Cerita',
           publisher: 'Ruangguru Blog Edukasi',
           url: 'https://www.ruangguru.com/blog/mengenal-fpb-dan-kpk'
         }
@@ -1141,52 +1245,75 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#0d9488',
     blockBorder: '#115e59',
     description:
-      'Bab 1–5 PAI Kemendikdasmen: Q.S. Al-Hujurat/49:13 & Hadis Keragaman, 5 Asmaulhusna, Toleransi & Birrul Walidain, Usia Balig, serta Hijrah ke Madinah & Piagam Madinah.',
+      'PAI Kelas 4 Kemendikdasmen (Ahmad Faozan) Bab 1–5: Q.S. Al-Hujurat/49:13, 5 Asmaulhusna, Tasamuh & Birrul Walidain, Mukallaf Balig, & Hijrah Piagam Madinah.',
     studyGuide: {
       summary:
-        'Materi PAI dan Budi Pekerti Kelas 4 Semester Ganjil Kurikulum Merdeka (Buku Siswa resmi Kemendikdasmen karya Ahmad Faozan & Jamaluddin) meliputi seluruh 5 bab sesuai 30 soal: Q.S. Al-Hujurat/49:13 & Tajwid + Hadis Haji Wada’, 5 Asmaulhusna, Toleransi ("Lakum diinukum wa liya diin") & Birrul Walidain, Usia Balig & Mandi Wajib, serta Kisah Hijrah ke Madinah, Gua Tsur, Masjid Quba, Muhajirin–Ansar, & Piagam Madinah.',
+        'Tabel hafalan istilah asli Buku Siswa PAI Kelas 4 (Ahmad Faozan & Jamaluddin) disusun 1 tarikan napas meliputi 5 bab dan 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
           title: 'Bab 1: Mari Mengaji Q.S. Al-Hujurat/49:13 & Hadis Keragaman',
-          subtitle: 'Arti "Al-Hujurat", Makna lita’aarafuu & atqaakum, Tajwid, serta Hadis Haji Wada’',
+          subtitle: 'Arti Al-Hujurat, Lita’aarafuu & Atqaakum, Tajwid Ayat, serta Hadis Khotbah Haji Wada’',
           questionRange: 'Soal 1 – 5',
-          summary:
-            'Memahami isi kandungan Q.S. Al-Hujurat/49:13 (surah ke-49 yang berarti "kamar-kamar") tentang manusia bersuku-suku agar saling mengenal (lita’aarafuu), kemuliaan diukur dari ketakwaan (atqaakum), tajwid ayatnya, serta Hadis riwayat Ahmad.',
+          summary: 'Kandungan Q.S. Al-Hujurat/49:13 (saling mengenal & kemuliaan takwa), hukum tajwid ayat, dan Hadis Khotbah Haji Wada’.',
           keyPoints: [
-            'Makna & Kandungan Q.S. Al-Hujurat/49:13 (Soal 1–3, 5): "Al-Hujurat" = kamar-kamar (kamar kediaman istri Nabi). "Lita’aarafuu" = supaya kalian saling mengenal & hidup rukun. Manusia paling mulia = paling bertakwa ("atqaakum"), selaras Hadis Haji Wada’ (HR. Ahmad): tidak ada keunggulan Arab atas Ajam kecuali takwa.',
-            'Hukum Tajwid Ayat (Soal 4): Tanwin bertemu wawu pada "syu’uubaw wa" = Idgham Bighunnah; mad alif bertemu hamzah satu kata pada "qabaa’ila" = Mad Wajib Muttasil.'
+            'Al-Hujurat = "kamar-kamar" (surah ke-49, 18 ayat); lita’aarafuu = saling mengenal; atqaakum = paling bertakwa.',
+            'Hadis Haji Wada’ (HR. Ahmad): tidak ada keunggulan bangsa Arab atas bukan Arab (Ajam) kecuali takwa.'
           ],
-          mindsetTip: 'Hafalkan dua kata kunci penting Q.S. Al-Hujurat/49:13: lita’aarafuu (saling mengenal) dan atqaakum (paling bertakwa).'
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 1: Q.S. Al-Hujurat/49:13, Tajwid, & Hadis',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Kandungan / Kaidah Pokok', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Surah Al-Hujurat', 'Surah ke-49 (18 ayat Madinah)', 'Secara bahasa artinya "kamar-kamar"', 'Kamar kediaman istri Nabi (Soal 1)'],
+                badge: 'SURAH',
+                badgeColor: '#0d9488'
+              },
+              {
+                cols: ['lita’aarafuu & atqaakum', 'Inti pesan ayat ke-13', 'Bersuku-suku agar saling kenal; mulia sebab takwa', 'Rukun beda suku di Sidoarjo (Soal 2–3)'],
+                badge: 'MAKNA',
+                badgeColor: '#059669',
+                highlight: true
+              },
+              {
+                cols: ['Tajwid & Haji Wada’', 'Hukum bacaan & hadis Nabi', 'syu’uubaw wa (Bighunnah); qabaa’ila (Wajib Muttasil)', 'Arab = Ajam kecuali takwa (Soal 4–5)'],
+                badge: 'TAJWID/HR',
+                badgeColor: '#2563eb'
+              }
+            ]
+          }
         },
         {
           chapterNumber: 2,
           title: 'Bab 2: Teladan Mulia 5 Asmaulhusna',
-          subtitle: 'Arti Bahasa & Keteladanan Nyata Al-Malik, Al-’Aziz, Al-Quddus, As-Salam, dan Al-Mu’min',
+          subtitle: 'Arti Bahasa & Keteladanan Al-Malik, Al-’Aziz, Al-Quddus, As-Salam, & Al-Mu’min',
           questionRange: 'Soal 6 – 10',
-          summary:
-            'Memahami makna lima Asmaulhusna dalam buku Ahmad Faozan serta menerapkannya dalam sikap sehari-hari di rumah maupun sekolah.',
+          summary: 'Makna lima Asmaulhusna pilihan kelas 4 beserta cara meneladaninya dalam akhlak sehari-hari.',
           keyPoints: [
-            'Al-Malik & Al-’Aziz (Soal 6–7): Al-Malik = Maharaja/Penguasa Alam Mutlak; Al-’Aziz = Mahamulia & Mahaperkasa (meneladaninya dengan menjaga harga diri/kehormatan dan teguh menghadapi cobaan).',
-            'Al-Quddus, As-Salam, & Al-Mu’min (Soal 8–10): Al-Quddus = Mahasuci (jaga kebersihan lahir batin/berwudu & jauhi iri); As-Salam = Maha Pemberi Damai (mendamaikan teman berselisih); Al-Mu’min = Maha Pemberi Rasa Aman (tidak mengganggu dan jujur jaga titipan).'
+            'Al-Malik (Maharaja), Al-’Aziz (Mahamulia/Perkasa), Al-Quddus (Mahasuci), As-Salam (Damai), Al-Mu’min (Aman).'
           ],
           illustratedTable: {
-            caption: 'Tabel Lima Asmaulhusna Kelas 4 & Teladannya',
-            headers: ['Asmaulhusna', 'Arti Singkat', 'Wujud Sikap Siswa', 'Soal'],
+            caption: 'Tabel Inti Bab 2: Lima Asmaulhusna Kelas 4 & Teladannya',
+            headers: ['Istilah Asli Buku', 'Arti Bahasa', 'Ciri Keteladanan Harian', 'Contoh Sikap & Soal'],
             rows: [
               {
-                cols: ['Al-Malik & Al-’Aziz', 'Maharaja · Mahamulia/Perkasa', 'Rendah hati, jaga kehormatan diri, taat aturan', 'Soal 6–7'],
-                badge: 'KUASA/MULIA',
-                badgeColor: '#0d9488',
+                cols: ['Al-Malik', 'Maharaja Penguasa Alam', 'Kekuasaan Allah mutlak kekal atas alam', 'Tidak sombong & taat aturan (Soal 6)'],
+                badge: 'MAHARAJA',
+                badgeColor: '#0d9488'
+              },
+              {
+                cols: ['Al-’Aziz', 'Mahamulia dan Mahaperkasa', 'Jaga harga diri & tegar hadapi ujian', 'Tidak membalas hinaan (Soal 7)'],
+                badge: 'MULIA',
+                badgeColor: '#d97706',
                 highlight: true
               },
               {
-                cols: ['Al-Quddus', 'Mahasuci dari segala cela', 'Berwudu, baju bersih, bersihkan hati dari iri dengki', 'Soal 8'],
+                cols: ['Al-Quddus', 'Mahasuci dari segala cela', 'Jaga kesucian badan (lahir) & hati (batin)', 'Berwudu & jauhi iri dengki (Soal 8)'],
                 badge: 'SUCI',
                 badgeColor: '#059669'
               },
               {
-                cols: ['As-Salam & Al-Mu’min', 'Pemberi Damai · Pemberi Aman', 'Melerai teman bertengkar & jaga rasa aman teman', 'Soal 9–10'],
+                cols: ['As-Salam & Al-Mu’min', 'Pemberi Damai & Rasa Aman', 'Tebar kedamaian & lindungi teman dari gangguan', 'Melerai pertengkaran & jaga titipan (Soal 9–10)'],
                 badge: 'DAMAI/AMAN',
                 badgeColor: '#2563eb'
               }
@@ -1195,45 +1322,69 @@ export const SUBJECTS: SubjectConfig[] = [
         },
         {
           chapterNumber: 3,
-          title: 'Bab 3: Indahnya Saling Menghargai, Toleransi, & Birrul Walidain',
-          subtitle: 'Toleransi "Lakum diinukum wa liya diin", Arti Akhlak (Khuluqun), Hormat Orang Tua & Saudara',
+          title: 'Bab 3: Indahnya Saling Menghargai (Tasamuh) & Birrul Walidain',
+          subtitle: 'Sunnatullah Keragaman, "Lakum diinukum wa liya diin", Khuluqun, & Hormat Orang Tua',
           questionRange: 'Soal 11 – 15',
-          summary:
-            'Menerapkan batas toleransi antarumat beragama sesuai Q.S. Al-Kafirun:6, memahami arti khuluqun, berbakti kepada orang tua (Birrul Walidain & larangan kata "ah" Q.S. Al-Isra:23), serta saling menghormati dalam keluarga.',
+          summary: 'Keragaman sunnatullah dan tasamuh (Q.S. Al-Kafirun:6), arti akhlak (khuluqun), Birrul Walidain, serta adab bersaudara.',
           keyPoints: [
-            'Toleransi Keragaman & Akhlak (Soal 11–12): "Lakum diinukum wa liya diin" = bagimu agamamu, bagiku agamaku (bekerja sama bakti sosial, namun tidak mencampur ibadah). Akhlak dari "khuluqun" = budi pekerti/perangai.',
-            'Birrul Walidain & Adab Saudara (Soal 13–15): Ridha Allah tergantung ridha orang tua (HR. Tirmidzi). Q.S. Al-Isra:23 melarang berkata "ah" atau menyakiti hati orang tua. Yang muda hormat kepada kakak; kakak menyayangi adik.'
-          ]
+            'Keragaman adalah Sunnatullah; tasamuh (toleransi) = saling bantu sosial tanpa mencampur ibadah.',
+            'Ridha Allah tergantung ridha orang tua (HR. Tirmidzi); Q.S. Al-Isra:23 melarang berkata "ah" (uff).'
+          ],
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 3: Tasamuh Keragaman & Birrul Walidain',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Dalil / Kaidah Kunci', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Tasamuh & Khuluqun', 'Toleransi & tabiat/budi pekerti', 'Q.S. Al-Kafirun:6 "Lakum diinukum wa liya diin"', 'Kerja bakti tanpa campur ibadah (Soal 11–12)'],
+                badge: 'TASAMUH',
+                badgeColor: '#059669',
+                highlight: true
+              },
+              {
+                cols: ['Birrul Walidain', 'Berbakti pada ibu dan ayah', 'Ridha Allah ikut orang tua; larang kata "ah" (uff)', 'Dengar nasihat, bantu & doakan (Soal 13–14)'],
+                badge: 'ORANG TUA',
+                badgeColor: '#dc2626'
+              },
+              {
+                cols: ['Adab Bersaudara', 'Kasih sayang kakak dan adik', 'Yang muda hormat tua, yang tua menyayangi', 'Kakak menjaga adik penuh kasih (Soal 15)'],
+                badge: 'KELUARGA',
+                badgeColor: '#2563eb'
+              }
+            ]
+          }
         },
         {
           chapterNumber: 4,
-          title: 'Bab 4 & 5: Menyambut Usia Balig & Kisah Hijrah Nabi ke Madinah',
-          subtitle: 'Mukallaf, Tanda Fikih vs Pubertas, Mandi Wajib & Aurat, Gua Tsur, Quba, Muhajirin–Ansar, Piagam Madinah',
+          title: 'Bab 4 & 5: Menyambut Usia Balig & Kisah Hijrah ke Madinah',
+          subtitle: 'Mukallaf, Ihtilam/Haid/15 Th Hijriah, Mandi Janabah, Aurat, Gua Tsur, Quba, & Piagam Madinah',
           questionRange: 'Soal 16 – 30',
-          summary:
-            'Memahami kewajiban mukallaf saat memasuki usia balig (tanda fikih vs biologi, mandi wajib, batas aurat), serta peristiwa hijrah 622 M (Ali, Abu Bakar & Asma’ di Gua Tsur, Amir bin Fuhairah, Masjid Quba, Aus–Khazraj, Muhajirin–Ansar, dan Piagam Madinah).',
+          summary: 'Kewajiban mukallaf usia balig (fikih vs pubertas biologis) serta hijrah ke Madinah 622 M hingga Piagam Madinah.',
           keyPoints: [
-            'Usia Balig & Mukallaf (Soal 16–21): Mukallaf = muslim dewasa berakal yang wajib salat, puasa, menutup aurat. Tanda fikih: laki-laki ihtilam (mimpi basah), perempuan haid, atau genap 15 tahun Hijriah. Pubertas biologis laki-laki: tumbuh jakun & suara berat. Hadats besar wajib mandi wajib (junub). Aurat laki-laki: pusar–lutut; perempuan: seluruh tubuh kecuali wajah & telapak tangan.',
-            'Peristiwa Hijrah & Tokoh di Gua Tsur (Soal 22–24, 28): Hijrah 622 M karena tekanan Quraisy & Baiat ’Aqabah. Ali bin Abi Thalib tidur di ranjang Nabi; Abu Bakar menemani di Gua Tsur 3 malam; Asma’ binti Abu Bakar (Dzatin Nithaqain) antar bekal; Amir bin Fuhairah menggembala kambing menghapus jejak.',
-            'Masjid Quba, Persaudaraan, & Piagam Madinah (Soal 25–27, 29–30): Nabi membangun Masjid Quba (masjid pertama atas dasar takwa), mendamaikan suku Aus & Khazraj menjadi Kaum Ansar yang menyambut Kaum Muhajirin, dan menyusun Piagam Madinah (Shahifah Madinah) mempersatukan penduduk majemuk. Teladan siswa: hijrah dari malas menuju rajin & disiplin.'
+            'Tanda balig fikih: ihtilam, haid, atau genap 15 tahun Hijriah; hadats besar disucikan dengan mandi wajib (janabah).',
+            'Masjid Quba = masjid pertama; Suku Aus & Khazraj (Ansar) sambut Muhajirin lalu bersatu dalam Piagam Madinah.'
           ],
           illustratedTable: {
-            caption: 'Tabel Tanda Balig & Tokoh Hijrah Nabi ke Madinah',
-            headers: ['Materi Bab 4–5', 'Fakta Kunci / Istilah', 'Keterangan Tepat', 'Soal'],
+            caption: 'Tabel Inti Bab 4–5: Usia Balig & Hijrah Nabi ke Madinah',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Tanda / Fakta Sejarah', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Tanda Balig (Fikih)', 'Ihtilam · Haid · 15 Th Hijriah', 'Diikuti mandi wajib jika hadats besar & tutup aurat', 'Soal 17, 19–20'],
+                cols: ['Mukallaf & Tanda Balig', 'Muslim dewasa wajib syariat', 'Fikih: ihtilam, haid, 15 th H; Biologi: jakun/suara', 'Salat, puasa, tutup aurat (Soal 16–18, 21)'],
                 badge: 'BALIG',
                 badgeColor: '#0d9488'
               },
               {
-                cols: ['Gua Tsur & Makkah', 'Ali · Abu Bakar · Asma’ · Amir', 'Ali ganti tidur · Asma’ antar bekal · Amir hapus jejak', 'Soal 23–24, 28'],
+                cols: ['Mandi Janabah & Aurat', 'Mandi wajib & batas aurat', 'Laki pusar–lutut; Perempuan kecuali wajah/tapak', 'Mandi wajib usai ihtilam/haid (Soal 19–20)'],
+                badge: 'FIKIH',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Gua Tsur & Tokoh (622 M)', 'Perjalanan hijrah ke Yatsrib', 'Ali selimut Hadramaut; Abu Bakar; Asma’; Amir', 'Asma’ Dzatin Nithaqain; Amir gembala (Soal 22–24, 28)'],
                 badge: 'HIJRAH',
                 badgeColor: '#d97706',
                 highlight: true
               },
               {
-                cols: ['Di Madinah (Yatsrib)', 'Masjid Quba · Ansar · Piagam Madinah', 'Aus & Khazraj bersatu; Piagam Madinah jaga harmoni', 'Soal 25–27, 29'],
+                cols: ['Masjid Quba & Shahifah', 'Masjid & Piagam Madinah', 'Quba pertama; Aus & Khazraj (Ansar) + Muhajirin', 'Piagam Madinah (Shahifah); rajin (Soal 25–27, 29–30)'],
                 badge: 'MADINAH',
                 badgeColor: '#059669'
               }
@@ -1243,48 +1394,41 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       keyPoints: [
         {
-          title: 'Al-Qur’an, Asmaulhusna, & Akhlak Mulia',
+          title: 'Hafalan Inti Fikih Balig & Sirah Hijrah',
           points: [
-            'Q.S. Al-Hujurat:13 = saling mengenal (lita’aarafuu), kemuliaan diukur dari ketakwaan (atqaakum).',
-            'Toleransi = saling menghormati kerja sosial, tidak mencampur ibadah ("Lakum diinukum wa liya diin").'
-          ]
-        },
-        {
-          title: 'Fikih Usia Balig & Sirah Hijrah Madinah',
-          points: [
-            '3 tanda balig fikih: mimpi basah (laki-laki), haid (perempuan), atau usia sempurna 15 tahun Hijriah.',
-            'Muhajirin = pendatang dari Makkah; Ansar = penduduk Madinah (suku Aus & Khazraj) penolong; Piagam Madinah = perjanjian persatuan.'
+            '3 tanda balig fikih: ihtilam (mimpi basah), haid, atau usia 15 tahun Hijriah.',
+            'Muhajirin (pendatang Makkah) & Ansar (Aus–Khazraj Madinah) disatukan lewat Piagam Madinah.'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Batas Aurat Mukallaf',
-          content: 'Laki-laki: antara pusar sampai lutut | Perempuan: seluruh tubuh kecuali wajah dan kedua telapak tangan.'
+          label: 'Batas Aurat & Tanda Balig',
+          content: 'Aurat Laki-laki = Pusar–Lutut | Perempuan = Seluruh tubuh kecuali wajah & telapak tangan | Hadats besar = Mandi wajib.'
         },
         {
-          label: '5 Asmaulhusna Kelas 4',
-          content: 'Al-Malik (Maharaja), Al-’Aziz (Mahamulia), Al-Quddus (Mahasuci), As-Salam (Pemberi Damai), Al-Mu’min (Pemberi Aman).'
+          label: 'Tokoh Hijrah 622 M',
+          content: 'Ali (ganti tidur) · Abu Bakar (Gua Tsur) · Asma’ (Dzatin Nithaqain) · Amir bin Fuhairah · Masjid Quba (masjid pertama).'
         }
       ],
       mindsetTips: [
-        'Bedakan tanda BALIG secara FIKIH (mimpi basah, haid, 15 tahun Hijriah) dengan tanda PUBERTAS BIOLOGIS (tumbuh jakun, suara berat, pinggul melebar).',
-        'Masjid pertama saat hijrah adalah Masjid Quba di Desa Quba sebelum masuk pusat Kota Madinah.'
+        'Bedakan tanda BALIG FIKIH (ihtilam, haid, 15 th Hijriah) dari PUBERTAS BIOLOGIS (jakun, suara berat, pinggul).',
+        'Masjid pertama yang dibangun Nabi saat hijrah adalah Masjid Quba di Desa Quba.'
       ],
       officialSources: [
         {
-          title: 'Buku Siswa Pendidikan Agama Islam dan Budi Pekerti Kelas IV SD (Ahmad Faozan & Jamaluddin, Kemendikbudristek)',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          title: 'Buku Siswa PAI dan Budi Pekerti Kelas IV SD (Ahmad Faozan & Jamaluddin)',
+          publisher: 'SIBI Kemendikdasmen',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Terjemah & Tafsir Ringkas Q.S. Al-Hujurat/49:13 & Al-Kafirun',
-          publisher: 'Lajnah Pentashihan Mushaf Al-Qur’an Kemenag RI',
+          title: 'Al-Qur’an & Terjemah Resmi Q.S. Al-Hujurat:13 & Al-Kafirun:6',
+          publisher: 'Kementerian Agama RI',
           url: 'https://quran.kemenag.go.id/'
         },
         {
-          title: 'Artikel Arti Asmaulhusna & Keteladanan Akhlak Terpuji',
-          publisher: 'Ruangguru Blog & Gramedia Literasi',
+          title: 'Artikel Arti Asmaulhusna & Keteladanan Akhlak',
+          publisher: 'Ruangguru Blog Edukasi',
           url: 'https://www.ruangguru.com/blog/arti-asmaul-husna'
         }
       ]
@@ -1302,40 +1446,44 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#e11d48',
     blockBorder: '#9f1239',
     description:
-      'Bab 1–3 PJOK Kemendikdasmen: Pola Gerak Dasar & Renang Meluncur, 5 Kategori Permainan, Senam Irama & Lantai, Pencak Silat, Kebugaran Jasmani, & PHBS.',
+      'PJOK Kelas 4 Kemendikdasmen: Gerak Dasar & Streamline Renang, 4 Kategori Permainan, Senam Irama & Lantai Matras, Pencak Silat, Kebugaran, & PHBS.',
     studyGuide: {
       summary:
-        'Materi PJOK Kelas 4 Semester Ganjil Kurikulum Merdeka (Buku Panduan Guru Kemendikdasmen karya Muhajir & Agus Gunawan serta Modul KKG Sidoarjo) mencakup Pola Gerak Dasar (Lokomotor, Nonlokomotor, Manipulatif) & Renang Meluncur, Klasifikasi Permainan Invasi/Net/Lapangan/Target, Senam Irama & Lantai (Sikap Lilin, Kapal Terbang, Guling Depan, Handstand), Pencak Silat, Kebugaran Jasmani, dan PHBS.',
+        'Tabel hafalan istilah asli Buku Panduan Guru PJOK Kelas 4 Kemendikdasmen (Muhajir & Agus Gunawan) disusun ringkas 1 tarikan napas sesuai 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
           title: 'Bab 1: Pola Gerak Dasar (Lokomotor, Nonlokomotor, Manipulatif) & Aktivitas Air',
-          subtitle: 'Jalan vs Lari, Pendaratan Aman, Permainan Bentengan, Kontrol Bola, & Meluncur Streamline',
+          subtitle: 'Fase Melayang Lari vs Jalan, Mendarat Mengeper, Bentengan, Kontrol Bola, & Meluncur Streamline',
           questionRange: 'Soal 1 – 9',
-          summary:
-            'Membedakan gerak lokomotor (berpindah tempat), nonlokomotor (diam di tempat), dan manipulatif (memakai bola/alat), teknik mendarat aman mencegah cedera, menghentikan bola dengan kaki dalam, serta posisi meluncur streamline di kolam.',
+          summary: 'Membedakan pola gerak lokomotor, nonlokomotor, manipulatif, teknik mendarat aman, kontrol bola, dan meluncur streamline.',
           keyPoints: [
-            'Lokomotor vs Nonlokomotor (Soal 1–6): Lokomotor berpindah tempat (lari estafet, zig-zag bentengan). Beda jalan vs lari: jalan selalu ada 1 kaki menumpu di tanah, lari ada fase kedua kaki melayang. Mendarat aman = ujung kaki dengan lutut mengeper. Nonlokomotor (diam di tempat) = memutar bahu & meliuk pinggang untuk kelenturan.',
-            'Manipulatif & Renang Meluncur (Soal 7–9): Manipulatif melibatkan objek luar tubuh (melempar, menangkap, menghentikan bola datar pakai kaki bagian dalam/telapak). Renang meluncur (streamline): tolak dinding, dua lengan lurus apit telinga, wajah hadap dasar, badan sejajar air.'
+            'Jalan selalu ada 1 kaki di tanah; Lari ada fase kedua kaki melayang; Mendarat ujung kaki & lutut mengeper.',
+            'Meluncur (gliding) streamline: kedua lengan lurus apit telinga dengan badan sejajar permukaan air.'
           ],
           illustratedTable: {
-            caption: 'Tabel Tiga Pola Gerak Dasar & Teknik Dasar PJOK',
-            headers: ['Pola Gerak / Aktivitas', 'Ciri Utama', 'Contoh Sesuai Soal', 'Soal'],
+            caption: 'Tabel Inti Bab 1: Pola Gerak Dasar & Aktivitas Air',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri & Teknik Aman', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Lokomotor', 'Berpindah tempat dari titik ke titik', 'Lari estafet · Bentengan zig-zag · Lompat mendarat mengeper', 'Soal 1–4'],
+                cols: ['Gerak Lokomotor', 'Gerak berpindah posisi tubuh', 'Jalan (1 tumpu) vs Lari (ada melayang); mengeper', 'Estafet, lompat, zig-zag Bentengan (Soal 1–4)'],
                 badge: 'PINDAH',
                 badgeColor: '#e11d48',
                 highlight: true
               },
               {
-                cols: ['Nonlokomotor', 'Menggerakkan sendi tanpa pindah tempat', 'Putar bahu · Liuk pinggang latih kelenturan punggung', 'Soal 5–6'],
+                cols: ['Gerak Nonlokomotor', 'Gerak sendi tetap di tempat', 'Tanpa berpindah posisi; latih kelenturan punggung', 'Putar bahu & meliukkan pinggang (Soal 5–6)'],
                 badge: 'DI TEMPAT',
                 badgeColor: '#2563eb'
               },
               {
-                cols: ['Manipulatif & Air', 'Mengolah alat luar · Meluncur streamline', 'Kontrol bola kaki dalam · Lengan apit telinga di air', 'Soal 7–9'],
-                badge: 'ALAT/AIR',
+                cols: ['Gerak Manipulatif', 'Gerak terampil memakai alat', 'Melempar, menangkap, kontrol bola datar', 'Hentikan bola pakai kaki bagian dalam (Soal 7–8)'],
+                badge: 'PAKAI ALAT',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Meluncur Streamline', 'Gerak luncur awal gaya bebas', 'Lengan lurus rapat apit telinga sejajar air', 'Tolak dinding kolam badan lurus (Soal 9)'],
+                badge: 'RENANG',
                 badgeColor: '#059669'
               }
             ]
@@ -1343,32 +1491,35 @@ export const SUBJECTS: SubjectConfig[] = [
         },
         {
           chapterNumber: 2,
-          title: 'Bab 2: Kategori Permainan, Senam Irama, & Senam Lantai',
-          subtitle: 'Invasi–Net–Lapangan–Target, Fair Play, Looppas/Kruispas, Sikap Lilin, Kapal Terbang, Guling Depan',
+          title: 'Bab 2: Kategori Permainan, Gerak Berirama, & Aktivitas Senam Lantai',
+          subtitle: 'Invasi–Net–Lapangan–Target, Fair Play, Looppas/Kruispas, Lilin, Kapal Terbang, Forward Roll',
           questionRange: 'Soal 10 – 22',
-          summary:
-            'Mengelompokkan permainan invasi, net, lapangan, dan target beserta sportivitas, mempraktikkan gerak berirama (birama 3/4–4/4 & looppas/kruispas), serta teknik aman senam lantai (Sikap Lilin, Kapal Terbang, Guling Depan, Handstand) di atas matras.',
+          summary: 'Empat kategori permainan dan fair play, gerak berirama (looppas/kruispas), serta aktivitas senam lantai di atas matras.',
           keyPoints: [
-            '4 Kategori Permainan & Fair Play (Soal 10–14): Invasi (rebut area cetak poin: sepak bola, basket), Net (dipisah jaring: voli, bulu tangkis), Lapangan (pemukul & tiang hinggap: kasti, rounders; letakkan pemukul rapi baru lari), Target (bidik botol/sasaran diam). Jaga kerja sama & fair play.',
-            'Senam Irama (Soal 15–17): Memadukan langkah & ayunan lengan ikut ketukan birama 3/4 atau 4/4 (1–8). Looppas = langkah biasa tumit ke jari; Bijtrekpas = langkah rapat; Kruispas = langkah silang. Melatih keluwesan & koordinasi.',
-            'Senam Lantai di Matras (Soal 18–22): Sikap lilin (telentang kaki lurus ke atas ditopang tangan di pinggang), Sikap kapal terbang (keseimbangan satu kaki badan sejajar lantai), Guling depan (dagu rapat dada, tumpuan TENGKUK bukan ubun-ubun), Handstand (tumpuan kedua telapak tangan). Matras mencegah cedera kepala & tulang belakang.'
+            'Guling depan (Forward Roll) aman: tempelkan dagu ke dada lalu tumpukan TENGKUK (bukan ubun-ubun) di matras.',
+            'Matras empuk dan peregangan sendi mencegah cedera tulang belakang maupun leher.'
           ],
           illustratedTable: {
-            caption: 'Tabel Kategori Permainan & Teknik Senam Lantai',
-            headers: ['Materi Bab 2', 'Nama Gerak / Kategori', 'Penjelasan Kunci', 'Soal'],
+            caption: 'Tabel Inti Bab 2: Permainan, Senam Irama, & Senam Lantai',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Teknik Utama', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Kategori Permainan', 'Invasi · Net · Lapangan · Target', 'Basket (invasi) · Voli (net) · Kasti (lapangan) · Botol (target)', 'Soal 10–13'],
-                badge: 'PERMAINAN',
+                cols: ['Permainan Invasi & Net', 'Rebut area vs pisah jaring', 'Invasi cetak poin; Net tanpa kontak badan langsung', 'Basket/sepak bola; Voli/bulu tangkis (Soal 10–11, 14)'],
+                badge: 'INVASI/NET',
                 badgeColor: '#e11d48'
               },
               {
-                cols: ['Langkah Senam Irama', 'Looppas · Bijtrekpas · Kruispas', 'Looppas = langkah biasa tumit ke jari sesuai birama 3/4–4/4', 'Soal 15–17'],
-                badge: 'IRAMA',
+                cols: ['Lapangan & Target', 'Pemukul base vs bidik sasaran', 'Taruh pemukul rapi lalu lari; latih akurasi bidik', 'Kasti/rounders; gulir bola jatuh botol (Soal 12–13)'],
+                badge: 'KASTI/TARGET',
                 badgeColor: '#d97706'
               },
               {
-                cols: ['Senam Lantai Matras', 'Lilin · Kapal Terbang · Guling Depan', 'Guling depan = dagu ke dada, tengkuk menyentuh matras', 'Soal 18–22'],
+                cols: ['Gerak Berirama (Senam)', 'Langkah luwes ikuti ketukan', 'Birama 3/4 atau 4/4 (1–8); looppas, bijtrekpas, kruispas', 'Looppas melangkah tumit ke jari kaki (Soal 15–17)'],
+                badge: 'IRAMA',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Aktivitas Senam Matras', 'Ketangkasan di atas matras', 'Sikap lilin, kapal terbang (1 kaki), handstand', 'Forward roll: dagu ke dada, tumpu tengkuk (Soal 18–22)'],
                 badge: 'MATRAS',
                 badgeColor: '#059669',
                 highlight: true
@@ -1378,63 +1529,80 @@ export const SUBJECTS: SubjectConfig[] = [
         },
         {
           chapterNumber: 3,
-          title: 'Bab 3: Pencak Silat, Kebugaran Jasmani Dasar, & Pola Hidup Bersih (PHBS)',
-          subtitle: 'Kuda-kuda, Pola Langkah, Tangkisan vs Elakan, Push-up & Sit-up, serta Kebersihan Diri',
+          title: 'Bab 3: Pencak Silat, Kebugaran Jasmani, & Kebersihan Diri (PHBS)',
+          subtitle: 'Pencak, Kuda-kuda, Pola Langkah, Tangkisan vs Elakan, Push-up & Sit-up, serta PHBS',
           questionRange: 'Soal 23 – 30',
-          summary:
-            'Menguasai teknik dasar pencak silat (kuda-kuda, pola langkah segi empat & S, perbedaan tangkisan vs elakan, karakter pendekar damai), latihan kekuatan otot lengan & perut, serta kebiasaan bersih mengganti pakaian kering usai olahraga.',
+          summary: 'Seni bela diri pencak silat dan budi pekertinya, latihan kebugaran otot dasar, dan kebiasaan bersih PHBS setelah olahraga.',
           keyPoints: [
-            'Pencak Silat & Karakternya (Soal 23–28): Pencak = gerak bela diri teratur dan indah. Kuda-kuda = memperkokoh tumpuan kaki & keseimbangan. Pola langkah (segi empat, S) mengatur posisi serang/bela. Tangkisan = kontak langsung menahan serangan; Elakan = menghindar TANPA menyentuh serangan lawan. Pendekar sejati bersikap rendah hati dan mendamaikan perselisihan.',
-            'Kebugaran & Kebersihan Diri PHBS (Soal 29–30): Push-up modifikasi lutut melatih otot lengan-bahu-dada; Sit-up melatih otot perut. Setelah berkeringat: minum cukup air, cuci muka & tangan, serta ganti baju kering guna mencegah jamur kulit/biang keringat.'
+            'Tangkisan melakukan kontak langsung menahan serangan; Elakan/Hindaran menggeser badan tanpa kontak.',
+            'Push-up modifikasi melatih otot lengan-bahu-dada; Sit-up melatih otot perut.'
           ],
-          mindsetTip: 'Bedakan Tangkisan (ada benturan/kontak lengan untuk membelokkan serangan) dengan Elakan (menggeser badan menjauh tanpa sentuhan).'
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 3: Pencak Silat, Kebugaran, & PHBS Olahraga',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Teknik Utama', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Pencak & Kuda-kuda', 'Bela diri indah & tumpuan kokoh', 'Terikat aturan damai; rendahkan titik berat badan', 'Pendekar rendah hati & mendamaikan (Soal 23–24, 28)'],
+                badge: 'SILAT',
+                badgeColor: '#e11d48'
+              },
+              {
+                cols: ['Pola Langkah Silat', 'Pindah pijakan atur sudut posisi', 'Ikut garis lurus, segi empat, atau lengkung huruf S', 'Posisi strategis menyerang/membela (Soal 25)'],
+                badge: 'LANGKAH',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Tangkisan vs Elakan', 'Pembelaan kontak vs tanpa kontak', 'Tangkisan sentuh tahan serangan; Elakan geser tubuh', 'Tangkisan lengan vs elakan samping (Soal 26–27)'],
+                badge: 'BELA DIRI',
+                badgeColor: '#2563eb',
+                highlight: true
+              },
+              {
+                cols: ['Kebugaran & PHBS', 'Kekuatan otot & kebersihan diri', 'Push-up (lengan-dada), Sit-up (perut); ganti baju kering', 'Cuci tangan/muka cegah jamur kulit (Soal 29–30)'],
+                badge: 'PHBS',
+                badgeColor: '#059669'
+              }
+            ]
+          }
         }
       ],
       keyPoints: [
         {
-          title: 'Pola Gerak, Permainan, & Senam',
+          title: 'Inti Keselamatan & Teknik Gerak PJOK',
           points: [
-            'Jalan selalu ada 1 kaki di tanah; Lari ada fase kedua kaki melayang di udara.',
-            'Guling depan aman: dagu rapat ke dada dan bagian tengkuk (bukan ubun-ubun) menyentuh matras.',
-            'Kasti = permainan lapangan; Bulu tangkis/Voli = permainan net; Sepak bola/Basket = permainan invasi.'
-          ]
-        },
-        {
-          title: 'Pencak Silat, Kebugaran, & Kesehatan',
-          points: [
-            'Kuda-kuda menjaga keseimbangan tumpuan; Tangkisan kontak langsung, Elakan menghindar tanpa kontak.',
-            'Push-up melatih lengan/dada; Sit-up melatih perut; ganti baju kering menjaga kebersihan kulit.'
+            'Mendarat = ujung telapak kaki + lutut mengeper | Forward Roll = dagu ke dada + tumpu tengkuk.',
+            'Tangkisan = kontak tahan serangan | Elakan = hindari lintasan tanpa sentuh.'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Rumus Tangkisan vs Elakan & Guling Depan',
-          content: 'Tangkisan = kontak lengan tahan serangan | Elakan = geser tubuh tanpa sentuh serangan | Guling depan = dagu ke dada + tumpu tengkuk.'
+          label: 'Klasifikasi Permainan & Latihan Otot',
+          content: 'Invasi (Basket/Bola) · Net (Voli/Badminton) · Lapangan (Kasti) · Target (Botol) || Push-up=Lengan/Dada · Sit-up=Perut.'
         },
         {
-          label: 'Urutan Senam & Olahraga Aman',
-          content: 'Pemanasan peregangan sendi -> Latihan inti (matras/lapangan) -> Pendinginan -> Cuci tangan/muka & ganti baju kering.'
+          label: 'Rumus Aman Senam & Pencak Silat',
+          content: 'Forward roll = dagu ke dada + tengkuk | Kuda-kuda = kokohkan kaki | Tangkis = kontak >< Elak = tanpa kontak.'
         }
       ],
       mindsetTips: [
-        'Pada soal kategori permainan, cek ada jaring pemisah (Net), berebut masuk gawang lawan (Invasi), memakai pemukul-base (Lapangan), atau membidik sasaran diam (Target).',
-        'Ingat fungsi matras dan peregangan leher sebelum senam lantai agar tulang leher dan punggung aman.'
+        'Ingat: guling depan (forward roll) bertumpu pada TENGKUK agar tulang leher aman dari cedera.',
+        'Setelah berkeringat olahraga, segera cuci muka/tangan dan ganti seragam kering (PHBS).'
       ],
       officialSources: [
         {
-          title: 'Buku Panduan Guru PJOK Kelas IV SD (Muhajir & Agus Gunawan, Kemendikbudristek)',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          title: 'Buku Panduan Guru PJOK Kelas IV SD (Muhajir & Agus Gunawan)',
+          publisher: 'SIBI Kemendikdasmen',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Portal Pembinaan Olahraga, Kebugaran Jasmani, & Bela Diri Nasional',
-          publisher: 'Kementerian Pemuda dan Olahraga RI (Kemenpora)',
+          title: 'Portal Pembinaan Olahraga & Kebugaran Jasmani Nasional',
+          publisher: 'Kementerian Pemuda dan Olahraga RI',
           url: 'https://www.kemenpora.go.id/'
         },
         {
           title: 'Pengertian, Teknik Kuda-kuda, Pola Langkah, & Tangkisan Pencak Silat',
-          publisher: 'Ruangguru Blog & Gramedia Literasi',
+          publisher: 'Ruangguru Blog Edukasi',
           url: 'https://www.ruangguru.com/blog/pengertian-pencak-silat'
         }
       ]
@@ -1452,85 +1620,119 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#dc2626',
     blockBorder: '#991b1b',
     description:
-      'Bab 1–3 Pendidikan Pancasila Kemendikdasmen: Lambang & Nilai Pancasila, Suku–Rumah Adat & Bhinneka Tunggal Ika, Desa/Kelurahan & Kenampakan, 4 Norma, serta Hak–Kewajiban.',
+      'Pendidikan Pancasila Kelas 4 Kemendikdasmen: Perisai Pancasila & Pengamalan, Suku Peranakan & Bhinneka Tunggal Ika, Desa/Kelurahan, 4 Norma, & Hak–Kewajiban.',
     studyGuide: {
       summary:
-        'Materi Pendidikan Pancasila Kelas 4 Semester Ganjil Kurikulum Merdeka (Buku Siswa resmi Kemendikdasmen karya Yusnawan Lubis & Dwi Nanta Priharto) lengkap 30 soal: 5 Lambang & Pengamalan Sila Pancasila, Keragaman Suku (termasuk Suku Peranakan), Rumah Adat & Alat Musik, Bhinneka Tunggal Ika (Kitab Sutasoma), Desa vs Kelurahan & Kenampakan Sidoarjo, 4 Norma & Sanksinya, serta Keseimbangan Hak dan Kewajiban.',
+        'Tabel hafalan istilah asli Buku Siswa Pendidikan Pancasila Kelas 4 (Yusnawan Lubis & Dwi Nanta Priharto) disusun 1 tarikan napas sesuai 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
           title: 'Bab 1: Pancasila sebagai Nilai Kehidupan & Bhinneka Tunggal Ika',
-          subtitle: 'Simbol Perisai & Pengamalan Sila 1–5, Keragaman Suku/Rumah Adat/Angklung, & Gotong Royong',
+          subtitle: 'Simbol Perisai & Sila 1–5, Keragaman Identitas (Peranakan, Joglo, Angklung), & Gotong Royong',
           questionRange: 'Soal 1 – 10',
-          summary:
-            'Menghubungkan lambang perisai Garuda Pancasila dengan pengamalan nyata Sila 1–5, mengenal ragam suku (Jawa, Gayo Aceh, Batak Sumut, Suku Peranakan), rumah adat (Joglo) & Angklung, serta semangat Bhinneka Tunggal Ika dari Kitab Sutasoma.',
+          summary: 'Simbol perisai dan pengamalan Sila 1–5, keragaman suku asli/peranakan/rumah adat/musik, serta Kitab Sutasoma.',
           keyPoints: [
-            'Simbol & Nilai Sila 1–5 (Soal 1–3): Sila 1 Bintang Emas (Ketuhanan/berdoa), Sila 2 Rantai Emas (Kemanusiaan/menolong teman sakit), Sila 3 Pohon Beringin (Persatuan/menghargai perbedaan logat & gotong royong), Sila 4 Kepala Banteng (Musyawarah mufakat), Sila 5 Padi dan Kapas (Keadilan & hidup hemat).',
-            'Keragaman Budaya & Bhinneka Tunggal Ika (Soal 4–10): Suku Gayo (Aceh), Batak (Sumut), Jawa (Sidoarjo/Jateng/Jatim); Suku Peranakan hasil perbauran budaya (Tionghoa-Peranakan, Betawi). Rumah Joglo (Jatim/Jateng), Angklung bambu (Jawa Barat). Semboyan "Bhinneka Tunggal Ika" (berbeda-beda tetapi tetap satu jua) dari Kitab Sutasoma karya Mpu Tantular.'
+            '1 Bintang (Tuhan), 2 Rantai (Manusia), 3 Beringin (Persatuan), 4 Banteng (Musyawarah), 5 Padi Kapas (Adil).',
+            'Bhinneka Tunggal Ika dari Kitab Sutasoma (Mpu Tantular) = berbeda-beda tetapi tetap satu jua.'
           ],
           illustratedTable: {
-            caption: 'Tabel Lambang, Makna Sila Pancasila, & Keragaman Nusantara',
-            headers: ['Sila / Budaya', 'Lambang / Asal Daerah', 'Contoh Pengamalan / Ciri', 'Soal'],
+            caption: 'Tabel Inti Bab 1: Simbol Perisai Pancasila & Keragaman Budaya',
+            headers: ['Istilah Asli Buku', 'Simbol / Pengertian', 'Ciri Nilai / Asal Daerah', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Sila 1 & Sila 2', 'Bintang Emas · Rantai Emas', 'Berdoa & toleransi · Menjenguk teman sakit tulus', 'Soal 1–2'],
+                cols: ['Sila 1 & Sila 2', 'Bintang Emas · Rantai Emas', 'Ketuhanan & toleransi · Kemanusiaan tulus', 'Berdoa & jenguk teman sakit (Soal 1–2)'],
                 badge: 'SILA 1–2',
                 badgeColor: '#dc2626',
                 highlight: true
               },
               {
-                cols: ['Sila 3, 4, & 5', 'Beringin · Banteng · Padi Kapas', 'Gotong royong · Musyawarah mufakat · Hemat/adil', 'Soal 3, 9–10'],
+                cols: ['Sila 3, 4, & 5', 'Beringin · Banteng · Padi Kapas', 'Persatuan · Musyawarah mufakat · Adil & hemat', 'Diskusi wisata kelas; gotong royong (Soal 3, 10)'],
                 badge: 'SILA 3–5',
                 badgeColor: '#2563eb'
               },
               {
-                cols: ['Suku, Rumah, & Musik', 'Gayo/Batak · Joglo · Angklung', 'Bhinneka Tunggal Ika (Kitab Sutasoma Mpu Tantular)', 'Soal 4–8'],
+                cols: ['Suku Asli & Peranakan', 'Suku lokal, perbauran, Joglo, Angklung', 'Gayo (Aceh), Batak (Sumut), Joglo (Jawa), Angklung (Jabar)', 'Tionghoa-Peranakan/Betawi; bambu Angklung (Soal 4–7)'],
                 badge: 'BUDAYA',
                 badgeColor: '#059669'
+              },
+              {
+                cols: ['Bhinneka Tunggal Ika', 'Berbeda tetap satu jua', 'Dari Kitab Sutasoma karya Mpu Tantular', 'Hargai logat teman baru Sumatra (Soal 8–9)'],
+                badge: 'PERSATUAN',
+                badgeColor: '#d97706'
               }
             ]
           }
         },
         {
           chapterNumber: 2,
-          title: 'Bab 2: Pemerintahan Desa/Kelurahan & Lingkungan Sekitar Sidoarjo',
-          subtitle: 'Kades vs Lurah ASN, Tugas Sekdes/BPD/Kadus, Pemimpin Demokratis, & Kenampakan Alam/Buatan',
+          title: 'Bab 2: Pemerintahan Desa/Kelurahan & Lingkungan Sidoarjo',
+          subtitle: 'Kades (Pilkades) vs Lurah ASN, Sekdes & BPD (Perdes), serta Kenampakan Alam vs Buatan',
           questionRange: 'Soal 11 – 18',
-          summary:
-            'Membedakan sistem pemerintahan Desa (dipilih warga) dengan Kelurahan (Lurah ASN diangkat Bupati/Wali Kota atas usul Camat), mengenal tugas Sekdes & BPD, serta membedakan kenampakan alam dan buatan termasuk menjaga sungai delta Sidoarjo.',
+          summary: 'Sistem pemerintahan desa vs kelurahan, perangkat desa & BPD, pemimpin demokratis, dan kenampakan alam/buatan Sidoarjo.',
           keyPoints: [
-            'Desa vs Kelurahan & Perangkatnya (Soal 11–15): Kepala Desa dipilih warga (Pilkades); Lurah adalah ASN yang diangkat Bupati/Wali Kota atas usul Camat. Sekretaris Desa mengurus administrasi/arsip desa; BPD menampung aspirasi warga dan menyusun peraturan desa; pemimpin adil bermusyawarah terbuka.',
-            'Kenampakan Alam vs Buatan (Soal 16–18): Kenampakan alam terbentuk alami (sungai, gunung, laut, pantai); kenampakan buatan dibuat manusia (bendungan, jembatan tol, pelabuhan, taman kota). Warga Sidoarjo menjaga kebersihan Kali Porong/Kali Surabaya & menanam mangrove pesisir.'
-          ]
+            'Kepala Desa dipilih warga (Pilkades); Lurah berstatus ASN diangkat Bupati/Wali Kota atas usul Camat.',
+            'Kenampakan alam terbentuk alami (sungai, laut); kenampakan buatan dibuat manusia (bendungan, jembatan, taman).'
+          ],
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 2: Desa, Kelurahan, Perangkat, & Kenampakan',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Wewenang / Ciri Utama', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Kades vs Lurah ASN', 'Pimpinan desa vs kelurahan', 'Kades lewat Pilkades; Lurah ASN diangkat Bupati usul Camat', 'Desa Sukodono vs Kel. Sidokumpul (Soal 11–12)'],
+                badge: 'PIMPINAN',
+                badgeColor: '#2563eb',
+                highlight: true
+              },
+              {
+                cols: ['Sekdes, BPD, & Kasun', 'Perangkat & wakil warga desa', 'Sekdes urus arsip surat; BPD serap aspirasi & Perdes', 'Musyawarah proyek desa adil (Soal 13–15)'],
+                badge: 'PERANGKAT',
+                badgeColor: '#059669'
+              },
+              {
+                cols: ['Kenampakan Alam/Buatan', 'Ciptaan Tuhan vs karya manusia', 'Alam: gunung, sungai, laut; Buatan: bendungan, jembatan', 'Bendungan, tol, taman, pelabuhan (Soal 16–17)'],
+                badge: 'BENTANG',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Delta Sungai Sidoarjo', 'Rawat aliran Kali Porong/Surabaya', 'Tidak buang limbah ke sungai & tanam bakau/mangrove', 'Cegah banjir & pencemaran tambak (Soal 18)'],
+                badge: 'SIDOARJO',
+                badgeColor: '#16a34a'
+              }
+            ]
+          }
         },
         {
           chapterNumber: 3,
           title: 'Bab 3: Aturan, Empat Norma Masyarakat, serta Hak & Kewajiban',
-          subtitle: 'Aturan Tidak Tertulis, 4 Norma & Sanksinya, Musyawarah Kelas, & Dahulukan Kewajiban',
+          subtitle: 'Aturan Tertulis & Tak Tertulis, 4 Norma (Agama, Kesusilaan, Kesopanan, Hukum), & Kewajiban–Hak',
           questionRange: 'Soal 19 – 30',
-          summary:
-            'Membedakan aturan tertulis dan tidak tertulis, menguasai empat macam norma (Agama, Kesusilaan, Kesopanan, Hukum) beserta sumber dan sanksinya, serta menerapkan keseimbangan melaksanakan kewajiban sebelum menuntut hak.',
+          summary: 'Aturan tertulis vs tidak tertulis, empat norma masyarakat dan sanksinya, serta keseimbangan kewajiban sebelum menuntut hak.',
           keyPoints: [
-            'Aturan & 4 Norma (Soal 19–24): Aturan tidak tertulis di rumah = ketuk pintu, salam, pamit. Norma Agama (kitab suci, sanksi dosa), Norma Kesusilaan (hati nurani jujur, sanksi menyesal), Norma Kesopanan (tata pergaulan seperti membungkuk lewat depan guru, sanksi celaan), Norma Hukum (undang-undang negara wajib helm, sanksi tegas denda/penjara). Aturan kelas dimusyawarahkan agar ditaati sadar.',
-            'Hak & Kewajiban Seimbang (Soal 25–30): Laksanakan KEWAJIBAN terlebih dahulu baru menerima HAK. Hak anak di rumah = kasih sayang, makan bergizi, pendidikan; Kewajiban murid di sekolah = pakai seragam rapi, tepat waktu, piket -> berhak belajar di kelas bersih. Di masyarakat = jangan coret tembok atau buang sampah ke selokan.'
+            'Norma Hukum bersifat memaksa dengan sanksi tegas (denda/penjara); Kesusilaan berasal dari hati nurani (penyesalan).',
+            'Laksanakan KEWAJIBAN terlebih dahulu dengan penuh tanggung jawab baru menuntut HAK.'
           ],
           illustratedTable: {
-            caption: 'Tabel Empat Norma Masyarakat & Contoh Kewajiban vs Hak',
-            headers: ['Norma / Kaidah', 'Sumber & Sanksinya', 'Contoh Penerapan Siswa', 'Soal'],
+            caption: 'Tabel Inti Bab 3: Empat Norma Masyarakat & Hak–Kewajiban',
+            headers: ['Istilah Asli Buku', 'Sumber Aturan', 'Sanksi Bila Dilanggar', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Agama & Kesusilaan', 'Wahyu Tuhan (dosa) · Hati nurani (menyesal)', 'Rajin beribadah · Berkata jujur & tidak menyontek', 'Soal 20–21'],
-                badge: 'BATIN/IMAN',
+                cols: ['Agama & Kesusilaan', 'Wahyu kitab suci · Hati nurani', 'Dosa di akhirat · Rasa sesal dan malu di batin', 'Ibadah · Jujur tak menyontek (Soal 20–21)'],
+                badge: 'IMAN/HATI',
                 badgeColor: '#059669'
               },
               {
-                cols: ['Kesopanan & Hukum', 'Pergaulan (celaan) · Negara (denda/penjara)', 'Ucap permisi ke guru · Pakai helm SNI di jalan', 'Soal 22–23'],
-                badge: 'SOSIAL/UU',
+                cols: ['Kesopanan & Tak Tertulis', 'Adat pergaulan & sopan rumah', 'Teguran, celaan, rasa malu warga sekitar', 'Ketuk pintu, permisi depan guru (Soal 19, 22)'],
+                badge: 'SOPAN',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Norma Hukum', 'Undang-undang resmi negara', 'Tegas memaksa: denda uang atau penjara', 'Pakai helm SNI saat naik motor (Soal 23)'],
+                badge: 'TEGAS',
                 badgeColor: '#dc2626',
                 highlight: true
               },
               {
-                cols: ['Kewajiban -> Hak', 'Dahulukan tugas sebelum menuntut hak', 'Piket kelas bersih -> berhak belajar nyaman', 'Soal 25–29'],
+                cols: ['Kewajiban -> Hak', 'Tugas wajib vs hal layak diterima', 'Dahulukan kewajiban agar hidup tertib damai', 'Piket -> kelas bersih; jaga selokan (Soal 24–30)'],
                 badge: 'SEIMBANG',
                 badgeColor: '#2563eb'
               }
@@ -1540,48 +1742,41 @@ export const SUBJECTS: SubjectConfig[] = [
       ],
       keyPoints: [
         {
-          title: 'Pancasila, Budaya, & Pemerintahan Daerah',
+          title: 'Hafalan Inti Pancasila, Desa, & Norma',
           points: [
-            'Sila 1 Bintang, Sila 2 Rantai, Sila 3 Beringin, Sila 4 Kepala Banteng, Sila 5 Padi Kapas.',
-            'Kepala Desa dipilih langsung warga; Lurah berstatus ASN diangkat Bupati/Wali Kota atas usul Camat.'
-          ]
-        },
-        {
-          title: '4 Norma Masyarakat & Hak–Kewajiban',
-          points: [
-            'Norma Hukum paling tegas memaksa (denda/penjara); Kesusilaan berasal dari hati nurani.',
-            'Kewajiban harus dilaksanakan dengan penuh tanggung jawab sebelum menuntut hak.'
+            'Lurah = ASN diangkat Bupati/Wali Kota atas usul Camat | Kepala Desa = dipilih langsung warga (Pilkades).',
+            '4 Norma: Agama (kitab suci), Kesusilaan (hati nurani), Kesopanan (pergaulan), Hukum (undang-undang).'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Jembatan Hafal 4 Norma & Sumbernya',
-          content: 'Agama = Kitab Suci | Kesusilaan = Hati Nurani | Kesopanan = Adat Pergaulan | Hukum = Undang-Undang Negara.'
+          label: 'Hafalan 5 Lambang & 4 Norma',
+          content: '1 Bintang · 2 Rantai · 3 Beringin · 4 Banteng · 5 Padi Kapas || Agama(dosa) · Susila(sesal) · Sopan(celaan) · Hukum(penjara).'
         },
         {
-          label: 'Rumus Kades vs Lurah & Hak vs Kewajiban',
-          content: 'Kades = dipilih warga desa | Lurah = ASN diangkat Bupati/Wali Kota | Jalankan KEWAJIBAN dulu -> terima HAK.'
+          label: 'Rumus Kewajiban & Hak',
+          content: 'Kerjakan KEWAJIBAN dahulu (piket, jaga selokan, datang tepat waktu) -> Nikmati HAK (kelas bersih, ilmu, taman nyaman).'
         }
       ],
       mindsetTips: [
-        'Jangan tertukar Sila ke-2 (Rantai Emas: menolong sesama manusia) dengan Sila ke-5 (Padi Kapas: adil bagi semua & hemat).',
-        'Saat menjawab soal norma, kenali asal sanksinya: hati menyesal (kesusilaan), ditegur/malu warga (kesopanan), atau polisi/denda (hukum).'
+        'Cek sumber & sanksinya pada soal norma: menyesal di hati = Kesusilaan; dicela warga = Kesopanan; denda/polisi = Hukum.',
+        'Bedakan Sila ke-2 (tolong sesama manusia) dengan Sila ke-5 (adil bagi seluruh rakyat & hidup hemat).'
       ],
       officialSources: [
         {
-          title: 'Buku Siswa Pendidikan Pancasila Kelas IV SD (Yusnawan Lubis & Dwi Nanta Priharto, Kemendikbudristek)',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          title: 'Buku Siswa Pendidikan Pancasila Kelas IV SD (Yusnawan Lubis & Dwi Nanta Priharto)',
+          publisher: 'SIBI Kemendikdasmen',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Portal Resmi Pembinaan Ideologi Pancasila & Nilai Kebangsaan',
+          title: 'Portal Pembinaan Ideologi Pancasila & Nilai Kebangsaan',
           publisher: 'Badan Pembinaan Ideologi Pancasila (BPIP RI)',
           url: 'https://bpip.go.id/'
         },
         {
-          title: 'Profil Pemerintahan Desa/Kelurahan & Lingkungan Kabupaten Sidoarjo',
-          publisher: 'Pemerintah Kabupaten Sidoarjo & Gramedia Literasi',
+          title: 'Profil Wilayah & Pemerintahan Kabupaten Sidoarjo',
+          publisher: 'Pemerintah Kabupaten Sidoarjo',
           url: 'https://www.sidoarjokab.go.id/'
         }
       ]
@@ -1599,41 +1794,45 @@ export const SUBJECTS: SubjectConfig[] = [
     blockColor: '#7c3aed',
     blockBorder: '#5b21b6',
     description:
-      'Unit 1–5 Seni Rupa Kemendikdasmen: Menggambar Rumah Tetangga (Perspektif), Busana, Daur Ulang 3R, Tekstur Frottage, Bendera Hias (Ritme), Dekoratif, & Karya 2D/3D.',
+      'Seni Rupa Kelas 4 Kemendikdasmen Unit 1–5: Sketsa & Perspektif Rumah Tetangga, Busana, Daur Ulang 3R, Tekstur Frottage, Bendera Hias, Dekoratif, & Karya 2D/3D.',
     studyGuide: {
       summary:
-        'Materi Seni Rupa Kelas 4 Semester Ganjil Kurikulum Merdeka (Buku Panduan Guru Kemendikdasmen karya Samuel Indratma & Faisal Kamandobat) mencakup seluruh Unit 1–5 sesuai 30 soal: Menggambar Sketsa & Perspektif Rumah Tetangga, Desain Busana, Bendera Hias (Ritme) & Seni Dekoratif, Warna Sekunder, K3 Cutter, Bahan Lunak–Keras & Pewarna Kering–Basah, Daur Ulang 3R Plastik, Unsur Rupa & Frottage, hingga Karya 2D vs 3D, Kolase–Mozaik–Grattage, & Apresiasi.',
+        'Tabel hafalan istilah asli Buku Panduan Guru Seni Rupa Kelas 4 Kemendikdasmen Unit 1–5 disusun ringkas 1 tarikan napas sesuai 30 soal.',
       chapters: [
         {
           chapterNumber: 1,
           title: 'Bab 1 (Unit 1, 4, 5): Sketsa, Perspektif Rumah, Busana, Bendera Hias, & Dekoratif',
-          subtitle: 'Sketsa Schedios, Perspektif Rumah Tetangga, 3 Busana, Ritme Bendera Hias, Motif Dekoratif, & K3',
+          subtitle: 'Schedios, Perspektif Rumah Tetangga, Formal/Kasual/Cosplay, Prinsip Ritme, Dekoratif, & K3',
           questionRange: 'Soal 1 – 10',
-          summary:
-            'Mengenal sketsa awal (pensil 2B & penghapus) tanpa menjiplak, kaidah perspektif menggambar rumah tetangga, kategori busana formal/kasual/cosplay, keseimbangan simetris, prinsip ritme bendera hias, ragam motif dekoratif, warna sekunder, serta keselamatan kerja cutter.',
+          summary: 'Sketsa pensil 2B & perspektif rumah tetangga, kategori busana, keseimbangan simetris, prinsip ritme bendera, dekoratif, & K3.',
           keyPoints: [
-            'Sketsa & Perspektif Unit 1 (Soal 1–3, 6): Sketsa ("schedios") dibuat memakai pensil 2B & penghapus lentur tanpa menjiplak karya orang. Perspektif rumah tetangga: objek dekat digambar lebih besar, makin jauh makin kecil menuju cakrawala. Keseimbangan simetris = sisi kiri & kanan sumbu tengah sama persis.',
-            'Busana, Unit 4 Bendera Hias, & Unit 5 Dekoratif (Soal 4–5, 7–10): Busana Formal (acara resmi), Kasual (santai harian), Cosplay (atribut karakter fiksi). Bendera hias menonjolkan ritme/pengulangan bentuk & warna kontras. Seni dekoratif menghias benda (taplak, teralis) memakai motif flora/fauna/geometris yang digayakan. Kuning + Biru = Hijau. K3 cutter: wajib alas potong (cutting mat), penggaris besi, dorong menjauhi badan.'
+            'Perspektif: objek dekat tampak besar, objek jauh makin kecil ke cakrawala; Keseimbangan simetris kiri=kanan.',
+            'Warna sekunder: Kuning + Biru = Hijau; Merah + Kuning = Jingga; Merah + Biru = Ungu.'
           ],
           illustratedTable: {
-            caption: 'Tabel Unit 1, 4, 5: Perspektif, Desain Busana, Warna, & Keselamatan K3',
-            headers: ['Materi Seni Rupa', 'Konsep / Aturan Utama', 'Contoh Penerapan Soal', 'Soal'],
+            caption: 'Tabel Inti Bab 1: Perspektif Rumah, Busana, Dekoratif, & K3',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Prinsip Utama', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Perspektif & Simetris', 'Dekat besar, jauh kecil · Kiri=kanan', 'Rumah tetangga berjarak & rumah adat simetris', 'Soal 3, 6'],
+                cols: ['Sketsa & Perspektif (U1)', 'Schedios & gambar jarak nyata', 'Pensil 2B tanpa jiplak; dekat besar, jauh kecil', 'Rumah tetangga; rumah adat simetris (Soal 1–3, 6)'],
                 badge: 'UNIT 1',
                 badgeColor: '#7c3aed',
                 highlight: true
               },
               {
-                cols: ['3 Kategori Busana', 'Formal (resmi) · Kasual (harian) · Cosplay', 'Kostum pahlawan berjubah/topeng = cosplay', 'Soal 4–5'],
+                cols: ['Busana Formal/Kasual/Cosplay', 'Tiga kategori desain busana', 'Formal (resmi), Kasual (harian), Cosplay (fantasi)', 'Kostum berjubah & topeng = cosplay (Soal 4–5)'],
                 badge: 'BUSANA',
                 badgeColor: '#2563eb'
               },
               {
-                cols: ['Bendera Hias & Dekoratif', 'Ritme berulang · Motif flora/fauna/geometris', 'Hias taplak/teralis · Kuning + Biru = Hijau', 'Soal 7–9'],
+                cols: ['Bendera (U4) & Dekor (U5)', 'Prinsip ritme & motif hias benda', 'Pengulangan bentuk/warna; motif flora/fauna/geometris', 'Hias taplak/teralis; Kuning+Biru=Hijau (Soal 7–9)'],
                 badge: 'UNIT 4–5',
                 badgeColor: '#059669'
+              },
+              {
+                cols: ['Keselamatan Cutter K3', 'Aturan aman memotong karton', 'Alas cutting mat, penggaris besi, dorong menjauhi diri', 'Potong kardus maket dengan aman (Soal 10)'],
+                badge: 'K3 AMAN',
+                badgeColor: '#dc2626'
               }
             ]
           }
@@ -1641,31 +1840,35 @@ export const SUBJECTS: SubjectConfig[] = [
         {
           chapterNumber: 2,
           title: 'Bab 2 (Unit 2 & 3): Bahan, Pewarna, Daur Ulang 3R, Unsur Rupa, & Frottage',
-          subtitle: 'Butsir Tanah Liat, Cat Air vs Akrilik, Teknik Resist, 3R Recycle Plastik, 5 Unsur Rupa, & Frottage',
+          subtitle: 'Butsir, Cat Air vs Akrilik Opaque, Teknik Resist, 3R Recycle, 5 Unsur Rupa, & Frottage',
           questionRange: 'Soal 11 – 20',
-          summary:
-            'Memilih alat pembentuk bahan lunak (butsir) & keras (cutter), membedakan pewarna kering vs basah serta cat air vs akrilik, mengolah limbah plastik dengan prinsip Recycle 3R, dan mempraktikkan unsur tekstur lewat teknik frottage.',
+          summary: 'Alat bahan lunak (butsir) vs keras, pewarna kering vs basah, prinsip Recycle plastik 3R, 5 unsur rupa, serta teknik frottage.',
           keyPoints: [
-            'Bahan & Pewarna (Soal 11–15): Bahan lunak (tanah liat/plastisin) dibentuk memakai butsir; karton tebal dipotong cutter. Pewarna kering (pensil warna, krayon) tanpa pengencer; basah (cat air transparan, cat akrilik opaque pekat & cepat kering di plastik/kanvas). Teknik resist: lilin krayon menolak cat air.',
-            'Unit 2 Daur Ulang 3R & Unit 3 Tekstur Frottage (Soal 16–20): Mengubah botol/sedotan bekas menjadi pot bunga menerapkan prinsip Recycle (mengurangi limbah & melatih kreativitas). Unsur rupa: titik (unsur terkecil), garis, bidang, warna, tekstur (nyata vs semu terlihat kasar di gambar padahal kertas halus). Teknik frottage = menggosok kertas di atas daun/koin bertekstur dengan pensil/krayon.'
+            'Cat air bersifat transparan; Cat akrilik bersifat pekat (opaque), cepat kering, dan tahan air di plastik.',
+            'Tekstur semu terlihat kasar secara visual padahal rata; Frottage memindahkan tekstur lewat gosokan pensil.'
           ],
           illustratedTable: {
-            caption: 'Tabel Pewarna, Teknik Resist, Daur Ulang 3R, & Tekstur Frottage',
-            headers: ['Teknik / Media', 'Ciri Khas Bahan', 'Contoh Penggunaan Soal', 'Soal'],
+            caption: 'Tabel Inti Bab 2: Alat, Pewarna, Daur Ulang 3R, & Tekstur Frottage',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Sifat Bahan', 'Contoh & Soal'],
             rows: [
               {
-                cols: ['Cat Air vs Akrilik', 'Cat air = transparan | Akrilik = opaque pekat', 'Botol plastik/kertas tebal paling pas pakai akrilik', 'Soal 13–14'],
-                badge: 'PEWARNA',
+                cols: ['Bahan Lunak & Butsir', 'Tanah liat/plastisin vs karton', 'Lunak dibentuk pakai butsir; karton pakai cutter', 'Patung plastisin & maket kardus (Soal 11–12)'],
+                badge: 'ALAT',
                 badgeColor: '#d97706'
               },
               {
-                cols: ['Mixed Media Resist & 3R', 'Lilin krayon tolak air · Olah limbah plastik', 'Pot bunga dari botol bekas = Recycle (3R)', 'Soal 15–17'],
-                badge: 'UNIT 2',
+                cols: ['Cat Air, Akrilik, & Resist', 'Pewarna kering/basah & tolak air', 'Cat air transparan >< Akrilik opaque; krayon tolak air', 'Botol plastik pakai cat akrilik (Soal 13–15)'],
+                badge: 'PEWARNA',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Prinsip 3R Recycle (U2)', 'Daur ulang limbah plastik jadi karya', 'Reduce, Reuse, Recycle: kurangi sampah & kreatif', 'Pot bunga dari botol plastik bekas (Soal 16–17)'],
+                badge: 'UNIT 2 3R',
                 badgeColor: '#059669',
                 highlight: true
               },
               {
-                cols: ['Tekstur Semu & Frottage', 'Semu = kesan mata | Frottage = teknik gosok', 'Letak daun/koin bawah HVS lalu arsir samping', 'Soal 18–20'],
+                cols: ['5 Unsur & Frottage (U3)', 'Titik, garis, bidang, warna, tekstur', 'Tekstur nyata/semu; Frottage gosok di atas benda kasar', 'Arsir pensil di atas daun/koin (Soal 18–20)'],
                 badge: 'UNIT 3',
                 badgeColor: '#7c3aed'
               }
@@ -1675,61 +1878,79 @@ export const SUBJECTS: SubjectConfig[] = [
         {
           chapterNumber: 3,
           title: 'Bab 3: Karya 2D vs 3D, Kolase–Mozaik–Grattage, Proporsi, & Apresiasi',
-          subtitle: 'Karya Dwimatra vs Trimatra (Diorama & Instalasi), Kolase vs Mozaik, Grattage, Maket & Apresiasi',
+          subtitle: 'Dwimatra (2D) vs Trimatra (3D), Diorama & Instalasi, Kolase–Mozaik–Grattage, & Apresiasi',
           questionRange: 'Soal 21 – 30',
-          summary:
-            'Membedakan karya 2D dan 3D (termasuk diorama & seni instalasi ruang), membedakan kolase vs mozaik serta teknik kerik grattage, menjaga prinsip proporsi dan keamanan bahan limbah SD, susunan struktur maket rumah, serta apresiasi santun.',
+          summary: 'Karya 2D dwimatra vs 3D trimatra (diorama & instalasi), kolase–mozaik–grattage, proporsi, K3 limbah, serta apresiasi santun.',
           keyPoints: [
-            'Karya 2D vs 3D & Instalasi (Soal 21–24): Karya 2D (panjang & lebar, dilihat dari depan: lukisan, batik tulis, poster, kaligrafi). Karya 3D (bervolume, segala arah: patung, gerabah, diorama miniatur dalam kotak, serta seni instalasi yang merakit benda mengisi satu ruang pamer).',
-            'Kolase, Mozaik, Grattage, & Proporsi (Soal 25–30): Kolase = tempel ANEKA bahan berbeda (daun, biji, kancing, kain); Mozaik = kepingan SEJENIS (pecahan keramik/kertas warna). Grattage = tumpuk krayon cerah + hitam lalu kerik dengan tusuk tumpul. Proporsi = perbandingan ukuran wajar antar objek. Hindari kaca tajam/kaleng berkarat; susun maket rumah dari atap -> dinding -> alas; apresiasi karya teman dengan pujian & saran sopan.'
-          ]
+            'Kolase menempel ANEKA bahan berbeda; Mozaik menyusun kepingan SEJENIS; Grattage mengerik lapisan krayon.',
+            'Karya 2D (dwimatra) hanya panjang & lebar; 3D (trimatra) bervolume meliputi patung, diorama, dan seni instalasi.'
+          ],
+          illustratedTable: {
+            caption: 'Tabel Inti Bab 3: Dwimatra/Trimatra, Teknik Karya, & Apresiasi',
+            headers: ['Istilah Asli Buku', 'Pengertian (1 Tarikan Napas)', 'Ciri / Aturan Utama', 'Contoh & Soal'],
+            rows: [
+              {
+                cols: ['Dwimatra (2D) vs Trimatra (3D)', 'Bidang datar vs bervolume ruang', '2D dilihat dari depan; 3D punya volume segala arah', 'Poster/batik (2D); Patung/diorama (3D) (Soal 21–23)'],
+                badge: '2D vs 3D',
+                badgeColor: '#7c3aed',
+                highlight: true
+              },
+              {
+                cols: ['Seni Instalasi Ruang', 'Karya 3D merangkai ruang pamer', 'Rakitan banyak benda menyatu dalam satu ruang', 'Susunan botol daur ulang pamer (Soal 24)'],
+                badge: 'INSTALASI',
+                badgeColor: '#2563eb'
+              },
+              {
+                cols: ['Kolase, Mozaik, Grattage', 'Tempel aneka/sejenis & kerik', 'Kolase (aneka) >< Mozaik (sejenis); Grattage kerik', 'Biji+daun; keramik; tusuk tumpul (Soal 25–26)'],
+                badge: 'TEKNIK',
+                badgeColor: '#d97706'
+              },
+              {
+                cols: ['Proporsi, K3, & Apresiasi', 'Wajar ukuran, bahan aman, santun', 'Hindari kaca/kaleng karat; atap->dinding->alas; santun', 'Pintu > anak; saran bangun teman (Soal 27–30)'],
+                badge: 'APRESIASI',
+                badgeColor: '#059669'
+              }
+            ]
+          }
         }
       ],
       keyPoints: [
         {
-          title: 'Perspektif, Dekoratif, 3R, & Tekstur Frottage',
+          title: 'Hafalan Inti Istilah & Teknik Seni Rupa',
           points: [
-            'Objek dekat digambar besar, objek jauh makin kecil (perspektif rumah tetangga).',
-            'Kuning + Biru = Hijau; Merah + Kuning = Jingga; Merah + Biru = Ungu.',
-            'Teknik frottage memindahkan tekstur daun/koin ke kertas lewat gosokan pensil.'
-          ]
-        },
-        {
-          title: 'Perbandingan 2D vs 3D & Teknik Menempel',
-          points: [
-            '2D (lukisan, poster, batik, kaligrafi) vs 3D (patung, gerabah, diorama, instalasi ruang).',
-            'Kolase memakai aneka ragam bahan; Mozaik menyusun kepingan kecil dari bahan sejenis.'
+            'Frottage = gosok benda bertekstur | Grattage = kerik 2 lapis krayon | Resist = lilin krayon tolak air.',
+            'Kolase = aneka bahan beda | Mozaik = kepingan bahan sejenis | Diorama & Instalasi = karya trimatra (3D).'
           ]
         }
       ],
       rulesOrFormulas: [
         {
-          label: 'Pencampuran Warna Sekunder & Alat Khas',
-          content: 'Merah+Kuning=Jingga · Kuning+Biru=Hijau · Merah+Biru=Ungu | Butsir = tanah liat | Cutter + Alas = kardus tebal.'
+          label: 'Warna Sekunder & Teknik Khusus',
+          content: 'Merah+Kuning=Jingga · Kuning+Biru=Hijau · Merah+Biru=Ungu | Frottage=gosok · Grattage=kerik · Resist=tolak air.'
         },
         {
-          label: 'Beda Kolase, Mozaik, Frottage, & Grattage',
-          content: 'Kolase = aneka bahan | Mozaik = keping sejenis | Frottage = gosok benda bertekstur | Grattage = kerik 2 lapis krayon.'
+          label: 'Dwimatra (2D), Trimatra (3D), Kolase, Mozaik',
+          content: 'Kolase=aneka bahan | Mozaik=keping sejenis || 2D=lukisan/batik/poster | 3D=patung/gerabah/diorama/instalasi.'
         }
       ],
       mindsetTips: [
-        'Bedakan sifat Cat Air (transparan tembus pandang) vs Cat Akrilik (pekat/opaque & menempel kuat di plastik/kayu).',
-        'Ingat selalu Diorama (miniatur dalam kotak) dan Instalasi (rakitan mengisi ruang) termasuk karya 3 dimensi.'
+        'Bedakan Cat Air (transparan tembus pandang) dan Cat Akrilik (pekat/opaque menutupi warna dasar).',
+        'Ingat urutan struktur maket rumah dari atas ke bawah: Atap -> Dinding/Pintu -> Pondasi/Alas.'
       ],
       officialSources: [
         {
-          title: 'Buku Panduan Guru Seni Rupa Kelas IV SD (Samuel Indratma & Faisal Kamandobat, Kemendikbudristek)',
-          publisher: 'Sistem Informasi Perbukuan Indonesia (SIBI Kemendikdasmen)',
+          title: 'Buku Panduan Guru Seni Rupa Kelas IV SD (Samuel Indratma & Faisal Kamandobat)',
+          publisher: 'SIBI Kemendikdasmen',
           url: 'https://buku.kemendikdasmen.go.id/katalog'
         },
         {
-          title: 'Artikel Unsur-Unsur Seni Rupa, Tekstur, Warna, & Teknik Berkarya',
+          title: 'Artikel Unsur-Unsur Seni Rupa, Tekstur, & Warna Lengkap',
           publisher: 'Ruangguru Blog Edukasi',
           url: 'https://www.ruangguru.com/blog/unsur-unsur-seni-rupa'
         },
         {
-          title: 'Koleksi & Literasi Seni Rupa 2 Dimensi dan 3 Dimensi Nusantara',
-          publisher: 'Galeri Nasional Indonesia & Gramedia Literasi',
+          title: 'Edukasi & Koleksi Karya Seni Rupa 2D/3D Nusantara',
+          publisher: 'Galeri Nasional Indonesia',
           url: 'https://galnas-id.com/'
         }
       ]

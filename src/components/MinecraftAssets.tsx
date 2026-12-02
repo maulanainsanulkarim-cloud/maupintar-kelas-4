@@ -442,7 +442,7 @@ export const MinecraftIllustratedTable: React.FC<{
               {table.headers.map((h, i) => (
                 <th
                   key={i}
-                  className="px-3.5 py-2.5 font-extrabold tracking-wide border-r border-[#3a3e4a] last:border-r-0 whitespace-nowrap"
+                  className="px-3.5 py-2.5 font-extrabold tracking-wide border-r border-[#3a3e4a] last:border-r-0"
                 >
                   {h}
                 </th>
